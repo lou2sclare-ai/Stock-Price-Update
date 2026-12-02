@@ -5,7 +5,7 @@
     "급등락 검토 +80.0%: Hadron Energy, Inc. (HDRN) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다.",
     "급등락 검토 +47.9%: Elong Power Holding Limited (ELPW) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다."
   ],
-  "row_count": 1027,
+  "row_count": 1024,
   "domestic_count": 268,
   "kr_priced_count": 268,
   "official_kr_return_count": 268,
@@ -23,336 +23,10 @@
   "missing_price_count": 0,
   "awaiting_first_completed_close_count": 0,
   "awaiting_first_completed_close": [],
-  "missing_return_reference_count": 45,
-  "missing_return_references": [
-    {
-      "company_name": "Rolls-Royce Holdings plc",
-      "ticker": "RR.",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "BAE Systems plc",
-      "ticker": "BA.",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Melrose Industries PLC",
-      "ticker": "MRO",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "QinetiQ Group plc",
-      "ticker": "QQ.",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Bodycote plc",
-      "ticker": "BOY",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Chemring Group PLC",
-      "ticker": "CHG",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Avon Technologies PLC",
-      "ticker": "AVON",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Cohort plc",
-      "ticker": "CHRT",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "MS International PLC",
-      "ticker": "MSI",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Defence Holdings Plc",
-      "ticker": "ALRT",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Croma Security Solutions Group PLC",
-      "ticker": "CSSG",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Velocity Composites Plc",
-      "ticker": "VEL",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Windar Photonics Plc",
-      "ticker": "WPHO",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Thruvision Group PLC",
-      "ticker": "THRU",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "IMI plc",
-      "ticker": "IMI",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Spirax Group plc.",
-      "ticker": "SPX",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Weir PLC",
-      "ticker": "WEIR",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Babcock International Group PLC",
-      "ticker": "BAB",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Rotork plc",
-      "ticker": "ROR",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Renishaw plc",
-      "ticker": "RSW",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Goodwin PLC",
-      "ticker": "GDWN",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "London Security plc",
-      "ticker": "LSC",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Porvair plc",
-      "ticker": "PRV",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "IQE plc",
-      "ticker": "IQE",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Avingtrans plc",
-      "ticker": "AVG",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Somero Enterprises, Inc.",
-      "ticker": "SOM",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Mpac Group PLC",
-      "ticker": "MPAC",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "TEK4 Group Plc",
-      "ticker": "TEK4",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Vianet Group plc",
-      "ticker": "VNET",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Braime Group PLC Class A",
-      "ticker": "BMT",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Tan Delta Systems PLC",
-      "ticker": "TAND",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Xeros Technology Group Plc",
-      "ticker": "XSG",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Smiths Group Plc",
-      "ticker": "SMIN",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Rosebank Industries Plc",
-      "ticker": "ROSE",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Volex plc",
-      "ticker": "VLX",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "discoverIE Group PLC",
-      "ticker": "DSCV",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "ITM Power PLC",
-      "ticker": "ITM",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "XP Power Ltd.",
-      "ticker": "XPP",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Supreme PLC",
-      "ticker": "SUP",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Aurrigo International PLC",
-      "ticker": "AURR",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Gelion PLC",
-      "ticker": "GELN",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Ilika plc",
-      "ticker": "IKA",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Metair Investments Limited",
-      "ticker": "MTA",
-      "exchange": "JSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Tekmar Group Plc",
-      "ticker": "TGP",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    },
-    {
-      "company_name": "Total Graphite PLC",
-      "ticker": "TGR",
-      "exchange": "LSE",
-      "price_date": "2026-12-01",
-      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
-    }
-  ],
-  "global_lagging_price_date_count": 1,
-  "global_lagging_price_dates": [
-    {
-      "company_name": "Western Marine Shipyard Limited",
-      "ticker": "WMSHIPYARD",
-      "exchange": "DSEBD",
-      "price_date": "2026-12-01",
-      "exchange_latest_date": "2026-12-02",
-      "lag_calendar_days": 1,
-      "data_status": "CHECKED_NO_NEW_TRADE"
-    }
-  ],
+  "missing_return_reference_count": 0,
+  "missing_return_references": [],
+  "global_lagging_price_date_count": 0,
+  "global_lagging_price_dates": [],
   "global_severe_lagging_price_date_count": 0,
   "global_absolute_stale_price_date_count": 0,
   "global_absolute_stale_price_dates": [],
@@ -1160,819 +834,818 @@
       "official_change_pct": 4.02
     }
   ],
-  "checked_on": "2026-12-02",
-  "fetch_error_count": 3,
+  "checked_on": "2026-12-03",
+  "fetch_error_count": 2,
   "fetch_errors": [
     "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-02",
-    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-02",
-    "Western Marine Shipyard Limited (WMSHIPYARD) historical recovery: Yahoo fallback disabled for unmapped exchange DSEBD: using the raw ticker could resolve to the wrong security"
+    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-02"
   ],
-  "global_snapshot_count": 2830,
-  "global_targeted_snapshot_count": 8,
+  "global_snapshot_count": 2835,
+  "global_targeted_snapshot_count": 0,
   "global_targeted_snapshot_error": null,
-  "global_historical_recovery_attempted_count": 1,
+  "global_historical_recovery_attempted_count": 0,
   "global_historical_recovery_succeeded_count": 0,
-  "global_checked_no_new_trade_count": 1,
+  "global_checked_no_new_trade_count": 0,
   "global_awaiting_first_completed_close_count": 0,
   "global_awaiting_first_completed_close": [],
-  "global_rejected_unfinished_snapshot_count": 362,
+  "global_rejected_unfinished_snapshot_count": 301,
   "global_rejected_unfinished_snapshots": [
     {
-      "company_name": "Airbus SE",
+      "company_name": "Caterpillar, Inc.",
+      "ticker": "CAT",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Deere & Company",
+      "ticker": "DE",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "GE Aerospace",
+      "ticker": "GE",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "RTX Corporation",
+      "ticker": "RTX",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Lockheed Martin Corporation",
+      "ticker": "LMT",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Boeing Company (The)",
+      "ticker": "BA",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "General Dynamics Corporation",
+      "ticker": "GD",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Howmet Aerospace Inc.",
+      "ticker": "HWM",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Northrop Grumman Corporation",
+      "ticker": "NOC",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Transdigm Group Inc.",
+      "ticker": "TDG",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Honeywell Aerospace Inc.",
+      "ticker": "HONA",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "L3Harris Technologies, Inc.",
+      "ticker": "LHX",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Heico Corporation",
+      "ticker": "HEI",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Rocket Lab Corporation",
+      "ticker": "RKLB",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Teledyne Technologies Incorporated",
+      "ticker": "TDY",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Axon Enterprise, Inc.",
+      "ticker": "AXON",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Arxis, Inc.",
+      "ticker": "ARXS",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Bombardier Inc. Class A",
+      "ticker": "BBD.A",
+      "exchange": "TSX",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "FTAI Aviation Ltd.",
+      "ticker": "FTAI",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Curtiss-Wright Corporation",
+      "ticker": "CW",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Textron Inc.",
+      "ticker": "TXT",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Embraer S.A.",
+      "ticker": "EMBJ3",
+      "exchange": "BMFBOVESPA",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Crane Company",
+      "ticker": "CR",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Huntington Ingalls Industries, Inc.",
+      "ticker": "HII",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "BWX Technologies, Inc.",
+      "ticker": "BWXT",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Moog Inc.",
+      "ticker": "MOG.A",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Leonardo DRS, Inc.",
+      "ticker": "DRS",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Loar Holdings Inc.",
+      "ticker": "LOAR",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Amentum Holdings, Inc.",
+      "ticker": "AMTM",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Hexcel Corporation",
+      "ticker": "HXL",
+      "exchange": "NYSE",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Kratos Defense & Security Solutions, Inc.",
+      "ticker": "KTOS",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "AeroVironment, Inc.",
+      "ticker": "AVAV",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Mercury Systems Inc",
+      "ticker": "MRCY",
+      "exchange": "NASDAQ",
+      "price_date": "2026-12-02",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "AAR Corp.",
       "ticker": "AIR",
-      "exchange": "EURONEXT",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Rolls-Royce Holdings plc",
-      "ticker": "RR.",
-      "exchange": "LSE",
+      "company_name": "Mirion Technologies, Inc.",
+      "ticker": "MIR",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Safran SA",
-      "ticker": "SAF",
-      "exchange": "EURONEXT",
+      "company_name": "Beta Technologies, Inc.",
+      "ticker": "BETA",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "BAE Systems plc",
-      "ticker": "BA.",
-      "exchange": "LSE",
+      "company_name": "Karman Holdings Inc.",
+      "ticker": "KRMN",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Thales SA",
-      "ticker": "HO",
-      "exchange": "EURONEXT",
+      "company_name": "Joby Aviation, Inc.",
+      "ticker": "JOBY",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Rheinmetall AG",
-      "ticker": "RHM",
-      "exchange": "XETR",
+      "company_name": "Firefly Aerospace Inc.",
+      "ticker": "FLY",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Saab AB Class B",
-      "ticker": "SAAB_B",
-      "exchange": "OMXSTO",
+      "company_name": "OSI Systems, Inc.",
+      "ticker": "OSIS",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Elbit Systems Ltd",
-      "ticker": "ESLT",
-      "exchange": "TASE",
+      "company_name": "Astronics Corporation",
+      "ticker": "ATRO",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Leonardo SpA",
-      "ticker": "LDO",
-      "exchange": "MIL",
+      "company_name": "Archer Aviation Inc.",
+      "ticker": "ACHR",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Kongsberg Gruppen ASA",
-      "ticker": "KOG",
-      "exchange": "OSL",
+      "company_name": "Intuitive Machines, Inc.",
+      "ticker": "LUNR",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Aselsan Elektronik Sanayi ve Ticaret A.S. Class B",
-      "ticker": "ASELS",
-      "exchange": "BIST",
+      "company_name": "Ducommun Incorporated",
+      "ticker": "DCO",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Dassault Aviation SA",
-      "ticker": "AM",
-      "exchange": "EURONEXT",
+      "company_name": "AEVEX Corp.",
+      "ticker": "AVEX",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "MTU Aero Engines AG",
-      "ticker": "MTX",
-      "exchange": "XETR",
+      "company_name": "Redwire Corporation",
+      "ticker": "RDW",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "HENSOLDT AG",
-      "ticker": "HAG",
-      "exchange": "XETR",
+      "company_name": "Applied Aerospace & Defense, Inc.",
+      "ticker": "AADX",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "CSG N.V.",
-      "ticker": "CSG",
-      "exchange": "EURONEXT",
+      "company_name": "Magellan Aerospace Corporation",
+      "ticker": "MAL",
+      "exchange": "TSX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Melrose Industries PLC",
-      "ticker": "MRO",
-      "exchange": "LSE",
+      "company_name": "Cadre Holdings, Inc.",
+      "ticker": "CDRE",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "RENK Group AG",
-      "ticker": "R3NK",
-      "exchange": "XETR",
+      "company_name": "National Presto Industries, Inc.",
+      "ticker": "NPK",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "QinetiQ Group plc",
-      "ticker": "QQ.",
-      "exchange": "LSE",
+      "company_name": "Kraken Robotics Inc",
+      "ticker": "PNG",
+      "exchange": "TSXV",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "LISI SA",
-      "ticker": "FII",
-      "exchange": "EURONEXT",
+      "company_name": "Smith & Wesson Brands, Inc.",
+      "ticker": "SWBI",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Exail Technologies SA",
-      "ticker": "EXA",
-      "exchange": "EURONEXT",
+      "company_name": "York Space Systems Inc.",
+      "ticker": "YSS",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "COLT CZ GROUP SE",
-      "ticker": "COLT",
-      "exchange": "PSECZ",
+      "company_name": "Park Aerospace Corp.",
+      "ticker": "PKE",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Sensofusion Oyj",
-      "ticker": "SENSO",
-      "exchange": "OMXHEX",
+      "company_name": "TAT Technologies Ltd.",
+      "ticker": "TATT",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Bet Shemesh Engines Holdings (1997) Ltd.",
-      "ticker": "BSEN",
-      "exchange": "TASE",
+      "company_name": "Eve Holding, Inc.",
+      "ticker": "EVEX",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Avio SpA",
-      "ticker": "AVIO",
-      "exchange": "MIL",
+      "company_name": "Satellogic Inc.",
+      "ticker": "SATL",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Bodycote plc",
-      "ticker": "BOY",
-      "exchange": "LSE",
+      "company_name": "Innovative Solutions and Support, Inc.",
+      "ticker": "IA",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Chemring Group PLC",
-      "ticker": "CHG",
-      "exchange": "LSE",
+      "company_name": "Outdoor Holding Company",
+      "ticker": "POWW",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "VINCORION SE",
-      "ticker": "V1NC",
-      "exchange": "XETR",
+      "company_name": "Powerus Corporation",
+      "ticker": "PUSA",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Avon Technologies PLC",
-      "ticker": "AVON",
-      "exchange": "LSE",
+      "company_name": "Maritime Launch Services Inc",
+      "ticker": "MAXQ",
+      "exchange": "TSX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "FACC AG",
-      "ticker": "FACC",
-      "exchange": "VIE",
+      "company_name": "Volatus Aerospace Inc.",
+      "ticker": "FLT",
+      "exchange": "TSX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Cohort plc",
-      "ticker": "CHRT",
-      "exchange": "LSE",
+      "company_name": "Virgin Galactic Holdings, Inc.",
+      "ticker": "SPCE",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Aerostar SA",
-      "ticker": "ARS",
-      "exchange": "BVB",
+      "company_name": "Quantum Space, Inc.",
+      "ticker": "QSPC",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Figeac Aero SA",
-      "ticker": "FGA",
-      "exchange": "EURONEXT",
+      "company_name": "Taurus Armas S.A.",
+      "ticker": "TASA3",
+      "exchange": "BMFBOVESPA",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Ashot Ashkelon Industries Ltd.",
-      "ticker": "ASHO",
-      "exchange": "TASE",
+      "company_name": "AirBoss of America Corporation",
+      "ticker": "BOS",
+      "exchange": "TSX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Aryt Industries Ltd.",
-      "ticker": "ARYT",
-      "exchange": "TASE",
+      "company_name": "AIRO Group Holdings, Inc.",
+      "ticker": "AIRO",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "MS International PLC",
-      "ticker": "MSI",
-      "exchange": "LSE",
+      "company_name": "SIFCO Industries, Inc.",
+      "ticker": "SIF",
+      "exchange": "AMEX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Gabler Group AG",
-      "ticker": "XK4",
-      "exchange": "XETR",
+      "company_name": "New Horizon Aircraft Ltd.",
+      "ticker": "HOVR",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Smart Shooter Ltd.",
-      "ticker": "SMSH",
-      "exchange": "TASE",
+      "company_name": "Coda Octopus Group, Inc.",
+      "ticker": "CODA",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Altinay Savunma Teknolojileri A.S.",
-      "ticker": "ALTNY",
-      "exchange": "BIST",
+      "company_name": "Byrna Technologies, Inc.",
+      "ticker": "BYRN",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "CTT Systems AB",
-      "ticker": "CTT",
-      "exchange": "OMXSTO",
+      "company_name": "CPI Aerostructures, Inc.",
+      "ticker": "CVU",
+      "exchange": "AMEX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Fjord Defence Group ASA",
-      "ticker": "DFENS",
-      "exchange": "OSL",
+      "company_name": "Vertical Aerospace Ltd.",
+      "ticker": "EVTL",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Latecoere SA",
-      "ticker": "LAT",
-      "exchange": "EURONEXT",
+      "company_name": "Safe Pro Group Inc.",
+      "ticker": "SPAI",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "NSE SA",
-      "ticker": "ALNSE",
-      "exchange": "EURONEXT",
+      "company_name": "Momentus Inc.",
+      "ticker": "MNTS",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Primoco UAV SE",
-      "ticker": "PRIUA",
-      "exchange": "PSECZ",
+      "company_name": "Senstar Technologies Corporation",
+      "ticker": "SNT",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "SDT Uzay ve Savunma Teknolojileri A.S.",
-      "ticker": "SDTTR",
-      "exchange": "BIST",
+      "company_name": "VirTra, Inc.",
+      "ticker": "VTSI",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Axvik Group AB",
-      "ticker": "AXVIK",
-      "exchange": "OMXSTO",
+      "company_name": "First Breach Inc.",
+      "ticker": "FBDT",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "IAR SA",
-      "ticker": "IARV",
-      "exchange": "BVB",
+      "company_name": "AgEagle Aerial Systems, Inc.",
+      "ticker": "UAVS",
+      "exchange": "AMEX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "DSIT Solutions Ltd.",
-      "ticker": "DSIT",
-      "exchange": "TASE",
+      "company_name": "Mobilicom Limited",
+      "ticker": "MOB",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "SOGECLAIR SA",
-      "ticker": "ALSOG",
-      "exchange": "EURONEXT",
+      "company_name": "Intellistake Technologies Corp.",
+      "ticker": "ISTK",
+      "exchange": "CSE",
       "price_date": "2026-12-02",
       "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Scandinavian Astor Group AB",
-      "ticker": "ASTOR",
-      "exchange": "NGM",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "VANEA AG",
-      "ticker": "VAD",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Liftero S.A.",
-      "ticker": "LFR",
-      "exchange": "GPW",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "CI Systems (Israel) Ltd.",
-      "ticker": "CISY",
-      "exchange": "TASE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Defence Holdings Plc",
-      "ticker": "ALRT",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Imco Industries Ltd.",
-      "ticker": "IMCO",
-      "exchange": "TASE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Turbomecanica SA",
-      "ticker": "TBM",
-      "exchange": "BVB",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "RSL Electronics Ltd.",
-      "ticker": "RSEL",
-      "exchange": "TASE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "AVTECH Sweden AB",
-      "ticker": "AVT_B",
-      "exchange": "OMXSTO",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "BactiQuant A/S",
-      "ticker": "BACTIQ",
-      "exchange": "OMXCOP",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "same_day_session_not_completed:market"
-    },
-    {
-      "company_name": "Croma Security Solutions Group PLC",
-      "ticker": "CSSG",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
+      "reason": "session_not_completed:market"
     },
     {
-      "company_name": "Drone Volt SA",
-      "ticker": "ALDRV",
-      "exchange": "EURONEXT",
+      "company_name": "Air Industries Group",
+      "ticker": "AIRI",
+      "exchange": "AMEX",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Tonner Drones S.A.",
-      "ticker": "ALTD",
-      "exchange": "EURONEXT",
+      "company_name": "Rantizo",
+      "ticker": "RNTZ",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Serstech AB",
-      "ticker": "SERT",
-      "exchange": "OMXSTO",
+      "company_name": "DUKE Robotics Corp.",
+      "ticker": "DUKR",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Velocity Composites Plc",
-      "ticker": "VEL",
-      "exchange": "LSE",
+      "company_name": "Astrotech Corporation",
+      "ticker": "ASTC",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Windar Photonics Plc",
-      "ticker": "WPHO",
-      "exchange": "LSE",
+      "company_name": "Liberty Defense Holdings Ltd.",
+      "ticker": "SCAN",
+      "exchange": "TSXV",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Thruvision Group PLC",
-      "ticker": "THRU",
-      "exchange": "LSE",
+      "company_name": "Applied Materials, Inc.",
+      "ticker": "AMAT",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Danish Aerospace and Defence Company A/S",
-      "ticker": "DADC",
-      "exchange": "OMXCOP",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "same_day_session_not_completed:market"
     },
     {
       "company_name": "Lam Research Corporation",
       "ticker": "LRCX",
       "exchange": "NASDAQ",
       "price_date": "2026-12-02",
-      "market_session": "pre_market",
+      "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Siemens AG",
-      "ticker": "SIE",
-      "exchange": "XETR",
+      "company_name": "Parker-Hannifin Corporation",
+      "ticker": "PH",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Atlas Copco AB Class A",
-      "ticker": "ATCO_A",
-      "exchange": "OMXSTO",
+      "company_name": "Trane Technologies plc",
+      "ticker": "TT",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Volvo AB Class A",
-      "ticker": "VOLV_A",
-      "exchange": "OMXSTO",
+      "company_name": "Johnson Controls International plc",
+      "ticker": "JCI",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Sandvik AB",
-      "ticker": "SAND",
-      "exchange": "OMXSTO",
+      "company_name": "Honeywell International Inc.",
+      "ticker": "HON",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "ASM International N.V.",
-      "ticker": "ASM",
-      "exchange": "EURONEXT",
+      "company_name": "PACCAR Inc.",
+      "ticker": "PCAR",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Epiroc AB Class A",
-      "ticker": "EPI_A",
-      "exchange": "OMXSTO",
+      "company_name": "Westinghouse Air Brake Technologies Corporation",
+      "ticker": "WAB",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Alfa Laval AB",
-      "ticker": "ALFA",
-      "exchange": "OMXSTO",
+      "company_name": "Carrier Global Corporation",
+      "ticker": "CARR",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Wartsila Oyj Abp",
-      "ticker": "WRT1V",
-      "exchange": "OMXHEX",
+      "company_name": "Ingersoll Rand Inc.",
+      "ticker": "IR",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Metso Corporation",
-      "ticker": "METSO",
-      "exchange": "OMXHEX",
+      "company_name": "Veralto Corp",
+      "ticker": "VLTO",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "BE Semiconductor Industries N.V.",
-      "ticker": "BESI",
-      "exchange": "EURONEXT",
+      "company_name": "Dover Corporation",
+      "ticker": "DOV",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "Lifco AB Class B",
-      "ticker": "LIFCO_B",
-      "exchange": "OMXSTO",
+      "company_name": "Jabil Inc.",
+      "ticker": "JBL",
+      "exchange": "NYSE",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
     {
-      "company_name": "GEA Group Aktiengesellschaft",
-      "ticker": "G1A",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Indutrade AB",
-      "ticker": "INDT",
-      "exchange": "OMXSTO",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "NIBE Industrier AB Class B",
-      "ticker": "NIBE_B",
-      "exchange": "OMXSTO",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "ANDRITZ AG",
-      "ticker": "ANDR",
-      "exchange": "VIE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "IMI plc",
-      "ticker": "IMI",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Rational Aktiengesellschaft",
-      "ticker": "RAA",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Gaztransport & Technigaz SA",
-      "ticker": "GTT",
-      "exchange": "EURONEXT",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Spirax Group plc.",
-      "ticker": "SPX",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Weir PLC",
-      "ticker": "WEIR",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Konecranes Oyj",
-      "ticker": "KCR",
-      "exchange": "OMXHEX",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Babcock International Group PLC",
-      "ticker": "BAB",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Valmet Corp",
-      "ticker": "VALMT",
-      "exchange": "OMXHEX",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Mycronic AB",
-      "ticker": "MYCR",
-      "exchange": "OMXSTO",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "TKMS AG & Co. KGaA",
-      "ticker": "TKMS",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Rotork plc",
-      "ticker": "ROR",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Kongsberg Maritime ASA",
-      "ticker": "KMAR",
-      "exchange": "OSL",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Interpump Group S.p.A.",
-      "ticker": "IP",
-      "exchange": "MIL",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Alstom SA",
-      "ticker": "ALO",
-      "exchange": "EURONEXT",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Renishaw plc",
-      "ticker": "RSW",
-      "exchange": "LSE",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "KION GROUP AG",
-      "ticker": "KGX",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "DMG MORI Aktiengesellschaft",
-      "ticker": "GIL",
-      "exchange": "XETR",
-      "price_date": "2026-12-02",
-      "market_session": "market",
-      "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "Danieli & C. Officine Meccaniche S.p.A.",
-      "ticker": "DAN",
-      "exchange": "MIL",
+      "company_name": "Symbotic Inc.",
+      "ticker": "SYM",
+      "exchange": "NASDAQ",
       "price_date": "2026-12-02",
       "market_session": "market",
       "reason": "official_session_not_closed"
@@ -1980,144 +1653,154 @@
   ],
   "global_discarded_invalid_previous_count": 0,
   "global_discarded_invalid_previous": [],
-  "update_scope": "SAFE_REFRESH",
-  "refreshed_completed_global_count": 397,
-  "preserved_open_or_unknown_global_count": 362,
+  "update_scope": "ALL",
+  "refreshed_completed_global_count": 455,
+  "preserved_open_or_unknown_global_count": 301,
   "global_exchange_completed_reference_dates": {
     "ADX": "2026-12-01",
     "AMEX": "2026-12-01",
+    "AQUIS": "2026-12-02",
     "ASX": "2026-12-02",
-    "ATHEX": "2026-12-01",
-    "BCBA": "2026-12-01",
-    "BET": "2026-12-01",
-    "BIST": "2026-11-27",
-    "BME": "2026-12-01",
+    "ATHEX": "2026-12-02",
+    "BET": "2026-12-02",
+    "BIST": "2026-12-02",
+    "BME": "2026-12-02",
     "BMFBOVESPA": "2026-12-01",
     "BSE": "2026-12-02",
-    "BVB": "2026-11-27",
+    "BSESOF": "2026-12-02",
+    "BSSE": "2026-12-02",
+    "BVB": "2026-12-02",
+    "BVMT": "2026-12-02",
     "CSE": "2026-12-01",
     "CSELK": "2026-12-02",
-    "CSEMA": "2026-12-01",
+    "CSEMA": "2026-12-02",
     "DSEBD": "2026-12-02",
-    "EGX": "2026-12-01",
-    "EURONEXT": "2026-12-01",
-    "GPW": "2026-12-01",
+    "EGX": "2026-12-02",
+    "EURONEXT": "2026-12-02",
+    "FSE": "2026-12-02",
+    "GPW": "2026-12-02",
     "HKEX": "2026-12-02",
     "HNX": "2026-12-02",
     "HOSE": "2026-12-02",
     "IDX": "2026-12-02",
-    "JSE": "2026-12-01",
+    "JSE": "2026-12-02",
     "KRX": "2026-12-02",
     "KSE": "2026-12-02",
-    "LSE": "2026-12-01",
-    "MIL": "2026-12-01",
-    "MSX": "2026-11-29",
+    "LJSE": "2026-12-02",
+    "LSE": "2026-12-02",
+    "MIL": "2026-12-02",
+    "MSX": "2026-12-02",
     "MYX": "2026-12-02",
     "NAG": "2026-12-02",
     "NASDAQ": "2026-12-01",
-    "NGM": "2026-12-01",
+    "NGM": "2026-12-02",
     "NSE": "2026-12-02",
-    "NSEKE": "2026-11-27",
-    "NSENG": "2026-12-01",
+    "NSEKE": "2026-12-02",
+    "NSENG": "2026-12-02",
     "NYSE": "2026-12-01",
     "NZX": "2026-12-02",
-    "OMXCOP": "2026-12-01",
-    "OMXHEX": "2026-12-01",
-    "OMXSTO": "2026-12-01",
+    "OMXCOP": "2026-12-02",
+    "OMXHEX": "2026-12-02",
+    "OMXRSE": "2026-12-02",
+    "OMXSTO": "2026-12-02",
     "OMXTSE": "2026-12-01",
-    "OSL": "2026-12-01",
+    "OSL": "2026-12-02",
     "PSE": "2026-12-02",
-    "PSECZ": "2026-12-01",
+    "PSECZ": "2026-12-02",
     "PSX": "2026-12-02",
     "SET": "2026-12-02",
     "SGX": "2026-12-02",
-    "SIX": "2026-12-01",
+    "SIX": "2026-12-02",
     "SSE": "2026-12-02",
     "SZSE": "2026-12-02",
-    "TADAWUL": "2026-11-29",
-    "TASE": "2026-12-01",
+    "TADAWUL": "2026-12-02",
+    "TASE": "2026-12-02",
     "TPEX": "2026-12-02",
     "TSE": "2026-12-02",
     "TSX": "2026-12-01",
     "TSXV": "2026-12-01",
     "TWSE": "2026-12-02",
     "UPCOM": "2026-12-02",
-    "VIE": "2026-12-01",
-    "XETR": "2026-12-01",
-    "ZSE": "2026-12-01"
+    "VIE": "2026-12-02",
+    "XETR": "2026-12-02",
+    "ZSE": "2026-12-02"
   },
   "global_exchange_latest_completed_dates": {
     "ADX": "2026-12-01",
     "AMEX": "2026-12-01",
+    "AQUIS": "2026-12-02",
     "ASX": "2026-12-02",
-    "ATHEX": "2026-12-01",
-    "BCBA": "2026-12-01",
-    "BET": "2026-12-01",
-    "BIST": "2026-11-27",
-    "BME": "2026-12-01",
+    "ATHEX": "2026-12-02",
+    "BET": "2026-12-02",
+    "BIST": "2026-12-02",
+    "BME": "2026-12-02",
     "BMFBOVESPA": "2026-12-01",
     "BSE": "2026-12-02",
-    "BVB": "2026-11-27",
+    "BSESOF": "2026-12-02",
+    "BSSE": "2026-12-02",
+    "BVB": "2026-12-02",
+    "BVMT": "2026-12-02",
     "CSE": "2026-12-01",
     "CSELK": "2026-12-02",
-    "CSEMA": "2026-12-01",
+    "CSEMA": "2026-12-02",
     "DSEBD": "2026-12-02",
-    "EGX": "2026-12-01",
-    "EURONEXT": "2026-12-01",
-    "GPW": "2026-12-01",
+    "EGX": "2026-12-02",
+    "EURONEXT": "2026-12-02",
+    "FSE": "2026-12-02",
+    "GPW": "2026-12-02",
     "HKEX": "2026-12-02",
     "HNX": "2026-12-02",
     "HOSE": "2026-12-02",
     "IDX": "2026-12-02",
-    "JSE": "2026-12-01",
+    "JSE": "2026-12-02",
     "KRX": "2026-12-02",
     "KSE": "2026-12-02",
-    "LSE": "2026-12-01",
-    "MIL": "2026-12-01",
-    "MSX": "2026-11-29",
+    "LJSE": "2026-12-02",
+    "LSE": "2026-12-02",
+    "MIL": "2026-12-02",
+    "MSX": "2026-12-02",
     "MYX": "2026-12-02",
     "NAG": "2026-12-02",
     "NASDAQ": "2026-12-01",
-    "NGM": "2026-12-01",
+    "NGM": "2026-12-02",
     "NSE": "2026-12-02",
-    "NSEKE": "2026-11-27",
-    "NSENG": "2026-12-01",
+    "NSEKE": "2026-12-02",
+    "NSENG": "2026-12-02",
     "NYSE": "2026-12-01",
     "NZX": "2026-12-02",
-    "OMXCOP": "2026-12-01",
-    "OMXHEX": "2026-12-01",
-    "OMXSTO": "2026-12-01",
+    "OMXCOP": "2026-12-02",
+    "OMXHEX": "2026-12-02",
+    "OMXRSE": "2026-12-02",
+    "OMXSTO": "2026-12-02",
     "OMXTSE": "2026-12-01",
-    "OSL": "2026-12-01",
+    "OSL": "2026-12-02",
     "PSE": "2026-12-02",
-    "PSECZ": "2026-12-01",
+    "PSECZ": "2026-12-02",
     "PSX": "2026-12-02",
     "SET": "2026-12-02",
     "SGX": "2026-12-02",
-    "SIX": "2026-12-01",
+    "SIX": "2026-12-02",
     "SSE": "2026-12-02",
     "SZSE": "2026-12-02",
-    "TADAWUL": "2026-11-29",
-    "TASE": "2026-12-01",
+    "TADAWUL": "2026-12-02",
+    "TASE": "2026-12-02",
     "TPEX": "2026-12-02",
     "TSE": "2026-12-02",
     "TSX": "2026-12-01",
     "TSXV": "2026-12-01",
     "TWSE": "2026-12-02",
     "UPCOM": "2026-12-02",
-    "VIE": "2026-12-01",
-    "XETR": "2026-12-01",
-    "ZSE": "2026-12-01"
+    "VIE": "2026-12-02",
+    "XETR": "2026-12-02",
+    "ZSE": "2026-12-02"
   },
   "priority_coverage_expected_count": 15,
   "priority_coverage_present_count": 15,
   "priority_coverage_missing": [],
-  "global_price_date_count": 759,
+  "global_price_date_count": 756,
   "global_price_date_missing_count": 0,
   "global_price_date_distribution": {
-    "2026-11-27": 40,
-    "2026-11-29": 10,
-    "2026-12-01": 623,
-    "2026-12-02": 86
+    "2026-12-01": 301,
+    "2026-12-02": 455
   }
 }
