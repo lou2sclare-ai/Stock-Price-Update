@@ -1,107 +1,107 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "added_count": 2,
-  "removed_count": 118,
+  "removed_count": 88,
   "added": [
     {
       "key": [
-        "CHINA",
-        "SZSE",
-        "301661"
+        "NORWAY",
+        "OSL",
+        "NGS"
       ],
-      "company_name": "SUZHOU LIEQI INTELLIGENT EQUIP CO",
+      "company_name": "Nord Gas Solutions",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "JAPAN",
-        "TSE",
-        "7438"
+        "FINLAND",
+        "OMXHEX",
+        "TDRILL"
       ],
-      "company_name": "KONDOTEC INC.",
+      "company_name": "T-Drill Oyj",
       "research_sector": "MACHINERY"
     }
   ],
   "removed": [
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "ASELS"
+        "GERMANY",
+        "EURONEXT",
+        "MLHK"
       ],
-      "company_name": "Aselsan Elektronik Sanayi ve Ticaret A.S. Class B",
+      "company_name": "H&K AG",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "ALTNY"
+        "SPAIN",
+        "EURONEXT",
+        "ALUAV"
       ],
-      "company_name": "Altinay Savunma Teknolojileri A.S.",
+      "company_name": "Embention Sistemas Inteligentes SA",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "8115"
+        "ROMANIA",
+        "BVB",
+        "RORX"
       ],
-      "company_name": "Qingda Oriental Group Co. Ltd. Class H",
+      "company_name": "Romaero SA",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TAIWAN",
-        "TWSE",
-        "4572"
+        "ISRAEL",
+        "TASE",
+        "CNDO"
       ],
-      "company_name": "Drewloong Precision, Inc.",
+      "company_name": "Cando Drones Ltd.",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "SDTTR"
+        "ITALY",
+        "MIL",
+        "PAG"
       ],
-      "company_name": "SDT Uzay ve Savunma Teknolojileri A.S.",
+      "company_name": "Porto Aviation Group S.P.A.",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "439"
+        "ITALY",
+        "MIL",
+        "ELB"
       ],
-      "company_name": "Genesis Scale Holdings Limited",
+      "company_name": "EdgeLab S.p.A.",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "JAPAN",
-        "NAG",
-        "6111"
+        "PORTUGAL",
+        "EURONEXT",
+        "MLAAT"
       ],
-      "company_name": "Asahi-Seiki Manufacturing Co., Ltd.",
+      "company_name": "Azorean-Aquatic Technologies SA",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "7558"
+        "ROMANIA",
+        "BVB",
+        "AVIO"
       ],
-      "company_name": "Bryton, Inc.",
+      "company_name": "Avioane Craiova SA",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "AUSTRALIA",
-        "ASX",
-        "HCL"
+        "ISRAEL",
+        "TASE",
+        "AXN"
       ],
-      "company_name": "HighCom Limited",
+      "company_name": "Axon Vision Ltd.",
       "research_sector": "DEFENSE"
     },
     {
@@ -115,974 +115,704 @@
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "TTRAK"
+        "SWITZERLAND",
+        "SIX",
+        "SWTQ"
       ],
-      "company_name": "Turk Traktor ve Ziraat Makineleri A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "RUSSIAN FEDERATION",
-        "RUS",
-        "VSYD"
-      ],
-      "company_name": "Viborgskii sudostr. Zavod",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "HEXIND"
-      ],
-      "company_name": "Hextar Industries Bhd",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "DOFRB"
-      ],
-      "company_name": "DOF Robotik Sanayi Anonim Sirketi",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
-        "SGX",
-        "1J4"
-      ],
-      "company_name": "JEP Holdings Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "OZATD"
-      ],
-      "company_name": "OZATA DENIZCILIK SANAYI VE TICARET AS",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "57"
-      ],
-      "company_name": "Chen Hsong Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "KARSN"
-      ],
-      "company_name": "Karsan Otomotiv Sanayii ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "TMSN"
-      ],
-      "company_name": "Tumosan Motor Ve Traktor Sanayi AS",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "HATSN"
-      ],
-      "company_name": "Hat-San Gemi Insaa Bakim Onarim Deniz Nakliyat Sanayi ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "SLP"
-      ],
-      "company_name": "SLP Resources Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "641"
-      ],
-      "company_name": "CHTC Fong's International Company Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "SAFKR"
-      ],
-      "company_name": "Safkar Ege Cooling Air Conditioning Cold Air Tes.Ihr.Ith.A.S",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "KATMR"
-      ],
-      "company_name": "Katmerciler Arac Ustu Ekipman Sanayi ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "1673"
-      ],
-      "company_name": "Huazhang Technology Holding Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "6346"
-      ],
-      "company_name": "Kikukawa Enterprise,Inc.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "NORWAY",
-        "OSL",
-        "ININ"
-      ],
-      "company_name": "Inin Group AS",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "BVSAN"
-      ],
-      "company_name": "BULBULOGLU VINC SANAYI VE TICARET A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "NAG",
-        "6142"
-      ],
-      "company_name": "Fuji Seiko Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TPEX",
-        "7944"
-      ],
-      "company_name": "Greenharvest Co. Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "6396"
-      ],
-      "company_name": "Unozawa-Gumi Iron Works, Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "BURVA"
-      ],
-      "company_name": "Burcelik Vana Sanayi ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "HKTM"
-      ],
-      "company_name": "HIDROPAR HAREKET KONTROL TEKNOLOJILERI MERKEZI SANAYI VE TICARET ANONIM SIRKETI",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
-        "SGX",
-        "1Y1"
-      ],
-      "company_name": "9R Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "NAG",
-        "6225"
-      ],
-      "company_name": "Ecology and Combustion Inc.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "IMASM"
-      ],
-      "company_name": "IMAS Makina Sanayi Anonim Sirketi",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "KLMSN"
-      ],
-      "company_name": "Klimasan Klima Sanayi ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "MAKTK"
-      ],
-      "company_name": "Makina Takim Endustrisi A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "MANAS"
-      ],
-      "company_name": "Manas Enerji Yonetimi Sanayi ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "SNICA"
-      ],
-      "company_name": "Sanica Isi Sanayi A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "MEKAG"
-      ],
-      "company_name": "Meka Global Makine Imalat Sanayi Ve Ticaret A.S.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
-        "NASDAQ",
-        "TRSG"
-      ],
-      "company_name": "Tungray Technologies Inc",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "EPB"
-      ],
-      "company_name": "EPB Group Berhad",
+      "company_name": "Schweiter Technologies AG",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "AUSTRALIA",
         "ASX",
-        "ZGL"
+        "TTT"
       ],
-      "company_name": "Zicom Group Limited",
+      "company_name": "Titomic Ltd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "ASM"
+        "ARGENTINA",
+        "BCBA",
+        "MIRG"
       ],
-      "company_name": "ASM Automation Group Berhad",
+      "company_name": "Mirgor SA Class C",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "FRANCE",
         "EURONEXT",
-        "MLOCT"
+        "ALGEV"
       ],
-      "company_name": "Octopus Biosafety SA",
+      "company_name": "Gevelot SA",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "KHERIAAUTO"
+        "ITALY",
+        "MIL",
+        "NOVA"
       ],
-      "company_name": "Kheria Autocomp Limited",
+      "company_name": "Novamarine S.P.A.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "SHTL"
+        "ITALY",
+        "MIL",
+        "OMER"
       ],
-      "company_name": "Shining Tools Ltd.",
+      "company_name": "OMER S.p.a.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "SERBIA",
-        "BELEX",
-        "GFOM"
+        "ISRAEL",
+        "TASE",
+        "AMD"
       ],
-      "company_name": "Gosa FOM a.d.",
+      "company_name": "Amiad Water Systems Ltd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "EMKEL"
+        "ISRAEL",
+        "TASE",
+        "CONX"
       ],
-      "company_name": "Emek Elektrik Endustrisi A.S.",
+      "company_name": "Conexa (A.L) Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "ATIL"
+        "MALAYSIA",
+        "MYX",
+        "UNIMECH"
       ],
-      "company_name": "Apollo Techno Industries Limited",
+      "company_name": "Unimech Group Bhd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "SBVCL"
+        "AUSTRALIA",
+        "ASX",
+        "AAL"
       ],
-      "company_name": "Shri Balaji Valve Components Limited",
+      "company_name": "Alfabs Australia Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "VIETNAM",
-        "UPCOM",
-        "CKA"
+        "MALAYSIA",
+        "MYX",
+        "PMIBHD"
       ],
-      "company_name": "An Giang Mechanical Joint Stock Co",
+      "company_name": "Pan Merchant Bhd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "THAILAND",
-        "SET",
-        "PK"
+        "SWEDEN",
+        "OMXSTO",
+        "FLEXQ"
       ],
-      "company_name": "PATKOL Public Co. Ltd.",
+      "company_name": "FlexQube AB",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "ROMANIA",
-        "BVB",
-        "MECF"
+        "UNITED STATES",
+        "NASDAQ",
+        "RPID"
       ],
-      "company_name": "Mecanica Ceahlau SA",
+      "company_name": "Rapid Micro Biosystems, Inc.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ITALY",
+        "MIL",
+        "ESAU"
+      ],
+      "company_name": "Esautomotion SpA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "6118"
+      ],
+      "company_name": "Austar Lifesciences Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ISRAEL",
+        "TASE",
+        "LHIS"
+      ],
+      "company_name": "Lachish Industries Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FRANCE",
+        "EURONEXT",
+        "ALNSC"
+      ],
+      "company_name": "NSC Groupe SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "SWITZERLAND",
+        "SIX",
+        "STRN"
+      ],
+      "company_name": "Schlatter Industries AG",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "JAPAN",
+        "TSE",
+        "6342"
+      ],
+      "company_name": "Taihei Machinery Works, Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "TUNISIA",
+        "BVMT",
+        "STPAP"
+      ],
+      "company_name": "Sotipapier SA",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "TAIWAN",
         "TPEX",
-        "7443"
+        "4544"
       ],
-      "company_name": "Fluxtek International Corp.",
+      "company_name": "Chun Zu Machinery Industry Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "CBC"
+      ],
+      "company_name": "Carbochim SA",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "HONG KONG",
         "HKEX",
-        "2363"
+        "8080"
       ],
-      "company_name": "Tongda Hong Tai Holdings Ltd",
+      "company_name": "North Asia Strategic Holdings Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "VIETNAM",
-        "HOSE",
-        "SHA"
+        "ARGENTINA",
+        "BCBA",
+        "AGRO"
       ],
-      "company_name": "Sonha Saigon JSC",
+      "company_name": "Agrometal SA",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "VIETNAM",
-        "HOSE",
-        "VTB"
+        "ISRAEL",
+        "TASE",
+        "BITC"
       ],
-      "company_name": "Viettronics Tan Binh JSC",
+      "company_name": "Bitcore Capital Group Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ITALY",
+        "MIL",
+        "GEL"
+      ],
+      "company_name": "GEL SpA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "POLAND",
+        "GPW",
+        "BLT"
+      ],
+      "company_name": "Balticon SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "SWEDEN",
+        "OMXSTO",
+        "BAWAT"
+      ],
+      "company_name": "Bawat Water Technologies AB",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FINLAND",
+        "OMXHEX",
+        "ELEAV"
+      ],
+      "company_name": "Elecster Oyj Class A",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "SWEDEN",
+        "NGM",
+        "FRWA.B"
+      ],
+      "company_name": "Frontwalker AB Class B",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ISRAEL",
+        "TASE",
+        "SCDX"
+      ],
+      "company_name": "Scodix Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ISRAEL",
+        "TASE",
+        "PRKM"
+      ],
+      "company_name": "PARKOMAT INTERNATIONAL LTD",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "SWEDEN",
+        "NGM",
+        "RMDX"
+      ],
+      "company_name": "Railway Metrics and Dynamics Sweden AB",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FRANCE",
+        "EURONEXT",
+        "ALUVI"
+      ],
+      "company_name": "UV GERMI Societe Anonyme",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ITALY",
+        "MIL",
+        "LTX"
+      ],
+      "company_name": "Litix S.p.A.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CANADA",
+        "CSE",
+        "KLN"
+      ],
+      "company_name": "Kleen HY-DRO-GEN Inc.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "INDIA",
         "BSE",
-        "COMRADE"
+        "VJLAXMIE"
       ],
-      "company_name": "Comrade Appliances Limited",
+      "company_name": "Veejay Lakshmi Engineering Works Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "POLAND",
+        "GPW",
+        "AGP"
+      ],
+      "company_name": "AGROMEP Spolka Akcyjna",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "POLAND",
+        "GPW",
+        "RBS"
+      ],
+      "company_name": "Robinson Europe SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "POLAND",
+        "GPW",
+        "CMI"
+      ],
+      "company_name": "CM International SA Class BC",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FINLAND",
+        "OMXHEX",
+        "PALLAS"
+      ],
+      "company_name": "Pallas Air Plc",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "SWEDEN",
+        "NGM",
+        "ECOMB"
+      ],
+      "company_name": "ECOMB AB",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "ADISS"
+      ],
+      "company_name": "Adiss SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "FACY"
+      ],
+      "company_name": "Fabrica de Scule Rasnov SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "GURUNANAK"
+      ],
+      "company_name": "Gurunanak Agriculture India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "MIVENMACH"
+      ],
+      "company_name": "Miven Machine Tools Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FRANCE",
+        "EURONEXT",
+        "MLROT"
+      ],
+      "company_name": "Roth Mions SA",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "SLOVAKIA",
         "BSSE",
-        "1VIP01AE"
+        "1TSR01AE"
       ],
-      "company_name": "VIPO as",
+      "company_name": "SITNO AS",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "AUROIMPEX"
-      ],
-      "company_name": "Auro Impex & Chemicals Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "LATVIA",
-        "OMXRSE",
-        "RKB1R"
-      ],
-      "company_name": "Rigas Kugu Buvetava JSC",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "FRANCE",
+        "ISRAEL",
         "EURONEXT",
-        "MLSTR"
+        "PAY"
       ],
-      "company_name": "Streit Mecanique SA",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
-        "SGX",
-        "42Z"
-      ],
-      "company_name": "Eindec Corp. Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "ESTONIA",
-        "OMXTSE",
-        "SAUNA"
-      ],
-      "company_name": "Saunum Group AS",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "AUSTRALIA",
-        "ASX",
-        "T3D"
-      ],
-      "company_name": "333D Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "VIETNAM",
-        "UPCOM",
-        "SDK"
-      ],
-      "company_name": "Mechanical Engineering & Metallurgy Joint Stock Co",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "INDIA",
-        "BSE",
-        "SARTHAKIND"
-      ],
-      "company_name": "Sarthak Industries Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CROATIA",
-        "ZSE",
-        "DDJH"
-      ],
-      "company_name": "DURO DAKOVIC GRUPA d.d.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "BRAZIL",
-        "BMFBOVESPA",
-        "NORD3"
-      ],
-      "company_name": "Nordon Industrias Metalurgicas S.A.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
-        "SGX",
-        "AYV"
-      ],
-      "company_name": "Acma Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "INDIA",
-        "BSE",
-        "EPBIO"
-      ],
-      "company_name": "Ep Biocomposites Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "ROMANIA",
-        "BVB",
-        "MEOY"
-      ],
-      "company_name": "Mecanica Codlea SA",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "ROMANIA",
-        "BVB",
-        "UZC"
-      ],
-      "company_name": "Uzuc S.A.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "ASTOR"
-      ],
-      "company_name": "Astor Enerji A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "KUWAIT",
-        "KSE",
-        "CABLE"
-      ],
-      "company_name": "Gulf Cables and Electrical Industries Group Co.(K.S.C.P)",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "EUPWR"
-      ],
-      "company_name": "Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret AS",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "KLYPV"
-      ],
-      "company_name": "Kalyon Gunes Teknolojileri Uretim Anonim Sirketi",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "SARAE"
-      ],
-      "company_name": "SA-RA Enerji Insaat Ticaret ve Sanayi A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "SARKY"
-      ],
-      "company_name": "Sarkuysan Elektrolitik Bakir Sanayi ve Ticaret A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "BMGREEN"
-      ],
-      "company_name": "BM GreenTech Bhd",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "ULUSE"
-      ],
-      "company_name": "Ulusoy Elektrik Imalat Taahhut ve Ticaret AS",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "GEREL"
-      ],
-      "company_name": "Gersan Elektrik Ticaret ve Sanayi A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "PRKAB"
-      ],
-      "company_name": "Turk Prysmian Kablo ve Sistemleri A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "1787"
-      ],
-      "company_name": "Nakabohtec Corrosion Protecting Co., Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "YIGIT"
-      ],
-      "company_name": "Yigit Aku Malzemeleri Nakliyat Turizm Insaat Sanayi Ve Ticaret",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TPEX",
-        "6222"
-      ],
-      "company_name": "Li Hsuan Development & Construction Co., Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "SAYAS"
-      ],
-      "company_name": "Say Yenilenebilir Enerji Ekipmanlari Sanayi ve Ticaret A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TURKEY",
-        "BIST",
-        "EKOS"
-      ],
-      "company_name": "Ekos Teknoloji ve Elektrik AS",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "6380"
-      ],
-      "company_name": "Oriental Chain Mfg. Co., Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "1617"
-      ],
-      "company_name": "Nanfang Communication Holdings Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "8328"
-      ],
-      "company_name": "Xinyi Electric Storage Holdings Limited",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "1870"
-      ],
-      "company_name": "Green Power Group Limited",
+      "company_name": "Payton Planar Magnetics Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "CHINA",
         "HKEX",
-        "42"
+        "1597"
       ],
-      "company_name": "Northeast Electric Development Co., Ltd. Class H",
+      "company_name": "China Nature Energy Technology Holdings Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "SINGAPORE",
-        "SGX",
-        "5AI"
+        "BULGARIA",
+        "BSESOF",
+        "EMKA"
       ],
-      "company_name": "H2G Green Limited",
+      "company_name": "EMKA JSC",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "EEPL"
+        "ITALY",
+        "MIL",
+        "IRC"
       ],
-      "company_name": "Eppeltone Engineers Limited",
+      "company_name": "IRCE S.p.A.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "JAPAN",
-        "TSE",
-        "5199"
+        "PAKISTAN",
+        "PSX",
+        "SIEM"
       ],
-      "company_name": "Fuji Latex Co., Ltd.",
+      "company_name": "Siemens Pakistan Engineering Co. Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "DEL"
+        "BULGARIA",
+        "BSESOF",
+        "MONB"
       ],
-      "company_name": "Dhanashree Electronics Ltd.",
+      "company_name": "MONBAT AD",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "ALVES"
+        "NIGERIA",
+        "NSENG",
+        "EUNISELL"
       ],
-      "company_name": "Alves Kablo Sanayi ve Ticaret A. S.",
+      "company_name": "Eunisell Interlinked Plc",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "RTSPOWR"
+        "ISRAEL",
+        "TASE",
+        "ZOOZ"
       ],
-      "company_name": "RTS Power Corporation Ltd",
+      "company_name": "ZOOZ Strategy Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "SANEL"
+        "POLAND",
+        "GPW",
+        "ELQ"
       ],
-      "company_name": "San-El Muhendislik Elektrik Taahhut Sanayi ve Ticaret A.S.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "INDIA",
-        "NSE",
-        "MARCO"
-      ],
-      "company_name": "Marco Cables & Conductors Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "INDIA",
-        "NSE",
-        "ATCENERGY"
-      ],
-      "company_name": "Atc Energies System Limited",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "INDIA",
-        "BSE",
-        "SWITCHTE"
-      ],
-      "company_name": "Switching Technologies Gunther Limited",
+      "company_name": "ELQ Spolka Akcyjna",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "MALAYSIA",
         "MYX",
-        "MIDTOWN"
+        "SUCCESS"
       ],
-      "company_name": "Midtown Group Berhad",
+      "company_name": "Success Transformer Corp. Bhd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "8222"
+        "FRANCE",
+        "EURONEXT",
+        "MLBSP"
       ],
-      "company_name": "E Lighting Group Holdings Ltd",
+      "company_name": "Blue Shark Power System SA",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "ISRAEL",
+        "TASE",
+        "ELSPC"
+      ],
+      "company_name": "Elspec Engineering Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TUNISIA",
+        "BVMT",
+        "ASSAD"
+      ],
+      "company_name": "L'Accumulateur Tunisien Assad",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "AUSTRALIA",
+        "ASX",
+        "EGY"
+      ],
+      "company_name": "Energy Technologies Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "SOUTH AFRICA",
+        "JSE",
+        "C4A"
+      ],
+      "company_name": "Cables 4 Africa Holdings Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "ITALY",
+        "MIL",
+        "CFL"
+      ],
+      "company_name": "Cofle S.p.A.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "UNITED KINGDOM",
+        "AQUIS",
+        "TTA"
+      ],
+      "company_name": "Time To ACT Plc",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "HOSE",
+        "DQC"
+      ],
+      "company_name": "Dien Quang Lamp JSC",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "ITALY",
+        "MIL",
+        "ELSA"
+      ],
+      "company_name": "Elsa Solutions S.P.A.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "BULGARIA",
+        "BSESOF",
+        "ELHM"
+      ],
+      "company_name": "Elhim-Iskra JSC",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "8623"
+      ],
+      "company_name": "China Saftower International Holding Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "AUSTRALIA",
+        "ASX",
+        "RFT"
+      ],
+      "company_name": "Rectifier Technologies Ltd",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "VIETNAM",
         "HNX",
-        "TSB"
+        "SMT"
       ],
-      "company_name": "Tiasang Battery JSC",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "KENYA",
-        "NSEKE",
-        "EVRD"
-      ],
-      "company_name": "Eveready East Africa PLC",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "CHINA",
-        "SGX",
-        "AWM"
-      ],
-      "company_name": "Shanghai Turbo Enterprises Ltd.",
+      "company_name": "Sametel Corp.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "CANADA",
         "CSE",
-        "RFLX"
+        "ABND"
       ],
-      "company_name": "Reflex Advanced Materials Corp.",
+      "company_name": "Abound Energy Inc",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TURKEY",
-        "BIST",
-        "BETAE"
+        "POLAND",
+        "GPW",
+        "LUG"
       ],
-      "company_name": "Beta Enerji ve Teknoloji AS",
+      "company_name": "LUG S.A.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "VIETNAM",
-        "UPCOM",
-        "CHS"
+        "POLAND",
+        "GPW",
+        "APA"
       ],
-      "company_name": "Ho Chi Minh City Public Lighting Joint Stock Co",
+      "company_name": "APANET SA Class D",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "7758"
+        "ROMANIA",
+        "BVB",
+        "ECT"
       ],
-      "company_name": "Keelgoal Energy Co Ltd",
+      "company_name": "Grupul Industrial Electrocontact SA",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "VIETNAM",
-        "UPCOM",
-        "VTE"
+        "INDIA",
+        "NSE",
+        "VISDEM"
       ],
-      "company_name": "Vinacap Telecom Electronics Joint Stock Co",
+      "company_name": "Visdem Technosys Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "UNITED ARAB EMIRATES",
-        "ADX",
-        "ADSB"
+        "SWEDEN",
+        "OMXSTO",
+        "OXE"
       ],
-      "company_name": "Abu Dhabi Ship Building Co.",
+      "company_name": "OXE Marine AB",
       "research_sector": "SHIPBUILDING"
     },
     {
       "key": [
-        "KUWAIT",
-        "KSE",
-        "SHIP"
+        "ROMANIA",
+        "BVB",
+        "STNM"
       ],
-      "company_name": "Heavy Engineering Industries & Shipbuilding Co. (KSC)",
-      "research_sector": "SHIPBUILDING"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "TAS"
-      ],
-      "company_name": "TAS Offshore Bhd.",
+      "company_name": "Santierul Naval 2 Mai SA Mangalia",
       "research_sector": "SHIPBUILDING"
     }
   ]
