@@ -2,17 +2,16 @@
   "status": "REVIEW",
   "errors": [],
   "warnings": [
-    "급등락 검토 +57.0%: Hadron Energy, Inc. (HDRN) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다.",
-    "급등락 검토 +594.6%: CN Energy Group Inc. (CNEY) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다."
+    "급등락 검토 +51.8%: Deep Fission, Inc. (FISN) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다."
   ],
-  "row_count": 941,
+  "row_count": 933,
   "domestic_count": 268,
   "kr_priced_count": 268,
   "official_kr_return_count": 268,
-  "kr_completed_cutoff": "2026-12-11",
-  "kr_latest_price_date": "2026-12-11",
+  "kr_completed_cutoff": "2026-12-14",
+  "kr_latest_price_date": "2026-12-14",
   "kr_latest_price_date_count": 266,
-  "kr_zero_return_count": 23,
+  "kr_zero_return_count": 25,
   "kr_future_date_count": 0,
   "kr_inexact_change_count": 0,
   "kr_fetch_error_count": 2,
@@ -23,7 +22,7 @@
   "missing_price_count": 0,
   "awaiting_first_completed_close_count": 0,
   "awaiting_first_completed_close": [],
-  "missing_return_reference_count": 4,
+  "missing_return_reference_count": 3,
   "missing_return_references": [
     {
       "company_name": "T-Drill Oyj",
@@ -40,18 +39,11 @@
       "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
     },
     {
-      "company_name": "TMC TRANSFORMERS INDIA L",
+      "company_name": "TMC Transformers (India) Limited",
       "ticker": "TMCINDIA",
       "exchange": "NSE",
       "price_date": "2026-12-11",
-      "data_status": "COMPLETED_NO_COMPARISON_REFERENCE"
-    },
-    {
-      "company_name": "TMC TRANSFORMERS INDIA LIMITED",
-      "ticker": "TMCINDIA",
-      "exchange": "BSE",
-      "price_date": "2026-12-11",
-      "data_status": "COMPLETED_NO_COMPARISON_REFERENCE"
+      "data_status": "PRESERVED_OPEN_OR_UNKNOWN"
     }
   ],
   "global_lagging_price_date_count": 0,
@@ -60,352 +52,816 @@
   "global_absolute_stale_price_date_count": 0,
   "global_absolute_stale_price_dates": [],
   "global_preserved_absolute_stale_count": 0,
-  "corporate_action_adjustment_count": 42,
+  "corporate_action_adjustment_count": 143,
   "corporate_action_adjustments": [
     {
-      "company_name": "RF시스템즈",
-      "ticker": "474610",
-      "raw_previous_close": 7690.0,
-      "official_comparison_base": 7560.0,
-      "raw_close_change_pct": 0.6501950585175553,
-      "official_change_pct": 2.38
+      "company_name": "HD건설기계",
+      "ticker": "267270",
+      "raw_previous_close": 80100.0,
+      "official_comparison_base": 79000.0,
+      "raw_close_change_pct": 5.742821473158544,
+      "official_change_pct": 7.22
+    },
+    {
+      "company_name": "대모",
+      "ticker": "317850",
+      "raw_previous_close": 4865.0,
+      "official_comparison_base": 4805.0,
+      "raw_close_change_pct": 7.913669064748197,
+      "official_change_pct": 9.26
+    },
+    {
+      "company_name": "동일금속",
+      "ticker": "109860",
+      "raw_previous_close": 7170.0,
+      "official_comparison_base": 7030.0,
+      "raw_close_change_pct": -2.3709902370990243,
+      "official_change_pct": -0.43
+    },
+    {
+      "company_name": "두산밥캣",
+      "ticker": "241560",
+      "raw_previous_close": 46900.0,
+      "official_comparison_base": 46400.0,
+      "raw_close_change_pct": 2.6652452025586415,
+      "official_change_pct": 3.77
+    },
+    {
+      "company_name": "진성티이씨",
+      "ticker": "036890",
+      "raw_previous_close": 8150.0,
+      "official_comparison_base": 8050.0,
+      "raw_close_change_pct": 3.312883435582825,
+      "official_change_pct": 4.6
+    },
+    {
+      "company_name": "니어스랩",
+      "ticker": "417030",
+      "raw_previous_close": 8800.0,
+      "official_comparison_base": 8680.0,
+      "raw_close_change_pct": 6.704545454545463,
+      "official_change_pct": 8.18
     },
     {
       "company_name": "솔디펜스",
       "ticker": "215090",
-      "raw_previous_close": 1335.0,
-      "official_comparison_base": 1297.0,
-      "raw_close_change_pct": -1.6479400749063622,
-      "official_change_pct": 1.23
+      "raw_previous_close": 1326.0,
+      "official_comparison_base": 1275.0,
+      "raw_close_change_pct": -1.9607843137254943,
+      "official_change_pct": 1.96
     },
     {
-      "company_name": "아이쓰리시스템",
-      "ticker": "214430",
-      "raw_previous_close": 52500.0,
-      "official_comparison_base": 53200.0,
-      "raw_close_change_pct": -0.3809523809523818,
-      "official_change_pct": -1.69
+      "company_name": "쎄트렉아이",
+      "ticker": "099320",
+      "raw_previous_close": 86700.0,
+      "official_comparison_base": 85800.0,
+      "raw_close_change_pct": 8.650519031141869,
+      "official_change_pct": 9.79
+    },
+    {
+      "company_name": "엠앤씨솔루션",
+      "ticker": "484870",
+      "raw_previous_close": 11580.0,
+      "official_comparison_base": 11370.0,
+      "raw_close_change_pct": 18.911917098445596,
+      "official_change_pct": 21.11
+    },
+    {
+      "company_name": "우리기술",
+      "ticker": "032820",
+      "raw_previous_close": 8620.0,
+      "official_comparison_base": 8500.0,
+      "raw_close_change_pct": -4.292343387470998,
+      "official_change_pct": -2.94
+    },
+    {
+      "company_name": "웨이브일렉트로",
+      "ticker": "095270",
+      "raw_previous_close": 4200.0,
+      "official_comparison_base": 4040.0,
+      "raw_close_change_pct": -1.7857142857142905,
+      "official_change_pct": 2.1
     },
     {
       "company_name": "웨이비스",
       "ticker": "289930",
-      "raw_previous_close": 6510.0,
-      "official_comparison_base": 6410.0,
-      "raw_close_change_pct": -1.6897081413210446,
-      "official_change_pct": -0.16
+      "raw_previous_close": 6400.0,
+      "official_comparison_base": 6260.0,
+      "raw_close_change_pct": 0.78125,
+      "official_change_pct": 3.04
     },
     {
       "company_name": "이노스페이스",
       "ticker": "462350",
-      "raw_previous_close": 5020.0,
-      "official_comparison_base": 4950.0,
-      "raw_close_change_pct": -1.8924302788844605,
-      "official_change_pct": -0.51
+      "raw_previous_close": 4925.0,
+      "official_comparison_base": 4840.0,
+      "raw_close_change_pct": -0.5076142131979711,
+      "official_change_pct": 1.24
     },
     {
       "company_name": "컨텍",
       "ticker": "451760",
-      "raw_previous_close": 10720.0,
-      "official_comparison_base": 10510.0,
-      "raw_close_change_pct": -3.171641791044777,
-      "official_change_pct": -1.24
+      "raw_previous_close": 10380.0,
+      "official_comparison_base": 10180.0,
+      "raw_close_change_pct": 1.4450867052023142,
+      "official_change_pct": 3.44
     },
     {
-      "company_name": "코츠테크놀로지",
-      "ticker": "448710",
-      "raw_previous_close": 9110.0,
-      "official_comparison_base": 9210.0,
-      "raw_close_change_pct": -0.1097694840834218,
-      "official_change_pct": -1.19
+      "company_name": "한국항공우주",
+      "ticker": "047810",
+      "raw_previous_close": 102900.0,
+      "official_comparison_base": 101500.0,
+      "raw_close_change_pct": -1.0689990281827044,
+      "official_change_pct": 0.3
+    },
+    {
+      "company_name": "한화시스템",
+      "ticker": "272210",
+      "raw_previous_close": 66100.0,
+      "official_comparison_base": 65100.0,
+      "raw_close_change_pct": 1.5128593040847127,
+      "official_change_pct": 3.07
     },
     {
       "company_name": "3S",
       "ticker": "060310",
-      "raw_previous_close": 1319.0,
-      "official_comparison_base": 1300.0,
-      "raw_close_change_pct": -1.743745261561791,
-      "official_change_pct": -0.31
+      "raw_previous_close": 1296.0,
+      "official_comparison_base": 1259.0,
+      "raw_close_change_pct": -2.7006172839506126,
+      "official_change_pct": 0.16
+    },
+    {
+      "company_name": "DKME",
+      "ticker": "015590",
+      "raw_previous_close": 1933.0,
+      "official_comparison_base": 1952.0,
+      "raw_close_change_pct": 4.500775995861361,
+      "official_change_pct": 3.48
+    },
+    {
+      "company_name": "TPC로보틱스",
+      "ticker": "048770",
+      "raw_previous_close": 4155.0,
+      "official_comparison_base": 4110.0,
+      "raw_close_change_pct": -0.9626955475330878,
+      "official_change_pct": 0.12
     },
     {
       "company_name": "나우로보틱스",
       "ticker": "459510",
-      "raw_previous_close": 12870.0,
-      "official_comparison_base": 12720.0,
-      "raw_close_change_pct": -6.526806526806528,
-      "official_change_pct": -5.42
+      "raw_previous_close": 12030.0,
+      "official_comparison_base": 11860.0,
+      "raw_close_change_pct": 3.7406483790523692,
+      "official_change_pct": 5.23
     },
     {
-      "company_name": "넥스턴앤롤코리아",
-      "ticker": "089140",
-      "raw_previous_close": 2140.0,
-      "official_comparison_base": 2110.0,
-      "raw_close_change_pct": -1.4018691588784993,
-      "official_change_pct": 0.0
+      "company_name": "대동",
+      "ticker": "000490",
+      "raw_previous_close": 4075.0,
+      "official_comparison_base": 4035.0,
+      "raw_close_change_pct": 3.312883435582825,
+      "official_change_pct": 4.34
+    },
+    {
+      "company_name": "두산로보틱스",
+      "ticker": "454910",
+      "raw_previous_close": 60300.0,
+      "official_comparison_base": 58500.0,
+      "raw_close_change_pct": -4.477611940298509,
+      "official_change_pct": -1.54
+    },
+    {
+      "company_name": "두산에너빌리티",
+      "ticker": "034020",
+      "raw_previous_close": 48500.0,
+      "official_comparison_base": 47750.0,
+      "raw_close_change_pct": 0.20618556701030855,
+      "official_change_pct": 1.78
+    },
+    {
+      "company_name": "디케이락",
+      "ticker": "105740",
+      "raw_previous_close": 10060.0,
+      "official_comparison_base": 9660.0,
+      "raw_close_change_pct": 8.747514910536779,
+      "official_change_pct": 13.25
+    },
+    {
+      "company_name": "레인보우로보틱스",
+      "ticker": "277810",
+      "raw_previous_close": 560000.0,
+      "official_comparison_base": 551000.0,
+      "raw_close_change_pct": 1.0714285714285676,
+      "official_change_pct": 2.72
+    },
+    {
+      "company_name": "로보스타",
+      "ticker": "090360",
+      "raw_previous_close": 69800.0,
+      "official_comparison_base": 68400.0,
+      "raw_close_change_pct": -1.2893982808022897,
+      "official_change_pct": 0.73
     },
     {
       "company_name": "로보티즈",
       "ticker": "108490",
-      "raw_previous_close": 285000.0,
-      "official_comparison_base": 282000.0,
-      "raw_close_change_pct": 3.8596491228070073,
-      "official_change_pct": 4.96
+      "raw_previous_close": 296000.0,
+      "official_comparison_base": 289500.0,
+      "raw_close_change_pct": -3.2094594594594628,
+      "official_change_pct": -1.04
+    },
+    {
+      "company_name": "링크솔루션",
+      "ticker": "474650",
+      "raw_previous_close": 18540.0,
+      "official_comparison_base": 18120.0,
+      "raw_close_change_pct": -2.373247033441206,
+      "official_change_pct": -0.11
+    },
+    {
+      "company_name": "모델솔루션",
+      "ticker": "417970",
+      "raw_previous_close": 9560.0,
+      "official_comparison_base": 9370.0,
+      "raw_close_change_pct": 5.543933054393313,
+      "official_change_pct": 7.68
+    },
+    {
+      "company_name": "브이원텍",
+      "ticker": "251630",
+      "raw_previous_close": 3545.0,
+      "official_comparison_base": 3505.0,
+      "raw_close_change_pct": 0.42313117066290484,
+      "official_change_pct": 1.57
+    },
+    {
+      "company_name": "삼미금속",
+      "ticker": "012210",
+      "raw_previous_close": 6710.0,
+      "official_comparison_base": 6630.0,
+      "raw_close_change_pct": 2.682563338301036,
+      "official_change_pct": 3.92
+    },
+    {
+      "company_name": "수산세보틱스",
+      "ticker": "017550",
+      "raw_previous_close": 1600.0,
+      "official_comparison_base": 1534.0,
+      "raw_close_change_pct": 0.8124999999999938,
+      "official_change_pct": 5.15
+    },
+    {
+      "company_name": "스맥",
+      "ticker": "099440",
+      "raw_previous_close": 3305.0,
+      "official_comparison_base": 3270.0,
+      "raw_close_change_pct": -0.302571860816947,
+      "official_change_pct": 0.76
     },
     {
       "company_name": "신진에스엠",
       "ticker": "138070",
-      "raw_previous_close": 1380.0,
-      "official_comparison_base": 1345.0,
-      "raw_close_change_pct": -0.21739130434782483,
-      "official_change_pct": 2.38
+      "raw_previous_close": 1377.0,
+      "official_comparison_base": 1362.0,
+      "raw_close_change_pct": -2.3238925199709493,
+      "official_change_pct": -1.25
+    },
+    {
+      "company_name": "신화프리텍",
+      "ticker": "095190",
+      "raw_previous_close": 1527.0,
+      "official_comparison_base": 1485.0,
+      "raw_close_change_pct": 0.982318271119853,
+      "official_change_pct": 3.84
+    },
+    {
+      "company_name": "씨메스로보틱스",
+      "ticker": "475400",
+      "raw_previous_close": 26550.0,
+      "official_comparison_base": 26200.0,
+      "raw_close_change_pct": 3.5781544256120457,
+      "official_change_pct": 4.96
     },
     {
       "company_name": "알에스오토메이션",
       "ticker": "140670",
-      "raw_previous_close": 9190.0,
-      "official_comparison_base": 9020.0,
-      "raw_close_change_pct": -9.249183895538627,
-      "official_change_pct": -7.54
+      "raw_previous_close": 8340.0,
+      "official_comparison_base": 8160.0,
+      "raw_close_change_pct": -1.0791366906474864,
+      "official_change_pct": 1.1
     },
     {
       "company_name": "에너토크",
       "ticker": "019990",
-      "raw_previous_close": 4400.0,
-      "official_comparison_base": 4485.0,
-      "raw_close_change_pct": 2.954545454545454,
-      "official_change_pct": 1.0
+      "raw_previous_close": 4530.0,
+      "official_comparison_base": 4480.0,
+      "raw_close_change_pct": 0.0,
+      "official_change_pct": 1.12
     },
     {
       "company_name": "에스비비테크",
       "ticker": "389500",
-      "raw_previous_close": 50500.0,
-      "official_comparison_base": 49500.0,
-      "raw_close_change_pct": 1.7821782178217838,
-      "official_change_pct": 3.84
+      "raw_previous_close": 51400.0,
+      "official_comparison_base": 49950.0,
+      "raw_close_change_pct": -0.3891050583657574,
+      "official_change_pct": 2.5
     },
     {
-      "company_name": "에이치케이",
-      "ticker": "044780",
-      "raw_previous_close": 1258.0,
-      "official_comparison_base": 1273.0,
-      "raw_close_change_pct": 3.5771065182829798,
-      "official_change_pct": 2.36
+      "company_name": "에스피시스템스",
+      "ticker": "317830",
+      "raw_previous_close": 5070.0,
+      "official_comparison_base": 4930.0,
+      "raw_close_change_pct": 1.183431952662728,
+      "official_change_pct": 4.06
+    },
+    {
+      "company_name": "에이테크솔루션",
+      "ticker": "071670",
+      "raw_previous_close": 4345.0,
+      "official_comparison_base": 4240.0,
+      "raw_close_change_pct": 0.23014959723819395,
+      "official_change_pct": 2.71
+    },
+    {
+      "company_name": "오텍",
+      "ticker": "067170",
+      "raw_previous_close": 2175.0,
+      "official_comparison_base": 2145.0,
+      "raw_close_change_pct": -0.6896551724137945,
+      "official_change_pct": 0.7
+    },
+    {
+      "company_name": "와이지-원",
+      "ticker": "019210",
+      "raw_previous_close": 11790.0,
+      "official_comparison_base": 11630.0,
+      "raw_close_change_pct": -2.374893977947412,
+      "official_change_pct": -1.03
+    },
+    {
+      "company_name": "우림피티에스",
+      "ticker": "101170",
+      "raw_previous_close": 10060.0,
+      "official_comparison_base": 9900.0,
+      "raw_close_change_pct": 3.876739562624265,
+      "official_change_pct": 5.56
+    },
+    {
+      "company_name": "유진로봇",
+      "ticker": "056080",
+      "raw_previous_close": 9580.0,
+      "official_comparison_base": 9450.0,
+      "raw_close_change_pct": -3.4446764091857984,
+      "official_change_pct": -2.12
+    },
+    {
+      "company_name": "전진건설로봇",
+      "ticker": "079900",
+      "raw_previous_close": 39400.0,
+      "official_comparison_base": 38650.0,
+      "raw_close_change_pct": 3.8071065989847774,
+      "official_change_pct": 5.82
+    },
+    {
+      "company_name": "제닉스로보틱스",
+      "ticker": "381620",
+      "raw_previous_close": 7920.0,
+      "official_comparison_base": 7840.0,
+      "raw_close_change_pct": -2.020202020202022,
+      "official_change_pct": -1.02
+    },
+    {
+      "company_name": "져스텍",
+      "ticker": "153890",
+      "raw_previous_close": 6890.0,
+      "official_comparison_base": 6700.0,
+      "raw_close_change_pct": -2.7576197387518153,
+      "official_change_pct": 0.0
     },
     {
       "company_name": "케이엔알시스템",
       "ticker": "199430",
-      "raw_previous_close": 17670.0,
-      "official_comparison_base": 17390.0,
-      "raw_close_change_pct": 21.392190152801362,
-      "official_change_pct": 23.35
+      "raw_previous_close": 21450.0,
+      "official_comparison_base": 20500.0,
+      "raw_close_change_pct": -7.9254079254079235,
+      "official_change_pct": -3.66
+    },
+    {
+      "company_name": "코메론",
+      "ticker": "049430",
+      "raw_previous_close": 20850.0,
+      "official_comparison_base": 20550.0,
+      "raw_close_change_pct": -1.1990407673860948,
+      "official_change_pct": 0.24
+    },
+    {
+      "company_name": "코스모로보틱스",
+      "ticker": "439960",
+      "raw_previous_close": 6100.0,
+      "official_comparison_base": 6020.0,
+      "raw_close_change_pct": -2.1311475409836023,
+      "official_change_pct": -0.83
+    },
+    {
+      "company_name": "코윈테크",
+      "ticker": "282880",
+      "raw_previous_close": 10350.0,
+      "official_comparison_base": 10120.0,
+      "raw_close_change_pct": 2.995169082125604,
+      "official_change_pct": 5.34
     },
     {
       "company_name": "클로봇",
       "ticker": "466100",
-      "raw_previous_close": 26050.0,
-      "official_comparison_base": 25700.0,
-      "raw_close_change_pct": -1.151631477927062,
-      "official_change_pct": 0.19
+      "raw_previous_close": 25750.0,
+      "official_comparison_base": 25050.0,
+      "raw_close_change_pct": 0.7766990291262044,
+      "official_change_pct": 3.59
+    },
+    {
+      "company_name": "태광",
+      "ticker": "023160",
+      "raw_previous_close": 23400.0,
+      "official_comparison_base": 23050.0,
+      "raw_close_change_pct": 2.991452991452981,
+      "official_change_pct": 4.56
     },
     {
       "company_name": "톱텍",
       "ticker": "108230",
-      "raw_previous_close": 2605.0,
-      "official_comparison_base": 2565.0,
-      "raw_close_change_pct": -2.111324376199619,
-      "official_change_pct": -0.58
+      "raw_previous_close": 2550.0,
+      "official_comparison_base": 2495.0,
+      "raw_close_change_pct": -2.1568627450980427,
+      "official_change_pct": 0.0
     },
     {
       "company_name": "티로보틱스",
       "ticker": "117730",
-      "raw_previous_close": 15820.0,
-      "official_comparison_base": 15450.0,
-      "raw_close_change_pct": 0.37926675094817064,
-      "official_change_pct": 2.78
+      "raw_previous_close": 15880.0,
+      "official_comparison_base": 15560.0,
+      "raw_close_change_pct": -3.2115869017632193,
+      "official_change_pct": -1.22
+    },
+    {
+      "company_name": "티엑스알로보틱스",
+      "ticker": "484810",
+      "raw_previous_close": 10610.0,
+      "official_comparison_base": 10450.0,
+      "raw_close_change_pct": -2.450518378887845,
+      "official_change_pct": -0.96
     },
     {
       "company_name": "파라텍",
       "ticker": "033540",
-      "raw_previous_close": 2955.0,
-      "official_comparison_base": 2885.0,
-      "raw_close_change_pct": -2.7072758037225086,
-      "official_change_pct": -0.35
+      "raw_previous_close": 2875.0,
+      "official_comparison_base": 2825.0,
+      "raw_close_change_pct": -3.652173913043477,
+      "official_change_pct": -1.95
     },
     {
-      "company_name": "포메탈",
-      "ticker": "119500",
-      "raw_previous_close": 2965.0,
-      "official_comparison_base": 3000.0,
-      "raw_close_change_pct": 3.204047217537953,
-      "official_change_pct": 2.0
+      "company_name": "프리엠스",
+      "ticker": "053160",
+      "raw_previous_close": 7420.0,
+      "official_comparison_base": 7300.0,
+      "raw_close_change_pct": -1.21293800539084,
+      "official_change_pct": 0.41
     },
     {
-      "company_name": "한신기계",
-      "ticker": "011700",
-      "raw_previous_close": 2155.0,
-      "official_comparison_base": 2130.0,
-      "raw_close_change_pct": -2.3201856148491906,
-      "official_change_pct": -1.17
+      "company_name": "한선엔지니어링",
+      "ticker": "452280",
+      "raw_previous_close": 10830.0,
+      "official_comparison_base": 10700.0,
+      "raw_close_change_pct": 6.001846722068338,
+      "official_change_pct": 7.29
+    },
+    {
+      "company_name": "해성에어로보틱스",
+      "ticker": "059270",
+      "raw_previous_close": 5140.0,
+      "official_comparison_base": 5020.0,
+      "raw_close_change_pct": 0.3891050583657574,
+      "official_change_pct": 2.79
+    },
+    {
+      "company_name": "현대무벡스",
+      "ticker": "319400",
+      "raw_previous_close": 19670.0,
+      "official_comparison_base": 19340.0,
+      "raw_close_change_pct": -1.8810371123538339,
+      "official_change_pct": -0.21
     },
     {
       "company_name": "현대에버다임",
       "ticker": "041440",
-      "raw_previous_close": 5380.0,
-      "official_comparison_base": 5310.0,
-      "raw_close_change_pct": -1.486988847583648,
-      "official_change_pct": -0.19
+      "raw_previous_close": 5300.0,
+      "official_comparison_base": 5210.0,
+      "raw_close_change_pct": 3.9622641509434064,
+      "official_change_pct": 5.76
     },
     {
-      "company_name": "SK아이이테크놀로지",
-      "ticker": "361610",
-      "raw_previous_close": 11560.0,
-      "official_comparison_base": 11720.0,
-      "raw_close_change_pct": -3.5467128027681705,
-      "official_change_pct": -4.86
+      "company_name": "화성밸브",
+      "ticker": "039610",
+      "raw_previous_close": 5880.0,
+      "official_comparison_base": 5800.0,
+      "raw_close_change_pct": 2.3809523809523725,
+      "official_change_pct": 3.79
     },
     {
-      "company_name": "동양이엔피",
-      "ticker": "079960",
-      "raw_previous_close": 13740.0,
-      "official_comparison_base": 13580.0,
-      "raw_close_change_pct": -2.6200873362445365,
-      "official_change_pct": -1.47
+      "company_name": "화천기계",
+      "ticker": "010660",
+      "raw_previous_close": 4025.0,
+      "official_comparison_base": 3975.0,
+      "raw_close_change_pct": 3.354037267080745,
+      "official_change_pct": 4.65
+    },
+    {
+      "company_name": "APS이노베이션",
+      "ticker": "079810",
+      "raw_previous_close": 3225.0,
+      "official_comparison_base": 3140.0,
+      "raw_close_change_pct": -0.46511627906976605,
+      "official_change_pct": 2.23
+    },
+    {
+      "company_name": "HD현대일렉트릭",
+      "ticker": "267260",
+      "raw_previous_close": 523000.0,
+      "official_comparison_base": 511000.0,
+      "raw_close_change_pct": -2.103250478011476,
+      "official_change_pct": 0.2
+    },
+    {
+      "company_name": "KBI메탈",
+      "ticker": "024840",
+      "raw_previous_close": 4505.0,
+      "official_comparison_base": 4390.0,
+      "raw_close_change_pct": 1.5538290788013276,
+      "official_change_pct": 4.21
+    },
+    {
+      "company_name": "LG에너지솔루션",
+      "ticker": "373220",
+      "raw_previous_close": 335000.0,
+      "official_comparison_base": 330000.0,
+      "raw_close_change_pct": 2.8358208955223896,
+      "official_change_pct": 4.39
+    },
+    {
+      "company_name": "LS",
+      "ticker": "006260",
+      "raw_previous_close": 219500.0,
+      "official_comparison_base": 214500.0,
+      "raw_close_change_pct": 1.5945330296127658,
+      "official_change_pct": 3.96
+    },
+    {
+      "company_name": "LS ELECTRIC",
+      "ticker": "010120",
+      "raw_previous_close": 145900.0,
+      "official_comparison_base": 142900.0,
+      "raw_close_change_pct": -1.439342015078826,
+      "official_change_pct": 0.63
+    },
+    {
+      "company_name": "LS머트리얼즈",
+      "ticker": "417200",
+      "raw_previous_close": 10290.0,
+      "official_comparison_base": 10170.0,
+      "raw_close_change_pct": 0.8746355685131268,
+      "official_change_pct": 2.06
+    },
+    {
+      "company_name": "LS에코에너지",
+      "ticker": "229640",
+      "raw_previous_close": 40300.0,
+      "official_comparison_base": 39150.0,
+      "raw_close_change_pct": 1.1166253101736912,
+      "official_change_pct": 4.09
+    },
+    {
+      "company_name": "SFA넥셀",
+      "ticker": "222080",
+      "raw_previous_close": 7130.0,
+      "official_comparison_base": 7030.0,
+      "raw_close_change_pct": 2.8050490883590573,
+      "official_change_pct": 4.27
+    },
+    {
+      "company_name": "가온전선",
+      "ticker": "000500",
+      "raw_previous_close": 248500.0,
+      "official_comparison_base": 239000.0,
+      "raw_close_change_pct": -3.2193158953722323,
+      "official_change_pct": 0.63
+    },
+    {
+      "company_name": "나인테크",
+      "ticker": "267320",
+      "raw_previous_close": 2100.0,
+      "official_comparison_base": 2055.0,
+      "raw_close_change_pct": 0.7142857142857117,
+      "official_change_pct": 2.92
+    },
+    {
+      "company_name": "대원전선",
+      "ticker": "006340",
+      "raw_previous_close": 10620.0,
+      "official_comparison_base": 10340.0,
+      "raw_close_change_pct": -0.6591337099811634,
+      "official_change_pct": 2.03
+    },
+    {
+      "company_name": "대원전선우",
+      "ticker": "006345",
+      "raw_previous_close": 9690.0,
+      "official_comparison_base": 9570.0,
+      "raw_close_change_pct": -1.5479876160990669,
+      "official_change_pct": -0.31
+    },
+    {
+      "company_name": "대한전선",
+      "ticker": "001440",
+      "raw_previous_close": 20800.0,
+      "official_comparison_base": 20350.0,
+      "raw_close_change_pct": -1.4423076923076872,
+      "official_change_pct": 0.74
+    },
+    {
+      "company_name": "더블유씨피",
+      "ticker": "393890",
+      "raw_previous_close": 6790.0,
+      "official_comparison_base": 6660.0,
+      "raw_close_change_pct": 5.301914580265099,
+      "official_change_pct": 7.36
+    },
+    {
+      "company_name": "민테크",
+      "ticker": "452200",
+      "raw_previous_close": 1069.0,
+      "official_comparison_base": 1033.0,
+      "raw_close_change_pct": -2.5257249766136525,
+      "official_change_pct": 0.87
+    },
+    {
+      "company_name": "범한퓨얼셀",
+      "ticker": "382900",
+      "raw_previous_close": 16850.0,
+      "official_comparison_base": 16500.0,
+      "raw_close_change_pct": 3.086053412462908,
+      "official_change_pct": 5.27
+    },
+    {
+      "company_name": "보성파워텍",
+      "ticker": "006910",
+      "raw_previous_close": 4750.0,
+      "official_comparison_base": 4680.0,
+      "raw_close_change_pct": 0.3157894736842026,
+      "official_change_pct": 1.82
+    },
+    {
+      "company_name": "비나텍",
+      "ticker": "126340",
+      "raw_previous_close": 103300.0,
+      "official_comparison_base": 101700.0,
+      "raw_close_change_pct": 2.516940948693125,
+      "official_change_pct": 4.13
+    },
+    {
+      "company_name": "비츠로셀",
+      "ticker": "082920",
+      "raw_previous_close": 22050.0,
+      "official_comparison_base": 21800.0,
+      "raw_close_change_pct": 7.48299319727892,
+      "official_change_pct": 8.72
+    },
+    {
+      "company_name": "산일전기",
+      "ticker": "062040",
+      "raw_previous_close": 132100.0,
+      "official_comparison_base": 129500.0,
+      "raw_close_change_pct": -1.2869038607115857,
+      "official_change_pct": 0.69
+    },
+    {
+      "company_name": "삼성SDI",
+      "ticker": "006400",
+      "raw_previous_close": 460000.0,
+      "official_comparison_base": 453500.0,
+      "raw_close_change_pct": 5.760869565217397,
+      "official_change_pct": 7.28
+    },
+    {
+      "company_name": "삼화전기",
+      "ticker": "009470",
+      "raw_previous_close": 26700.0,
+      "official_comparison_base": 26400.0,
+      "raw_close_change_pct": 0.561797752808979,
+      "official_change_pct": 1.7
+    },
+    {
+      "company_name": "삼화콘덴서",
+      "ticker": "001820",
+      "raw_previous_close": 94000.0,
+      "official_comparison_base": 91100.0,
+      "raw_close_change_pct": -2.765957446808509,
+      "official_change_pct": 0.33
+    },
+    {
+      "company_name": "상신이디피",
+      "ticker": "091580",
+      "raw_previous_close": 21500.0,
+      "official_comparison_base": 21100.0,
+      "raw_close_change_pct": 6.279069767441858,
+      "official_change_pct": 8.29
+    },
+    {
+      "company_name": "새빗켐",
+      "ticker": "107600",
+      "raw_previous_close": 9410.0,
+      "official_comparison_base": 9310.0,
+      "raw_close_change_pct": 2.0191285866099973,
+      "official_change_pct": 3.11
+    },
+    {
+      "company_name": "서남",
+      "ticker": "294630",
+      "raw_previous_close": 2075.0,
+      "official_comparison_base": 2050.0,
+      "raw_close_change_pct": 4.578313253012056,
+      "official_change_pct": 5.85
+    },
+    {
+      "company_name": "서전기전",
+      "ticker": "189860",
+      "raw_previous_close": 3825.0,
+      "official_comparison_base": 3875.0,
+      "raw_close_change_pct": 1.5686274509803866,
+      "official_change_pct": 0.26
+    },
+    {
+      "company_name": "서진시스템",
+      "ticker": "178320",
+      "raw_previous_close": 29500.0,
+      "official_comparison_base": 28800.0,
+      "raw_close_change_pct": -0.16949152542372614,
+      "official_change_pct": 2.26
+    },
+    {
+      "company_name": "선도전기",
+      "ticker": "007610",
+      "raw_previous_close": 3535.0,
+      "official_comparison_base": 3465.0,
+      "raw_close_change_pct": -0.14144271570014633,
+      "official_change_pct": 1.88
+    },
+    {
+      "company_name": "성우",
+      "ticker": "458650",
+      "raw_previous_close": 6030.0,
+      "official_comparison_base": 5890.0,
+      "raw_close_change_pct": 0.16583747927032544,
+      "official_change_pct": 2.55
     },
     {
       "company_name": "성일하이텍",
       "ticker": "365340",
-      "raw_previous_close": 23050.0,
-      "official_comparison_base": 22800.0,
-      "raw_close_change_pct": -4.555314533622557,
-      "official_change_pct": -3.51
+      "raw_previous_close": 22000.0,
+      "official_comparison_base": 21700.0,
+      "raw_close_change_pct": 1.8181818181818077,
+      "official_change_pct": 3.23
     },
     {
-      "company_name": "아이비젼웍스",
-      "ticker": "469750",
-      "raw_previous_close": 3735.0,
-      "official_comparison_base": 3660.0,
-      "raw_close_change_pct": 0.40160642570281624,
-      "official_change_pct": 2.46
+      "company_name": "성호전자",
+      "ticker": "043260",
+      "raw_previous_close": 19240.0,
+      "official_comparison_base": 18930.0,
+      "raw_close_change_pct": -3.6382536382536412,
+      "official_change_pct": -2.06
     },
     {
-      "company_name": "에스프리즘",
-      "ticker": "288620",
-      "raw_previous_close": 2595.0,
-      "official_comparison_base": 2535.0,
-      "raw_close_change_pct": -4.816955684007707,
-      "official_change_pct": -2.56
+      "company_name": "솔브레인홀딩스",
+      "ticker": "036830",
+      "raw_previous_close": 36300.0,
+      "official_comparison_base": 35550.0,
+      "raw_close_change_pct": 4.545454545454541,
+      "official_change_pct": 6.75
     },
     {
-      "company_name": "에스피지",
-      "ticker": "058610",
-      "raw_previous_close": 110400.0,
-      "official_comparison_base": 109200.0,
-      "raw_close_change_pct": 0.9963768115942129,
-      "official_change_pct": 2.11
-    },
-    {
-      "company_name": "엠오티",
-      "ticker": "413390",
-      "raw_previous_close": 5580.0,
-      "official_comparison_base": 5500.0,
-      "raw_close_change_pct": -3.7634408602150504,
-      "official_change_pct": -2.36
-    },
-    {
-      "company_name": "엠플러스",
-      "ticker": "259630",
-      "raw_previous_close": 9060.0,
-      "official_comparison_base": 8620.0,
-      "raw_close_change_pct": -1.8763796909492259,
-      "official_change_pct": 3.13
-    },
-    {
-      "company_name": "원익피앤이",
-      "ticker": "217820",
-      "raw_previous_close": 1844.0,
-      "official_comparison_base": 1825.0,
-      "raw_close_change_pct": -1.2472885032537961,
-      "official_change_pct": -0.22
-    },
-    {
-      "company_name": "원준",
-      "ticker": "382840",
-      "raw_previous_close": 3680.0,
-      "official_comparison_base": 3745.0,
-      "raw_close_change_pct": -2.8532608695652217,
-      "official_change_pct": -4.54
-    },
-    {
-      "company_name": "웰킵스하이텍",
-      "ticker": "043590",
-      "raw_previous_close": 1873.0,
-      "official_comparison_base": 1795.0,
-      "raw_close_change_pct": 24.132407901761876,
-      "official_change_pct": 29.53
-    },
-    {
-      "company_name": "이지트로닉스",
-      "ticker": "377330",
-      "raw_previous_close": 2405.0,
-      "official_comparison_base": 2370.0,
-      "raw_close_change_pct": -1.6632016632016633,
-      "official_change_pct": -0.21
-    },
-    {
-      "company_name": "케이엔에스",
-      "ticker": "432470",
-      "raw_previous_close": 9240.0,
-      "official_comparison_base": 9140.0,
-      "raw_close_change_pct": -3.463203463203468,
-      "official_change_pct": -2.41
-    },
-    {
-      "company_name": "한빛레이저",
-      "ticker": "452190",
-      "raw_previous_close": 5140.0,
-      "official_comparison_base": 4985.0,
-      "raw_close_change_pct": -3.5019455252918275,
-      "official_change_pct": -0.5
-    },
-    {
-      "company_name": "효성중공업",
-      "ticker": "298040",
-      "raw_previous_close": 2188000.0,
-      "official_comparison_base": 2219000.0,
-      "raw_close_change_pct": -3.1078610603290646,
-      "official_change_pct": -4.46
-    },
-    {
-      "company_name": "HD현대",
-      "ticker": "267250",
-      "raw_previous_close": 160500.0,
-      "official_comparison_base": 158000.0,
-      "raw_close_change_pct": -1.806853582554513,
-      "official_change_pct": -0.25
-    },
-    {
-      "company_name": "대창솔루션",
-      "ticker": "096350",
-      "raw_previous_close": 1469.0,
-      "official_comparison_base": 1488.0,
-      "raw_close_change_pct": 0.748808713410476,
-      "official_change_pct": -0.54
-    },
-    {
-      "company_name": "세진중공업",
-      "ticker": "075580",
-      "raw_previous_close": 6940.0,
-      "official_comparison_base": 6870.0,
-      "raw_close_change_pct": -1.4409221902017322,
-      "official_change_pct": -0.44
+      "company_name": "신성에스티",
+      "ticker": "416180",
+      "raw_previous_close": 21250.0,
+      "official_comparison_base": 21000.0,
+      "raw_close_change_pct": 2.35294117647058,
+      "official_change_pct": 3.57
     }
   ],
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-14",
   "fetch_error_count": 2,
   "fetch_errors": [
-    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-11",
-    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-11"
+    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-14",
+    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-14"
   ],
-  "global_snapshot_count": 2784,
+  "global_snapshot_count": 2776,
   "global_targeted_snapshot_count": 0,
   "global_targeted_snapshot_error": null,
   "global_historical_recovery_attempted_count": 0,
@@ -413,13 +869,13 @@
   "global_checked_no_new_trade_count": 0,
   "global_awaiting_first_completed_close_count": 0,
   "global_awaiting_first_completed_close": [],
-  "global_rejected_unfinished_snapshot_count": 276,
+  "global_rejected_unfinished_snapshot_count": 283,
   "global_rejected_unfinished_snapshots": [
     {
       "company_name": "Airbus SE",
       "ticker": "AIR",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -427,7 +883,7 @@
       "company_name": "Rolls-Royce Holdings plc",
       "ticker": "RR.",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -435,7 +891,7 @@
       "company_name": "Safran SA",
       "ticker": "SAF",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -443,7 +899,7 @@
       "company_name": "BAE Systems plc",
       "ticker": "BA.",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -451,7 +907,7 @@
       "company_name": "Thales SA",
       "ticker": "HO",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -459,7 +915,7 @@
       "company_name": "Rheinmetall AG",
       "ticker": "RHM",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -467,7 +923,7 @@
       "company_name": "Saab AB Class B",
       "ticker": "SAAB_B",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -475,7 +931,7 @@
       "company_name": "Leonardo SpA",
       "ticker": "LDO",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -483,7 +939,7 @@
       "company_name": "Kongsberg Gruppen ASA",
       "ticker": "KOG",
       "exchange": "OSL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -491,7 +947,7 @@
       "company_name": "Dassault Aviation SA",
       "ticker": "AM",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -499,7 +955,7 @@
       "company_name": "MTU Aero Engines AG",
       "ticker": "MTX",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -507,7 +963,7 @@
       "company_name": "HENSOLDT AG",
       "ticker": "HAG",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -515,7 +971,7 @@
       "company_name": "Melrose Industries PLC",
       "ticker": "MRO",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -523,7 +979,7 @@
       "company_name": "CSG N.V.",
       "ticker": "CSG",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -531,7 +987,7 @@
       "company_name": "RENK Group AG",
       "ticker": "R3NK",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -539,7 +995,7 @@
       "company_name": "QinetiQ Group plc",
       "ticker": "QQ.",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -547,7 +1003,7 @@
       "company_name": "LISI SA",
       "ticker": "FII",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -555,7 +1011,7 @@
       "company_name": "Sensofusion Oyj",
       "ticker": "SENSO",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -563,7 +1019,7 @@
       "company_name": "Exail Technologies SA",
       "ticker": "EXA",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -571,7 +1027,7 @@
       "company_name": "Chemring Group PLC",
       "ticker": "CHG",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -579,7 +1035,7 @@
       "company_name": "COLT CZ GROUP SE",
       "ticker": "COLT",
       "exchange": "PSECZ",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -587,7 +1043,7 @@
       "company_name": "Avio SpA",
       "ticker": "AVIO",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -595,7 +1051,7 @@
       "company_name": "Bodycote plc",
       "ticker": "BOY",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -603,7 +1059,7 @@
       "company_name": "VINCORION SE",
       "ticker": "V1NC",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -611,7 +1067,7 @@
       "company_name": "FACC AG",
       "ticker": "FACC",
       "exchange": "VIE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -619,7 +1075,7 @@
       "company_name": "Cohort plc",
       "ticker": "CHRT",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -627,7 +1083,7 @@
       "company_name": "Aerostar SA",
       "ticker": "ARS",
       "exchange": "BVB",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -635,7 +1091,7 @@
       "company_name": "Figeac Aero SA",
       "ticker": "FGA",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -643,7 +1099,7 @@
       "company_name": "MS International PLC",
       "ticker": "MSI",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -651,7 +1107,7 @@
       "company_name": "Gabler Group AG",
       "ticker": "XK4",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -659,7 +1115,7 @@
       "company_name": "CTT Systems AB",
       "ticker": "CTT",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -667,7 +1123,7 @@
       "company_name": "Fjord Defence Group ASA",
       "ticker": "DFENS",
       "exchange": "OSL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -675,7 +1131,7 @@
       "company_name": "VANEA AG",
       "ticker": "VAD",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -683,7 +1139,7 @@
       "company_name": "NSE SA",
       "ticker": "ALNSE",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -691,7 +1147,7 @@
       "company_name": "Latecoere SA",
       "ticker": "LAT",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -699,7 +1155,7 @@
       "company_name": "Axvik Group AB",
       "ticker": "AXVIK",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -707,7 +1163,7 @@
       "company_name": "SOGECLAIR SA",
       "ticker": "ALSOG",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -715,7 +1171,7 @@
       "company_name": "Primoco UAV SE",
       "ticker": "PRIUA",
       "exchange": "PSECZ",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -723,7 +1179,7 @@
       "company_name": "IAR SA",
       "ticker": "IARV",
       "exchange": "BVB",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -731,7 +1187,7 @@
       "company_name": "Scandinavian Astor Group AB",
       "ticker": "ASTOR",
       "exchange": "NGM",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -739,7 +1195,7 @@
       "company_name": "Liftero S.A.",
       "ticker": "LFR",
       "exchange": "GPW",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -747,7 +1203,7 @@
       "company_name": "Defence Holdings Plc",
       "ticker": "ALRT",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -755,23 +1211,15 @@
       "company_name": "Turbomecanica SA",
       "ticker": "TBM",
       "exchange": "BVB",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
-    },
-    {
-      "company_name": "BactiQuant A/S",
-      "ticker": "BACTIQ",
-      "exchange": "OMXCOP",
-      "price_date": "2026-12-11",
-      "market_session": "market",
-      "reason": "same_day_session_not_completed:market"
     },
     {
       "company_name": "Croma Security Solutions Group PLC",
       "ticker": "CSSG",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -779,7 +1227,7 @@
       "company_name": "Drone Volt SA",
       "ticker": "ALDRV",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -787,7 +1235,7 @@
       "company_name": "Tonner Drones S.A.",
       "ticker": "ALTD",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -795,7 +1243,7 @@
       "company_name": "AVTECH Sweden AB",
       "ticker": "AVT_B",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -803,7 +1251,7 @@
       "company_name": "Serstech AB",
       "ticker": "SERT",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -811,7 +1259,7 @@
       "company_name": "Velocity Composites Plc",
       "ticker": "VEL",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -819,7 +1267,7 @@
       "company_name": "Thruvision Group PLC",
       "ticker": "THRU",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -827,7 +1275,7 @@
       "company_name": "Windar Photonics Plc",
       "ticker": "WPHO",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -835,7 +1283,7 @@
       "company_name": "Danish Aerospace and Defence Company A/S",
       "ticker": "DADC",
       "exchange": "OMXCOP",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "same_day_session_not_completed:market"
     },
@@ -843,7 +1291,7 @@
       "company_name": "Siemens AG",
       "ticker": "SIE",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -851,7 +1299,7 @@
       "company_name": "Atlas Copco AB Class A",
       "ticker": "ATCO_A",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -859,7 +1307,7 @@
       "company_name": "Volvo AB Class A",
       "ticker": "VOLV_A",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -867,7 +1315,7 @@
       "company_name": "Sandvik AB",
       "ticker": "SAND",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -875,7 +1323,7 @@
       "company_name": "ASM International N.V.",
       "ticker": "ASM",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -883,7 +1331,7 @@
       "company_name": "Epiroc AB Class A",
       "ticker": "EPI_A",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -891,7 +1339,7 @@
       "company_name": "Alfa Laval AB",
       "ticker": "ALFA",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -899,7 +1347,7 @@
       "company_name": "Wartsila Oyj Abp",
       "ticker": "WRT1V",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -907,7 +1355,7 @@
       "company_name": "Metso Corporation",
       "ticker": "METSO",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -915,7 +1363,7 @@
       "company_name": "Lifco AB Class B",
       "ticker": "LIFCO_B",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -923,7 +1371,7 @@
       "company_name": "GEA Group Aktiengesellschaft",
       "ticker": "G1A",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -931,7 +1379,7 @@
       "company_name": "BE Semiconductor Industries N.V.",
       "ticker": "BESI",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -939,7 +1387,7 @@
       "company_name": "Indutrade AB",
       "ticker": "INDT",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -947,7 +1395,7 @@
       "company_name": "ANDRITZ AG",
       "ticker": "ANDR",
       "exchange": "VIE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -955,7 +1403,7 @@
       "company_name": "IMI plc",
       "ticker": "IMI",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -963,7 +1411,7 @@
       "company_name": "NIBE Industrier AB Class B",
       "ticker": "NIBE_B",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -971,7 +1419,7 @@
       "company_name": "Gaztransport & Technigaz SA",
       "ticker": "GTT",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -979,7 +1427,7 @@
       "company_name": "Weir PLC",
       "ticker": "WEIR",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -987,7 +1435,7 @@
       "company_name": "Rational Aktiengesellschaft",
       "ticker": "RAA",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -995,7 +1443,7 @@
       "company_name": "Babcock International Group PLC",
       "ticker": "BAB",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1003,7 +1451,7 @@
       "company_name": "Konecranes Oyj",
       "ticker": "KCR",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1011,7 +1459,7 @@
       "company_name": "Spirax Group plc.",
       "ticker": "SPX",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1019,7 +1467,7 @@
       "company_name": "TKMS AG & Co. KGaA",
       "ticker": "TKMS",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1027,7 +1475,7 @@
       "company_name": "Valmet Corp",
       "ticker": "VALMT",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1035,7 +1483,7 @@
       "company_name": "Kongsberg Maritime ASA",
       "ticker": "KMAR",
       "exchange": "OSL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1043,7 +1491,7 @@
       "company_name": "Mycronic AB",
       "ticker": "MYCR",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1051,7 +1499,7 @@
       "company_name": "Rotork plc",
       "ticker": "ROR",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1059,7 +1507,7 @@
       "company_name": "Interpump Group S.p.A.",
       "ticker": "IP",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1067,7 +1515,7 @@
       "company_name": "Renishaw plc",
       "ticker": "RSW",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1075,7 +1523,7 @@
       "company_name": "Alstom SA",
       "ticker": "ALO",
       "exchange": "EURONEXT",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1083,7 +1531,7 @@
       "company_name": "KION GROUP AG",
       "ticker": "KGX",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1091,7 +1539,7 @@
       "company_name": "Danieli & C. Officine Meccaniche S.p.A.",
       "ticker": "DAN",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1099,7 +1547,7 @@
       "company_name": "Krones AG",
       "ticker": "KRN",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1107,7 +1555,7 @@
       "company_name": "AIXTRON SE",
       "ticker": "AIXA",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1115,7 +1563,7 @@
       "company_name": "Carel Industries SpA",
       "ticker": "CRL",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1123,7 +1571,7 @@
       "company_name": "Hiab Oyj Class B",
       "ticker": "HIAB",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1131,7 +1579,7 @@
       "company_name": "Construcciones y Auxiliar de Ferrocarriles, S.A.",
       "ticker": "CAF",
       "exchange": "BME",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1139,7 +1587,7 @@
       "company_name": "Munters Group AB",
       "ticker": "MTRS",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1147,7 +1595,7 @@
       "company_name": "DEUTZ AG",
       "ticker": "DEZ",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1155,7 +1603,7 @@
       "company_name": "DMG MORI Aktiengesellschaft",
       "ticker": "GIL",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1163,7 +1611,7 @@
       "company_name": "Kalmar Corporation Class B",
       "ticker": "KALMAR",
       "exchange": "OMXHEX",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1171,7 +1619,7 @@
       "company_name": "KSB SE & Co. KGaA",
       "ticker": "KSB",
       "exchange": "XETR",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1179,7 +1627,7 @@
       "company_name": "Volution Group plc",
       "ticker": "FAN",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1187,7 +1635,7 @@
       "company_name": "Systemair AB",
       "ticker": "SYSR",
       "exchange": "OMXSTO",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1195,7 +1643,7 @@
       "company_name": "LU-VE S.p.A.",
       "ticker": "LUVE",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1203,7 +1651,7 @@
       "company_name": "Goodwin PLC",
       "ticker": "GDWN",
       "exchange": "LSE",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -1211,7 +1659,15 @@
       "company_name": "Comer Industries SpA",
       "ticker": "COM",
       "exchange": "MIL",
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-14",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Wacker Neuson SE",
+      "ticker": "WAC",
+      "exchange": "XETR",
+      "price_date": "2026-12-14",
       "market_session": "market",
       "reason": "official_session_not_closed"
     }
@@ -1219,120 +1675,114 @@
   "global_discarded_invalid_previous_count": 0,
   "global_discarded_invalid_previous": [],
   "update_scope": "ALL",
-  "refreshed_completed_global_count": 397,
-  "preserved_open_or_unknown_global_count": 276,
+  "refreshed_completed_global_count": 382,
+  "preserved_open_or_unknown_global_count": 283,
   "global_exchange_completed_reference_dates": {
-    "AMEX": "2026-12-10",
-    "ASX": "2026-12-11",
+    "AMEX": "2026-12-11",
+    "ASX": "2026-12-14",
     "ATHEX": "2026-12-08",
-    "BCBA": "2026-12-10",
+    "BCBA": "2026-12-11",
     "BET": "2026-12-08",
     "BME": "2026-12-08",
-    "BMFBOVESPA": "2026-12-10",
+    "BMFBOVESPA": "2026-12-11",
     "BSE": "2026-12-11",
     "BVB": "2026-12-08",
-    "CSE": "2026-12-10",
-    "CSELK": "2026-12-11",
+    "CSE": "2026-12-11",
+    "CSELK": "2026-12-14",
     "CSEMA": "2026-12-08",
-    "DSEBD": "2026-12-10",
+    "DSEBD": "2026-12-14",
     "EGX": "2026-12-10",
     "EURONEXT": "2026-12-08",
     "GPW": "2026-12-08",
-    "HKEX": "2026-12-11",
-    "HNX": "2026-12-11",
-    "HOSE": "2026-12-11",
-    "IDX": "2026-12-11",
+    "HKEX": "2026-12-14",
+    "HNX": "2026-12-14",
+    "HOSE": "2026-12-14",
+    "IDX": "2026-12-14",
     "JSE": "2026-12-08",
-    "KRX": "2026-12-11",
-    "KSE": "2026-12-10",
+    "KRX": "2026-12-14",
     "LSE": "2026-12-08",
     "MIL": "2026-12-08",
-    "MSX": "2026-12-10",
-    "MYX": "2026-12-11",
-    "NAG": "2026-12-11",
-    "NASDAQ": "2026-12-10",
+    "MYX": "2026-12-14",
+    "NAG": "2026-12-14",
+    "NASDAQ": "2026-12-11",
     "NGM": "2026-12-08",
     "NSE": "2026-12-11",
     "NSENG": "2026-12-08",
-    "NYSE": "2026-12-10",
-    "NZX": "2026-12-11",
+    "NYSE": "2026-12-11",
+    "NZX": "2026-12-14",
     "OMXCOP": "2026-12-08",
     "OMXHEX": "2026-12-08",
     "OMXSTO": "2026-12-08",
     "OMXTSE": "2026-12-08",
     "OSL": "2026-12-08",
-    "PSE": "2026-12-11",
+    "PSE": "2026-12-14",
     "PSECZ": "2026-12-08",
-    "SET": "2026-12-11",
-    "SGX": "2026-12-11",
+    "SGX": "2026-12-14",
     "SIX": "2026-12-08",
-    "SSE": "2026-12-11",
-    "SZSE": "2026-12-11",
+    "SSE": "2026-12-14",
+    "SZSE": "2026-12-14",
     "TADAWUL": "2026-12-10",
-    "TPEX": "2026-12-11",
-    "TSE": "2026-12-11",
-    "TSX": "2026-12-10",
-    "TSXV": "2026-12-10",
-    "TWSE": "2026-12-11",
-    "UPCOM": "2026-12-11",
+    "TPEX": "2026-12-14",
+    "TSE": "2026-12-14",
+    "TSX": "2026-12-11",
+    "TSXV": "2026-12-11",
+    "TWSE": "2026-12-14",
+    "UPCOM": "2026-12-14",
     "VIE": "2026-12-08",
     "XETR": "2026-12-08",
     "ZSE": "2026-12-08"
   },
   "global_exchange_latest_completed_dates": {
-    "AMEX": "2026-12-10",
-    "ASX": "2026-12-11",
+    "AMEX": "2026-12-11",
+    "ASX": "2026-12-14",
     "ATHEX": "2026-12-08",
-    "BCBA": "2026-12-10",
+    "BCBA": "2026-12-11",
     "BET": "2026-12-08",
     "BME": "2026-12-08",
-    "BMFBOVESPA": "2026-12-10",
+    "BMFBOVESPA": "2026-12-11",
     "BSE": "2026-12-11",
     "BVB": "2026-12-08",
-    "CSE": "2026-12-10",
-    "CSELK": "2026-12-11",
+    "CSE": "2026-12-11",
+    "CSELK": "2026-12-14",
     "CSEMA": "2026-12-08",
-    "DSEBD": "2026-12-10",
+    "DSEBD": "2026-12-14",
     "EGX": "2026-12-10",
     "EURONEXT": "2026-12-08",
     "GPW": "2026-12-08",
-    "HKEX": "2026-12-11",
-    "HNX": "2026-12-11",
-    "HOSE": "2026-12-11",
-    "IDX": "2026-12-11",
+    "HKEX": "2026-12-14",
+    "HNX": "2026-12-14",
+    "HOSE": "2026-12-14",
+    "IDX": "2026-12-14",
     "JSE": "2026-12-08",
-    "KRX": "2026-12-11",
-    "KSE": "2026-12-10",
+    "KRX": "2026-12-14",
     "LSE": "2026-12-08",
     "MIL": "2026-12-08",
-    "MSX": "2026-12-10",
-    "MYX": "2026-12-11",
-    "NAG": "2026-12-11",
-    "NASDAQ": "2026-12-10",
+    "MYX": "2026-12-14",
+    "NAG": "2026-12-14",
+    "NASDAQ": "2026-12-11",
     "NGM": "2026-12-08",
     "NSE": "2026-12-11",
     "NSENG": "2026-12-08",
-    "NYSE": "2026-12-10",
-    "NZX": "2026-12-11",
+    "NYSE": "2026-12-11",
+    "NZX": "2026-12-14",
     "OMXCOP": "2026-12-08",
     "OMXHEX": "2026-12-08",
     "OMXSTO": "2026-12-08",
     "OMXTSE": "2026-12-08",
     "OSL": "2026-12-08",
-    "PSE": "2026-12-11",
+    "PSE": "2026-12-14",
     "PSECZ": "2026-12-08",
-    "SET": "2026-12-11",
-    "SGX": "2026-12-11",
+    "SGX": "2026-12-14",
     "SIX": "2026-12-08",
-    "SSE": "2026-12-11",
-    "SZSE": "2026-12-11",
+    "SSE": "2026-12-14",
+    "SZSE": "2026-12-14",
     "TADAWUL": "2026-12-10",
-    "TPEX": "2026-12-11",
-    "TSE": "2026-12-11",
-    "TSX": "2026-12-10",
-    "TSXV": "2026-12-10",
-    "TWSE": "2026-12-11",
-    "UPCOM": "2026-12-11",
+    "TPEX": "2026-12-14",
+    "TSE": "2026-12-14",
+    "TSX": "2026-12-11",
+    "TSXV": "2026-12-11",
+    "TWSE": "2026-12-14",
+    "UPCOM": "2026-12-14",
     "VIE": "2026-12-08",
     "XETR": "2026-12-08",
     "ZSE": "2026-12-08"
@@ -1340,11 +1790,12 @@
   "priority_coverage_expected_count": 15,
   "priority_coverage_present_count": 15,
   "priority_coverage_missing": [],
-  "global_price_date_count": 673,
+  "global_price_date_count": 665,
   "global_price_date_missing_count": 0,
   "global_price_date_distribution": {
-    "2026-12-08": 276,
-    "2026-12-10": 309,
-    "2026-12-11": 88
+    "2026-12-08": 269,
+    "2026-12-10": 11,
+    "2026-12-11": 299,
+    "2026-12-14": 86
   }
 }
