@@ -2,18 +2,17 @@
   "status": "REVIEW",
   "errors": [],
   "warnings": [
-    "급등락 검토 +61.4%: newcleo plc (NWCL) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다.",
-    "급등락 검토 +54.8%: LIS Technologies Inc. (LIS) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다.",
-    "급등락 검토 -94.9%: Huachen AI Parking Management Technology Holding Co., Ltd. (HCAI) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다."
+    "급등락 검토 +40.5%: Nauticus Robotics, Inc. (KITT) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다.",
+    "급등락 검토 -55.8%: Huachen AI Parking Management Technology Holding Co., Ltd. (HCAI) — 원천 시세가 제공한 등락률을 그대로 사용한 값입니다. 계산 오류를 뜻하는 경고가 아니라 큰 변동폭을 한 번 더 확인하기 위한 REVIEW 항목입니다."
   ],
   "row_count": 934,
   "domestic_count": 268,
   "kr_priced_count": 268,
   "official_kr_return_count": 268,
-  "kr_completed_cutoff": "2026-12-20",
-  "kr_latest_price_date": "2026-12-18",
+  "kr_completed_cutoff": "2026-12-21",
+  "kr_latest_price_date": "2026-12-21",
   "kr_latest_price_date_count": 266,
-  "kr_zero_return_count": 27,
+  "kr_zero_return_count": 24,
   "kr_future_date_count": 0,
   "kr_inexact_change_count": 0,
   "kr_fetch_error_count": 2,
@@ -32,496 +31,464 @@
   "global_absolute_stale_price_date_count": 0,
   "global_absolute_stale_price_dates": [],
   "global_preserved_absolute_stale_count": 0,
-  "corporate_action_adjustment_count": 60,
+  "corporate_action_adjustment_count": 56,
   "corporate_action_adjustments": [
+    {
+      "company_name": "대창단조",
+      "ticker": "015230",
+      "raw_previous_close": 5630.0,
+      "official_comparison_base": 5540.0,
+      "raw_close_change_pct": 2.6642984014209503,
+      "official_change_pct": 4.33
+    },
     {
       "company_name": "동일금속",
       "ticker": "109860",
-      "raw_previous_close": 7090.0,
-      "official_comparison_base": 7000.0,
-      "raw_close_change_pct": -1.9746121297602226,
-      "official_change_pct": -0.71
-    },
-    {
-      "company_name": "RF머트리얼즈",
-      "ticker": "327260",
-      "raw_previous_close": 35000.0,
-      "official_comparison_base": 34100.0,
-      "raw_close_change_pct": 2.57142857142858,
-      "official_change_pct": 5.28
-    },
-    {
-      "company_name": "니어스랩",
-      "ticker": "417030",
-      "raw_previous_close": 9350.0,
-      "official_comparison_base": 9210.0,
-      "raw_close_change_pct": 1.6042780748663166,
-      "official_change_pct": 3.15
+      "raw_previous_close": 6950.0,
+      "official_comparison_base": 7080.0,
+      "raw_close_change_pct": 5.4676258992805815,
+      "official_change_pct": 3.53
     },
     {
       "company_name": "루미르",
       "ticker": "474170",
-      "raw_previous_close": 5550.0,
-      "official_comparison_base": 5490.0,
-      "raw_close_change_pct": 1.2612612612612706,
-      "official_change_pct": 2.37
+      "raw_previous_close": 5620.0,
+      "official_comparison_base": 5700.0,
+      "raw_close_change_pct": 2.1352313167259718,
+      "official_change_pct": 0.7
     },
     {
       "company_name": "비츠로넥스텍",
       "ticker": "488900",
-      "raw_previous_close": 9490.0,
-      "official_comparison_base": 9370.0,
-      "raw_close_change_pct": 1.1591148577450028,
-      "official_change_pct": 2.45
+      "raw_previous_close": 9600.0,
+      "official_comparison_base": 9410.0,
+      "raw_close_change_pct": 1.5625,
+      "official_change_pct": 3.61
+    },
+    {
+      "company_name": "쎄트렉아이",
+      "ticker": "099320",
+      "raw_previous_close": 95700.0,
+      "official_comparison_base": 94600.0,
+      "raw_close_change_pct": -0.4179728317659337,
+      "official_change_pct": 0.74
     },
     {
       "company_name": "웨이브일렉트로",
       "ticker": "095270",
-      "raw_previous_close": 4110.0,
-      "official_comparison_base": 4155.0,
-      "raw_close_change_pct": 5.109489051094895,
-      "official_change_pct": 3.97
+      "raw_previous_close": 4320.0,
+      "official_comparison_base": 4190.0,
+      "raw_close_change_pct": 1.27314814814814,
+      "official_change_pct": 4.42
     },
     {
-      "company_name": "컨텍",
-      "ticker": "451760",
-      "raw_previous_close": 9820.0,
-      "official_comparison_base": 9660.0,
-      "raw_close_change_pct": -1.0183299389002087,
-      "official_change_pct": 0.62
-    },
-    {
-      "company_name": "케이피항공산업",
-      "ticker": "288180",
-      "raw_previous_close": 7040.0,
-      "official_comparison_base": 6920.0,
-      "raw_close_change_pct": -0.5681818181818232,
-      "official_change_pct": 1.16
-    },
-    {
-      "company_name": "하이즈항공",
-      "ticker": "221840",
-      "raw_previous_close": 1919.0,
-      "official_comparison_base": 1800.0,
-      "raw_close_change_pct": -5.106826472120895,
-      "official_change_pct": 1.17
+      "company_name": "웨이비스",
+      "ticker": "289930",
+      "raw_previous_close": 6300.0,
+      "official_comparison_base": 6200.0,
+      "raw_close_change_pct": 1.1111111111111072,
+      "official_change_pct": 2.74
     },
     {
       "company_name": "3S",
       "ticker": "060310",
-      "raw_previous_close": 1264.0,
-      "official_comparison_base": 1240.0,
-      "raw_close_change_pct": -0.31645569620253333,
-      "official_change_pct": 1.61
+      "raw_previous_close": 1260.0,
+      "official_comparison_base": 1244.0,
+      "raw_close_change_pct": 3.1746031746031855,
+      "official_change_pct": 4.5
     },
     {
       "company_name": "DKME",
       "ticker": "015590",
-      "raw_previous_close": 1994.0,
-      "official_comparison_base": 1958.0,
-      "raw_close_change_pct": -0.5516549648946878,
-      "official_change_pct": 1.28
+      "raw_previous_close": 1983.0,
+      "official_comparison_base": 1945.0,
+      "raw_close_change_pct": -0.7060010085728652,
+      "official_change_pct": 1.23
     },
     {
-      "company_name": "넥스턴앤롤코리아",
-      "ticker": "089140",
-      "raw_previous_close": 2115.0,
-      "official_comparison_base": 2060.0,
-      "raw_close_change_pct": -0.9456264775413725,
-      "official_change_pct": 1.7
+      "company_name": "TYM",
+      "ticker": "002900",
+      "raw_previous_close": 6920.0,
+      "official_comparison_base": 6790.0,
+      "raw_close_change_pct": 2.8901734104046284,
+      "official_change_pct": 4.86
     },
     {
-      "company_name": "성광벤드",
-      "ticker": "014620",
-      "raw_previous_close": 21650.0,
-      "official_comparison_base": 21400.0,
-      "raw_close_change_pct": 1.385681293302543,
-      "official_change_pct": 2.57
+      "company_name": "나라엠앤디",
+      "ticker": "051490",
+      "raw_previous_close": 2200.0,
+      "official_comparison_base": 2175.0,
+      "raw_close_change_pct": 0.2272727272727204,
+      "official_change_pct": 1.38
+    },
+    {
+      "company_name": "대동기어",
+      "ticker": "008830",
+      "raw_previous_close": 2905.0,
+      "official_comparison_base": 3150.0,
+      "raw_close_change_pct": -1.8932874354561147,
+      "official_change_pct": -9.52
+    },
+    {
+      "company_name": "두산에너빌리티",
+      "ticker": "034020",
+      "raw_previous_close": 51200.0,
+      "official_comparison_base": 50400.0,
+      "raw_close_change_pct": 2.1484375,
+      "official_change_pct": 3.77
+    },
+    {
+      "company_name": "브이원텍",
+      "ticker": "251630",
+      "raw_previous_close": 3485.0,
+      "official_comparison_base": 3440.0,
+      "raw_close_change_pct": 3.73027259684362,
+      "official_change_pct": 5.09
     },
     {
       "company_name": "신진에스엠",
       "ticker": "138070",
-      "raw_previous_close": 1357.0,
-      "official_comparison_base": 1305.0,
-      "raw_close_change_pct": -1.179071481208549,
-      "official_change_pct": 2.76
+      "raw_previous_close": 1341.0,
+      "official_comparison_base": 1307.0,
+      "raw_close_change_pct": -4.101416853094708,
+      "official_change_pct": -1.61
     },
     {
-      "company_name": "우림피티에스",
-      "ticker": "101170",
-      "raw_previous_close": 9570.0,
-      "official_comparison_base": 9450.0,
-      "raw_close_change_pct": -2.612330198537094,
-      "official_change_pct": -1.38
+      "company_name": "씨메스로보틱스",
+      "ticker": "475400",
+      "raw_previous_close": 24550.0,
+      "official_comparison_base": 24300.0,
+      "raw_close_change_pct": -0.6109979633401208,
+      "official_change_pct": 0.41
     },
     {
-      "company_name": "우진플라임",
-      "ticker": "049800",
-      "raw_previous_close": 1800.0,
-      "official_comparison_base": 1760.0,
-      "raw_close_change_pct": 0.11111111111110628,
-      "official_change_pct": 2.39
+      "company_name": "씨피시스템",
+      "ticker": "413630",
+      "raw_previous_close": 3095.0,
+      "official_comparison_base": 3060.0,
+      "raw_close_change_pct": -0.4846526655896577,
+      "official_change_pct": 0.65
+    },
+    {
+      "company_name": "아세아텍",
+      "ticker": "050860",
+      "raw_previous_close": 1530.0,
+      "official_comparison_base": 1505.0,
+      "raw_close_change_pct": -2.352941176470591,
+      "official_change_pct": -0.73
+    },
+    {
+      "company_name": "알에스오토메이션",
+      "ticker": "140670",
+      "raw_previous_close": 8050.0,
+      "official_comparison_base": 7960.0,
+      "raw_close_change_pct": 3.105590062111796,
+      "official_change_pct": 4.27
+    },
+    {
+      "company_name": "에너토크",
+      "ticker": "019990",
+      "raw_previous_close": 4935.0,
+      "official_comparison_base": 4870.0,
+      "raw_close_change_pct": -1.9250253292806496,
+      "official_change_pct": -0.62
+    },
+    {
+      "company_name": "에이테크솔루션",
+      "ticker": "071670",
+      "raw_previous_close": 4575.0,
+      "official_comparison_base": 4470.0,
+      "raw_close_change_pct": 1.967213114754096,
+      "official_change_pct": 4.36
+    },
+    {
+      "company_name": "우진",
+      "ticker": "105840",
+      "raw_previous_close": 9840.0,
+      "official_comparison_base": 9740.0,
+      "raw_close_change_pct": -0.5081300813008172,
+      "official_change_pct": 0.51
     },
     {
       "company_name": "유진로봇",
       "ticker": "056080",
-      "raw_previous_close": 8680.0,
-      "official_comparison_base": 8560.0,
-      "raw_close_change_pct": -1.382488479262678,
-      "official_change_pct": 0.0
+      "raw_previous_close": 8560.0,
+      "official_comparison_base": 8440.0,
+      "raw_close_change_pct": 0.7009345794392496,
+      "official_change_pct": 2.13
     },
     {
-      "company_name": "제닉스로보틱스",
-      "ticker": "381620",
-      "raw_previous_close": 7350.0,
-      "official_comparison_base": 7260.0,
-      "raw_close_change_pct": -2.857142857142858,
-      "official_change_pct": -1.65
+      "company_name": "코메론",
+      "ticker": "049430",
+      "raw_previous_close": 20650.0,
+      "official_comparison_base": 21000.0,
+      "raw_close_change_pct": 1.4527845036319542,
+      "official_change_pct": -0.24
     },
     {
-      "company_name": "케이엔솔",
-      "ticker": "053080",
-      "raw_previous_close": 8380.0,
-      "official_comparison_base": 8240.0,
-      "raw_close_change_pct": -0.9546539379474916,
-      "official_change_pct": 0.73
+      "company_name": "클로봇",
+      "ticker": "466100",
+      "raw_previous_close": 24950.0,
+      "official_comparison_base": 24700.0,
+      "raw_close_change_pct": 4.008016032064132,
+      "official_change_pct": 5.06
     },
     {
       "company_name": "태광",
       "ticker": "023160",
-      "raw_previous_close": 24950.0,
-      "official_comparison_base": 24600.0,
-      "raw_close_change_pct": -0.6012024048096198,
-      "official_change_pct": 0.81
+      "raw_previous_close": 24800.0,
+      "official_comparison_base": 24500.0,
+      "raw_close_change_pct": 3.8306451612903247,
+      "official_change_pct": 5.1
     },
     {
-      "company_name": "프리엠스",
-      "ticker": "053160",
-      "raw_previous_close": 7320.0,
-      "official_comparison_base": 7200.0,
-      "raw_close_change_pct": 0.8196721311475308,
-      "official_change_pct": 2.5
+      "company_name": "티로보틱스",
+      "ticker": "117730",
+      "raw_previous_close": 14550.0,
+      "official_comparison_base": 14400.0,
+      "raw_close_change_pct": 1.0309278350515427,
+      "official_change_pct": 2.08
+    },
+    {
+      "company_name": "포메탈",
+      "ticker": "119500",
+      "raw_previous_close": 3875.0,
+      "official_comparison_base": 3920.0,
+      "raw_close_change_pct": 2.9677419354838808,
+      "official_change_pct": 1.79
     },
     {
       "company_name": "한신기계",
       "ticker": "011700",
-      "raw_previous_close": 2230.0,
-      "official_comparison_base": 2190.0,
-      "raw_close_change_pct": 1.5695067264573925,
-      "official_change_pct": 3.42
+      "raw_previous_close": 2265.0,
+      "official_comparison_base": 2240.0,
+      "raw_close_change_pct": 0.0,
+      "official_change_pct": 1.12
     },
     {
-      "company_name": "화성밸브",
-      "ticker": "039610",
-      "raw_previous_close": 6760.0,
-      "official_comparison_base": 6830.0,
-      "raw_close_change_pct": -1.0355029585798814,
-      "official_change_pct": -2.05
-    },
-    {
-      "company_name": "HD현대일렉트릭",
-      "ticker": "267260",
-      "raw_previous_close": 560000.0,
-      "official_comparison_base": 551000.0,
-      "raw_close_change_pct": -1.0714285714285676,
-      "official_change_pct": 0.54
-    },
-    {
-      "company_name": "KBI메탈",
-      "ticker": "024840",
-      "raw_previous_close": 4615.0,
-      "official_comparison_base": 4555.0,
-      "raw_close_change_pct": -2.8169014084507005,
-      "official_change_pct": -1.54
-    },
-    {
-      "company_name": "LS",
-      "ticker": "006260",
-      "raw_previous_close": 226500.0,
-      "official_comparison_base": 223500.0,
-      "raw_close_change_pct": -1.9867549668874163,
-      "official_change_pct": -0.67
-    },
-    {
-      "company_name": "LS ELECTRIC",
-      "ticker": "010120",
-      "raw_previous_close": 153000.0,
-      "official_comparison_base": 151300.0,
-      "raw_close_change_pct": 1.5686274509803866,
-      "official_change_pct": 2.71
-    },
-    {
-      "company_name": "SFA넥셀",
-      "ticker": "222080",
-      "raw_previous_close": 7540.0,
-      "official_comparison_base": 7450.0,
-      "raw_close_change_pct": -1.1936339522546469,
-      "official_change_pct": 0.0
-    },
-    {
-      "company_name": "대원전선",
-      "ticker": "006340",
-      "raw_previous_close": 11140.0,
-      "official_comparison_base": 11000.0,
-      "raw_close_change_pct": -0.9874326750448859,
-      "official_change_pct": 0.27
-    },
-    {
-      "company_name": "민테크",
-      "ticker": "452200",
-      "raw_previous_close": 1068.0,
-      "official_comparison_base": 1044.0,
-      "raw_close_change_pct": 1.7790262172284743,
-      "official_change_pct": 4.12
-    },
-    {
-      "company_name": "바이오스마트",
-      "ticker": "038460",
-      "raw_previous_close": 2320.0,
-      "official_comparison_base": 2295.0,
-      "raw_close_change_pct": -0.6465517241379337,
+      "company_name": "더블유씨피",
+      "ticker": "393890",
+      "raw_previous_close": 6830.0,
+      "official_comparison_base": 6750.0,
+      "raw_close_change_pct": -0.7320644216691097,
       "official_change_pct": 0.44
     },
     {
       "company_name": "범한퓨얼셀",
       "ticker": "382900",
-      "raw_previous_close": 18060.0,
-      "official_comparison_base": 17830.0,
-      "raw_close_change_pct": 1.82724252491695,
-      "official_change_pct": 3.14
+      "raw_previous_close": 18390.0,
+      "official_comparison_base": 17870.0,
+      "raw_close_change_pct": -5.38336052202284,
+      "official_change_pct": -2.63
     },
     {
-      "company_name": "비나텍",
-      "ticker": "126340",
-      "raw_previous_close": 110100.0,
-      "official_comparison_base": 108200.0,
-      "raw_close_change_pct": -3.996366939146234,
-      "official_change_pct": -2.31
-    },
-    {
-      "company_name": "비츠로셀",
-      "ticker": "082920",
-      "raw_previous_close": 23450.0,
-      "official_comparison_base": 22950.0,
-      "raw_close_change_pct": 1.9189765458422103,
-      "official_change_pct": 4.14
-    },
-    {
-      "company_name": "삼성SDI",
-      "ticker": "006400",
-      "raw_previous_close": 481500.0,
-      "official_comparison_base": 474500.0,
-      "raw_close_change_pct": -2.2845275181723745,
-      "official_change_pct": -0.84
-    },
-    {
-      "company_name": "삼화콘덴서",
-      "ticker": "001820",
-      "raw_previous_close": 94400.0,
-      "official_comparison_base": 93400.0,
-      "raw_close_change_pct": 0.741525423728806,
-      "official_change_pct": 1.82
+      "company_name": "비츠로테크",
+      "ticker": "042370",
+      "raw_previous_close": 9470.0,
+      "official_comparison_base": 9370.0,
+      "raw_close_change_pct": -0.8447729672650506,
+      "official_change_pct": 0.21
     },
     {
       "company_name": "서전기전",
       "ticker": "189860",
-      "raw_previous_close": 3880.0,
-      "official_comparison_base": 3830.0,
-      "raw_close_change_pct": 3.350515463917536,
-      "official_change_pct": 4.7
-    },
-    {
-      "company_name": "서진시스템",
-      "ticker": "178320",
-      "raw_previous_close": 29850.0,
-      "official_comparison_base": 29450.0,
-      "raw_close_change_pct": -0.5025125628140725,
-      "official_change_pct": 0.85
+      "raw_previous_close": 4010.0,
+      "official_comparison_base": 3955.0,
+      "raw_close_change_pct": -0.24937655860348684,
+      "official_change_pct": 1.14
     },
     {
       "company_name": "성일하이텍",
       "ticker": "365340",
-      "raw_previous_close": 22400.0,
-      "official_comparison_base": 22100.0,
-      "raw_close_change_pct": -1.7857142857142905,
-      "official_change_pct": -0.45
-    },
-    {
-      "company_name": "성호전자",
-      "ticker": "043260",
-      "raw_previous_close": 18380.0,
-      "official_comparison_base": 18200.0,
-      "raw_close_change_pct": 2.1218715995647397,
-      "official_change_pct": 3.13
-    },
-    {
-      "company_name": "아비코전자",
-      "ticker": "036010",
-      "raw_previous_close": 5920.0,
-      "official_comparison_base": 5850.0,
-      "raw_close_change_pct": -1.1824324324324342,
-      "official_change_pct": 0.0
+      "raw_previous_close": 22000.0,
+      "official_comparison_base": 21600.0,
+      "raw_close_change_pct": -1.1363636363636354,
+      "official_change_pct": 0.69
     },
     {
       "company_name": "아이비젼웍스",
       "ticker": "469750",
-      "raw_previous_close": 3715.0,
-      "official_comparison_base": 3600.0,
-      "raw_close_change_pct": -2.6917900403768513,
-      "official_change_pct": 0.42
+      "raw_previous_close": 3615.0,
+      "official_comparison_base": 3555.0,
+      "raw_close_change_pct": -0.9681881051175623,
+      "official_change_pct": 0.7
     },
     {
-      "company_name": "엘앤에프",
-      "ticker": "066970",
-      "raw_previous_close": 73900.0,
-      "official_comparison_base": 73100.0,
-      "raw_close_change_pct": -1.2178619756427644,
-      "official_change_pct": -0.14
+      "company_name": "에스프리즘",
+      "ticker": "288620",
+      "raw_previous_close": 2410.0,
+      "official_comparison_base": 2485.0,
+      "raw_close_change_pct": 4.356846473029052,
+      "official_change_pct": 1.21
     },
     {
       "company_name": "와이엠텍",
       "ticker": "273640",
-      "raw_previous_close": 4775.0,
+      "raw_previous_close": 4780.0,
       "official_comparison_base": 4640.0,
-      "raw_close_change_pct": 0.10471204188482464,
-      "official_change_pct": 3.02
+      "raw_close_change_pct": -1.0460251046025104,
+      "official_change_pct": 1.94
+    },
+    {
+      "company_name": "원익피앤이",
+      "ticker": "217820",
+      "raw_previous_close": 1793.0,
+      "official_comparison_base": 1770.0,
+      "raw_close_change_pct": -0.9481316229782433,
+      "official_change_pct": 0.34
     },
     {
       "company_name": "웰킵스하이텍",
       "ticker": "043590",
-      "raw_previous_close": 2265.0,
-      "official_comparison_base": 2180.0,
-      "raw_close_change_pct": -4.415011037527594,
-      "official_change_pct": -0.69
+      "raw_previous_close": 2165.0,
+      "official_comparison_base": 2210.0,
+      "raw_close_change_pct": -0.6928406466512715,
+      "official_change_pct": -2.71
     },
     {
-      "company_name": "위너스일렉",
-      "ticker": "479960",
-      "raw_previous_close": 5760.0,
-      "official_comparison_base": 5610.0,
-      "raw_close_change_pct": -1.5625,
-      "official_change_pct": 1.07
+      "company_name": "이노메트리",
+      "ticker": "302430",
+      "raw_previous_close": 5230.0,
+      "official_comparison_base": 5300.0,
+      "raw_close_change_pct": 2.6768642447418722,
+      "official_change_pct": 1.32
     },
     {
-      "company_name": "일진전기",
-      "ticker": "103590",
-      "raw_previous_close": 65300.0,
-      "official_comparison_base": 64600.0,
-      "raw_close_change_pct": -3.522205206738127,
-      "official_change_pct": -2.48
+      "company_name": "이닉스",
+      "ticker": "452400",
+      "raw_previous_close": 4515.0,
+      "official_comparison_base": 4440.0,
+      "raw_close_change_pct": -0.33222591362126463,
+      "official_change_pct": 1.35
     },
     {
-      "company_name": "지엔씨에너지",
-      "ticker": "119850",
-      "raw_previous_close": 31300.0,
-      "official_comparison_base": 30700.0,
-      "raw_close_change_pct": -2.7156549520766737,
-      "official_change_pct": -0.81
+      "company_name": "이지트로닉스",
+      "ticker": "377330",
+      "raw_previous_close": 2340.0,
+      "official_comparison_base": 2400.0,
+      "raw_close_change_pct": 0.21367521367521292,
+      "official_change_pct": -2.29
     },
     {
       "company_name": "케이엔에스",
       "ticker": "432470",
-      "raw_previous_close": 9010.0,
-      "official_comparison_base": 8870.0,
-      "raw_close_change_pct": -2.885682574916759,
-      "official_change_pct": -1.35
-    },
-    {
-      "company_name": "피에스텍",
-      "ticker": "002230",
-      "raw_previous_close": 4270.0,
-      "official_comparison_base": 4330.0,
-      "raw_close_change_pct": -1.87353629976581,
-      "official_change_pct": -3.23
-    },
-    {
-      "company_name": "피엔티엠에스",
-      "ticker": "257370",
-      "raw_previous_close": 1666.0,
-      "official_comparison_base": 1685.0,
-      "raw_close_change_pct": -6.90276110444178,
-      "official_change_pct": -7.95
+      "raw_previous_close": 8750.0,
+      "official_comparison_base": 8900.0,
+      "raw_close_change_pct": 2.400000000000002,
+      "official_change_pct": 0.67
     },
     {
       "company_name": "필에너지",
       "ticker": "378340",
-      "raw_previous_close": 10280.0,
-      "official_comparison_base": 10140.0,
-      "raw_close_change_pct": -0.6809338521400754,
-      "official_change_pct": 0.69
+      "raw_previous_close": 10210.0,
+      "official_comparison_base": 10070.0,
+      "raw_close_change_pct": 1.3712047012732542,
+      "official_change_pct": 2.78
     },
     {
-      "company_name": "HD한국조선해양",
-      "ticker": "009540",
-      "raw_previous_close": 244500.0,
-      "official_comparison_base": 241500.0,
-      "raw_close_change_pct": 4.089979550102241,
-      "official_change_pct": 5.38
+      "company_name": "HD현대마린엔진",
+      "ticker": "071970",
+      "raw_previous_close": 40850.0,
+      "official_comparison_base": 40100.0,
+      "raw_close_change_pct": 0.7343941248469932,
+      "official_change_pct": 2.62
     },
     {
       "company_name": "HD현대중공업",
       "ticker": "329180",
-      "raw_previous_close": 261500.0,
-      "official_comparison_base": 259000.0,
-      "raw_close_change_pct": 6.692160611854692,
-      "official_change_pct": 7.72
-    },
-    {
-      "company_name": "대창솔루션",
-      "ticker": "096350",
-      "raw_previous_close": 1430.0,
-      "official_comparison_base": 1413.0,
-      "raw_close_change_pct": 2.0979020979021046,
-      "official_change_pct": 3.33
+      "raw_previous_close": 279000.0,
+      "official_comparison_base": 275000.0,
+      "raw_close_change_pct": -0.35842293906810374,
+      "official_change_pct": 1.09
     },
     {
       "company_name": "삼영엠텍",
       "ticker": "054540",
-      "raw_previous_close": 5390.0,
-      "official_comparison_base": 5320.0,
-      "raw_close_change_pct": 1.4842300556586308,
-      "official_change_pct": 2.82
+      "raw_previous_close": 5470.0,
+      "official_comparison_base": 5400.0,
+      "raw_close_change_pct": 0.1828153564899404,
+      "official_change_pct": 1.48
+    },
+    {
+      "company_name": "세진중공업",
+      "ticker": "075580",
+      "raw_previous_close": 7270.0,
+      "official_comparison_base": 7050.0,
+      "raw_close_change_pct": -2.613480055020634,
+      "official_change_pct": 0.43
     },
     {
       "company_name": "엔케이",
       "ticker": "085310",
-      "raw_previous_close": 9140.0,
-      "official_comparison_base": 9020.0,
-      "raw_close_change_pct": -0.4376367614879695,
-      "official_change_pct": 0.89
+      "raw_previous_close": 9100.0,
+      "official_comparison_base": 9010.0,
+      "raw_close_change_pct": 0.659340659340657,
+      "official_change_pct": 1.66
+    },
+    {
+      "company_name": "오리엔탈정공",
+      "ticker": "014940",
+      "raw_previous_close": 3665.0,
+      "official_comparison_base": 3620.0,
+      "raw_close_change_pct": -0.6821282401091366,
+      "official_change_pct": 0.55
     },
     {
       "company_name": "일승",
       "ticker": "333430",
-      "raw_previous_close": 2840.0,
-      "official_comparison_base": 2785.0,
-      "raw_close_change_pct": 2.2887323943661997,
-      "official_change_pct": 4.31
+      "raw_previous_close": 2905.0,
+      "official_comparison_base": 2830.0,
+      "raw_close_change_pct": -2.409638554216864,
+      "official_change_pct": 0.18
+    },
+    {
+      "company_name": "케이에스피",
+      "ticker": "073010",
+      "raw_previous_close": 2620.0,
+      "official_comparison_base": 2590.0,
+      "raw_close_change_pct": -0.5725190839694694,
+      "official_change_pct": 0.58
     },
     {
       "company_name": "한국카본",
       "ticker": "017960",
-      "raw_previous_close": 12890.0,
-      "official_comparison_base": 12720.0,
-      "raw_close_change_pct": 7.913110938712187,
-      "official_change_pct": 9.36
+      "raw_previous_close": 13910.0,
+      "official_comparison_base": 13660.0,
+      "raw_close_change_pct": -1.9410496046010084,
+      "official_change_pct": -0.15
     },
     {
       "company_name": "한화엔진",
       "ticker": "082740",
-      "raw_previous_close": 29700.0,
-      "official_comparison_base": 29400.0,
-      "raw_close_change_pct": 2.6936026936027035,
-      "official_change_pct": 3.74
+      "raw_previous_close": 30500.0,
+      "official_comparison_base": 29900.0,
+      "raw_close_change_pct": 2.6229508196721207,
+      "official_change_pct": 4.68
+    },
+    {
+      "company_name": "한화오션",
+      "ticker": "042660",
+      "raw_previous_close": 54500.0,
+      "official_comparison_base": 53000.0,
+      "raw_close_change_pct": -4.036697247706423,
+      "official_change_pct": -1.32
+    },
+    {
+      "company_name": "현대힘스",
+      "ticker": "460930",
+      "raw_previous_close": 11430.0,
+      "official_comparison_base": 10650.0,
+      "raw_close_change_pct": -8.661417322834641,
+      "official_change_pct": -1.97
     }
   ],
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-22",
   "fetch_error_count": 2,
   "fetch_errors": [
-    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-20",
-    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-20"
+    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-21",
+    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-21"
   ],
-  "global_snapshot_count": 2827,
+  "global_snapshot_count": 2760,
   "global_targeted_snapshot_count": 0,
   "global_targeted_snapshot_error": null,
   "global_historical_recovery_attempted_count": 0,
@@ -529,13 +496,325 @@
   "global_checked_no_new_trade_count": 0,
   "global_awaiting_first_completed_close_count": 0,
   "global_awaiting_first_completed_close": [],
-  "global_rejected_unfinished_snapshot_count": 2,
+  "global_rejected_unfinished_snapshot_count": 79,
   "global_rejected_unfinished_snapshots": [
+    {
+      "company_name": "Shenzhen Camsense Technologies Co., Ltd. Class H",
+      "ticker": "6802",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chenfull Precision Co., Ltd.",
+      "ticker": "6829",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Magnate Technology Co., Ltd.",
+      "ticker": "4541",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Carbon-Based Technology, Inc.",
+      "ticker": "7719",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Sinotruk Hong Kong Ltd.",
+      "ticker": "3808",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "PT Astra International Tbk",
+      "ticker": "ASII",
+      "exchange": "IDX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "GlobalWafers Co., Ltd.",
+      "ticker": "6488",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "UBTECH ROBOTICS CORP LTD Class H",
+      "ticker": "9880",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "LandMark Optoelectronics Corp.",
+      "ticker": "3081",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "SUZHOU LIEQI INTELLIGENT EQUIP CO",
+      "ticker": "301661",
+      "exchange": "SZSE",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "same_day_session_not_completed:market"
+    },
+    {
+      "company_name": "All Ring Tech Co., Ltd.",
+      "ticker": "6187",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Precision Tsugami (China) Corp. Ltd.",
+      "ticker": "1651",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Aux Electric Co., Ltd.",
+      "ticker": "2580",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chang Wah Technology Co., Ltd.",
+      "ticker": "6548",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Direct Drive Tech Limited Class H",
+      "ticker": "6731",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Ableprint Technology Co Ltd",
+      "ticker": "7734",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Wafer Works Corp.",
+      "ticker": "6182",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Shenzhen LDRobot Co., Ltd. Class H",
+      "ticker": "1236",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Gudeng Precision Industrial Co., Ltd.",
+      "ticker": "3680",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Shanghai Seer Intelligent Technology Co., Ltd. Class H",
+      "ticker": "6106",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Glotech Industrial Corp",
+      "ticker": "5475",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Changzhou Microintelligence Co., Ltd. Class H",
+      "ticker": "3275",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Gallant Micro Machining Co. Ltd.",
+      "ticker": "6640",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chongqing Machinery & Electric Co. Ltd. Class H",
+      "ticker": "2722",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Nova Technology Corp",
+      "ticker": "6613",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "GMT Global Inc.",
+      "ticker": "4573",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Shanghai Top Numerical Control Technology Co., Ltd. Class H",
+      "ticker": "7688",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Guangdong Huayan Robotics Co., Ltd. Class H",
+      "ticker": "1021",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "E&R Engineering Corp.",
+      "ticker": "8027",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "ReTech Environmental Solutions Co., Ltd.",
+      "ticker": "7934",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "USUN Technology Co.,Ltd",
+      "ticker": "3498",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
     {
       "company_name": "KONDOTEC INC.",
       "ticker": "7438",
       "exchange": "TSE",
-      "price_date": "2026-12-21",
+      "price_date": "2026-12-22",
+      "market_session": "out_of_session",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Feedback Technology Corp.",
+      "ticker": "8091",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Shuz Tung Machinery Industrial Co., Ltd.",
+      "ticker": "4537",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Asia Metal Industries, Inc.",
+      "ticker": "6727",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Key Ware Electronics Co., Ltd.",
+      "ticker": "5498",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Asia Neo Tech Industrial Co., Ltd.",
+      "ticker": "4542",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Shieh Yih Machinery Industry Co., Ltd.",
+      "ticker": "4533",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chyi Ding Technologies Co. Ltd.",
+      "ticker": "6849",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Kao Fong Machinery Co., Ltd.",
+      "ticker": "4510",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
       "market_session": "market",
       "reason": "official_session_not_closed"
     },
@@ -543,7 +822,311 @@
       "company_name": "Metal Powder Works Limited",
       "ticker": "MPW",
       "exchange": "ASX",
-      "price_date": "2026-12-21",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Tera Autotech Corporation",
+      "ticker": "6234",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Bright Sheland International Co Ltd",
+      "ticker": "4556",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Easy Field Corp.",
+      "ticker": "6425",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Spectrum Electrics Corporation",
+      "ticker": "5381",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chime Ball Technology Co., Ltd.",
+      "ticker": "1595",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Fu Chun Shin Machinery Manufacture Co., Ltd.",
+      "ticker": "6603",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Chernan Metal Industrial Corp.",
+      "ticker": "3631",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "UVAT Technology Co., Ltd.",
+      "ticker": "3580",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "China Fineblanking Technology Co., Ltd.",
+      "ticker": "1586",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Single Well Industrial Co. Ltd.",
+      "ticker": "3490",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Gold Rain Enterprises Corp.",
+      "ticker": "4503",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Baso Precision Optics Ltd.",
+      "ticker": "6517",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Forward Science Corp.",
+      "ticker": "7530",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "PT Harapan Duta Pertiwi Tbk",
+      "ticker": "HOPE",
+      "exchange": "IDX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Semtek Corporation",
+      "ticker": "7975",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Toyo Automation Co. Ltd.",
+      "ticker": "7942",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Kingboard Laminates Holdings Limited",
+      "ticker": "1888",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Sigenergy Technology Co., Ltd. Class H",
+      "ticker": "6656",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Harbin Electric Co. Ltd. Class H",
+      "ticker": "1133",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Time Interconnect Technology Limited",
+      "ticker": "1729",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "CALB Group Co., Ltd. Class H",
+      "ticker": "3931",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Xinyi Solar Holdings Ltd.",
+      "ticker": "968",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Simplo Technology Co. Ltd.",
+      "ticker": "6121",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "RelyEZ Energy Storage Technology Co., Ltd. Class H",
+      "ticker": "9621",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Jiangsu Zenergy Battery Technologies Group Co Ltd. Class H",
+      "ticker": "3677",
+      "exchange": "HKEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Longwell Company",
+      "ticker": "6290",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "FOCI Fiber Optic Communications, Inc.",
+      "ticker": "3363",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Dynapack International Technology Corporation",
+      "ticker": "3211",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Wonderful Hi-Tech Co., Ltd.",
+      "ticker": "6190",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "STL Technology Co., Ltd.",
+      "ticker": "4931",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "VSO Electronics Co., Ltd.",
+      "ticker": "6913",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "United Fiber Optic Communication Inc.",
+      "ticker": "4903",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Asia Electronic Material Co., Ltd.",
+      "ticker": "4939",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "PT Supreme Cable Manufacturing & Commerce Tbk",
+      "ticker": "SCCO",
+      "exchange": "IDX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "PT KMI Wire & Cable Tbk Class A",
+      "ticker": "KBLI",
+      "exchange": "IDX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "PT Communication Cable Systems Indonesia Tbk",
+      "ticker": "CCSI",
+      "exchange": "IDX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Tien Li Offshore Wind Technology Co., Ltd.",
+      "ticker": "6793",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
+      "market_session": "market",
+      "reason": "official_session_not_closed"
+    },
+    {
+      "company_name": "Jong Shyn Shipbuilding Co., Ltd.",
+      "ticker": "2644",
+      "exchange": "TPEX",
+      "price_date": "2026-12-22",
       "market_session": "market",
       "reason": "official_session_not_closed"
     }
@@ -551,137 +1134,123 @@
   "global_discarded_invalid_previous_count": 0,
   "global_discarded_invalid_previous": [],
   "update_scope": "ALL",
-  "refreshed_completed_global_count": 664,
-  "preserved_open_or_unknown_global_count": 2,
+  "refreshed_completed_global_count": 587,
+  "preserved_open_or_unknown_global_count": 79,
   "global_exchange_completed_reference_dates": {
-    "ADX": "2026-12-18",
-    "AMEX": "2026-12-18",
-    "AQUIS": "2026-12-18",
+    "ADX": "2026-12-21",
+    "AMEX": "2026-12-21",
+    "AQUIS": "2026-12-21",
     "ASX": "2026-12-18",
-    "ATHEX": "2026-12-18",
-    "BCBA": "2026-12-18",
-    "BET": "2026-12-18",
-    "BIST": "2026-12-18",
-    "BME": "2026-12-18",
-    "BMFBOVESPA": "2026-12-18",
-    "BSE": "2026-12-18",
-    "BSESOF": "2026-12-18",
-    "BSSE": "2026-12-18",
-    "BVB": "2026-12-18",
-    "BVMT": "2026-12-18",
-    "CSE": "2026-12-18",
-    "CSELK": "2026-12-18",
-    "CSEMA": "2026-12-18",
-    "DSEBD": "2026-12-20",
-    "EGX": "2026-12-20",
-    "EURONEXT": "2026-12-18",
-    "GPW": "2026-12-18",
+    "ATHEX": "2026-12-21",
+    "BCBA": "2026-12-21",
+    "BET": "2026-12-21",
+    "BIST": "2026-12-21",
+    "BME": "2026-12-21",
+    "BMFBOVESPA": "2026-12-21",
+    "BSE": "2026-12-21",
+    "BSESOF": "2026-12-21",
+    "BSSE": "2026-12-21",
+    "BVB": "2026-12-21",
+    "BVMT": "2026-12-21",
+    "CSE": "2026-12-21",
+    "CSELK": "2026-12-21",
+    "CSEMA": "2026-12-21",
+    "DSEBD": "2026-12-21",
+    "EGX": "2026-12-21",
+    "EURONEXT": "2026-12-21",
+    "GPW": "2026-12-21",
     "HKEX": "2026-12-18",
-    "HNX": "2026-12-18",
-    "HOSE": "2026-12-18",
     "IDX": "2026-12-18",
-    "JSE": "2026-12-18",
+    "JSE": "2026-12-21",
     "KRX": "2026-12-18",
-    "KSE": "2026-12-20",
-    "LSE": "2026-12-18",
-    "MIL": "2026-12-18",
-    "MSX": "2026-12-20",
-    "MYX": "2026-12-18",
-    "NASDAQ": "2026-12-18",
-    "NGM": "2026-12-18",
-    "NSE": "2026-12-18",
-    "NSEKE": "2026-12-18",
-    "NSENG": "2026-12-18",
-    "NYSE": "2026-12-18",
-    "OMXCOP": "2026-12-18",
-    "OMXHEX": "2026-12-18",
-    "OMXRSE": "2026-12-18",
-    "OMXSTO": "2026-12-18",
-    "OMXTSE": "2026-12-18",
-    "OSL": "2026-12-18",
-    "PSE": "2026-12-18",
-    "PSECZ": "2026-12-18",
-    "PSX": "2026-12-18",
-    "RUS": "2026-12-20",
-    "SET": "2026-12-18",
-    "SGX": "2026-12-18",
-    "SIX": "2026-12-18",
-    "SSE": "2026-12-18",
+    "KSE": "2026-12-21",
+    "LSE": "2026-12-21",
+    "MIL": "2026-12-21",
+    "MSX": "2026-12-21",
+    "NASDAQ": "2026-12-21",
+    "NGM": "2026-12-21",
+    "NSE": "2026-12-21",
+    "NSEKE": "2026-12-21",
+    "NSENG": "2026-12-21",
+    "NYSE": "2026-12-21",
+    "OMXCOP": "2026-12-21",
+    "OMXHEX": "2026-12-21",
+    "OMXRSE": "2026-12-21",
+    "OMXSTO": "2026-12-21",
+    "OMXTSE": "2026-12-21",
+    "OSL": "2026-12-21",
+    "PSECZ": "2026-12-21",
+    "PSX": "2026-12-21",
+    "RUS": "2026-12-21",
+    "SET": "2026-12-21",
+    "SIX": "2026-12-21",
     "SZSE": "2026-12-18",
-    "TADAWUL": "2026-12-20",
+    "TADAWUL": "2026-12-21",
+    "TASE": "2026-12-21",
     "TPEX": "2026-12-18",
     "TSE": "2026-12-18",
-    "TSX": "2026-12-18",
-    "TSXV": "2026-12-18",
-    "TWSE": "2026-12-18",
-    "UPCOM": "2026-12-18",
-    "VIE": "2026-12-18",
-    "XETR": "2026-12-18"
+    "TSX": "2026-12-21",
+    "TSXV": "2026-12-21",
+    "VIE": "2026-12-21",
+    "XETR": "2026-12-21"
   },
   "global_exchange_latest_completed_dates": {
-    "ADX": "2026-12-18",
-    "AMEX": "2026-12-18",
-    "AQUIS": "2026-12-18",
+    "ADX": "2026-12-21",
+    "AMEX": "2026-12-21",
+    "AQUIS": "2026-12-21",
     "ASX": "2026-12-18",
-    "ATHEX": "2026-12-18",
-    "BCBA": "2026-12-18",
-    "BET": "2026-12-18",
-    "BIST": "2026-12-18",
-    "BME": "2026-12-18",
-    "BMFBOVESPA": "2026-12-18",
-    "BSE": "2026-12-18",
-    "BSESOF": "2026-12-18",
-    "BSSE": "2026-12-18",
-    "BVB": "2026-12-18",
-    "BVMT": "2026-12-18",
-    "CSE": "2026-12-18",
-    "CSELK": "2026-12-18",
-    "CSEMA": "2026-12-18",
-    "DSEBD": "2026-12-20",
-    "EGX": "2026-12-20",
-    "EURONEXT": "2026-12-18",
-    "GPW": "2026-12-18",
+    "ATHEX": "2026-12-21",
+    "BCBA": "2026-12-21",
+    "BET": "2026-12-21",
+    "BIST": "2026-12-21",
+    "BME": "2026-12-21",
+    "BMFBOVESPA": "2026-12-21",
+    "BSE": "2026-12-21",
+    "BSESOF": "2026-12-21",
+    "BSSE": "2026-12-21",
+    "BVB": "2026-12-21",
+    "BVMT": "2026-12-21",
+    "CSE": "2026-12-21",
+    "CSELK": "2026-12-21",
+    "CSEMA": "2026-12-21",
+    "DSEBD": "2026-12-21",
+    "EGX": "2026-12-21",
+    "EURONEXT": "2026-12-21",
+    "GPW": "2026-12-21",
     "HKEX": "2026-12-18",
-    "HNX": "2026-12-18",
-    "HOSE": "2026-12-18",
     "IDX": "2026-12-18",
-    "JSE": "2026-12-18",
+    "JSE": "2026-12-21",
     "KRX": "2026-12-18",
-    "KSE": "2026-12-20",
-    "LSE": "2026-12-18",
-    "MIL": "2026-12-18",
-    "MSX": "2026-12-20",
-    "MYX": "2026-12-18",
-    "NASDAQ": "2026-12-18",
-    "NGM": "2026-12-18",
-    "NSE": "2026-12-18",
-    "NSEKE": "2026-12-18",
-    "NSENG": "2026-12-18",
-    "NYSE": "2026-12-18",
-    "OMXCOP": "2026-12-18",
-    "OMXHEX": "2026-12-18",
-    "OMXRSE": "2026-12-18",
-    "OMXSTO": "2026-12-18",
-    "OMXTSE": "2026-12-18",
-    "OSL": "2026-12-18",
-    "PSE": "2026-12-18",
-    "PSECZ": "2026-12-18",
-    "PSX": "2026-12-18",
-    "RUS": "2026-12-20",
-    "SET": "2026-12-18",
-    "SGX": "2026-12-18",
-    "SIX": "2026-12-18",
-    "SSE": "2026-12-18",
+    "KSE": "2026-12-21",
+    "LSE": "2026-12-21",
+    "MIL": "2026-12-21",
+    "MSX": "2026-12-21",
+    "NASDAQ": "2026-12-21",
+    "NGM": "2026-12-21",
+    "NSE": "2026-12-21",
+    "NSEKE": "2026-12-21",
+    "NSENG": "2026-12-21",
+    "NYSE": "2026-12-21",
+    "OMXCOP": "2026-12-21",
+    "OMXHEX": "2026-12-21",
+    "OMXRSE": "2026-12-21",
+    "OMXSTO": "2026-12-21",
+    "OMXTSE": "2026-12-21",
+    "OSL": "2026-12-21",
+    "PSECZ": "2026-12-21",
+    "PSX": "2026-12-21",
+    "RUS": "2026-12-21",
+    "SET": "2026-12-21",
+    "SIX": "2026-12-21",
     "SZSE": "2026-12-18",
-    "TADAWUL": "2026-12-20",
+    "TADAWUL": "2026-12-21",
+    "TASE": "2026-12-21",
     "TPEX": "2026-12-18",
     "TSE": "2026-12-18",
-    "TSX": "2026-12-18",
-    "TSXV": "2026-12-18",
-    "TWSE": "2026-12-18",
-    "UPCOM": "2026-12-18",
-    "VIE": "2026-12-18",
-    "XETR": "2026-12-18"
+    "TSX": "2026-12-21",
+    "TSXV": "2026-12-21",
+    "VIE": "2026-12-21",
+    "XETR": "2026-12-21"
   },
   "priority_coverage_expected_count": 15,
   "priority_coverage_present_count": 15,
@@ -689,7 +1258,7 @@
   "global_price_date_count": 666,
   "global_price_date_missing_count": 0,
   "global_price_date_distribution": {
-    "2026-12-18": 653,
-    "2026-12-20": 13
+    "2026-12-18": 79,
+    "2026-12-21": 587
   }
 }
