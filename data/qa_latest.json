@@ -8,7 +8,7 @@
   "domestic_count": 268,
   "kr_priced_count": 268,
   "official_kr_return_count": 268,
-  "kr_completed_cutoff": "2026-12-24",
+  "kr_completed_cutoff": "2026-12-25",
   "kr_latest_price_date": "2026-12-24",
   "kr_latest_price_date_count": 266,
   "kr_zero_return_count": 25,
@@ -420,849 +420,95 @@
   "checked_on": "2026-12-25",
   "fetch_error_count": 2,
   "fetch_errors": [
-    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-24",
-    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-24"
+    "디에이테크놀로지 (196490): No completed NAVER/KRX-mirrored daily quote: 196490; cutoff=2026-12-25",
+    "이노벡스 (279060): No completed NAVER/KRX-mirrored daily quote: 279060; cutoff=2026-12-25"
   ],
-  "global_snapshot_count": 2808,
+  "global_snapshot_count": 2819,
   "global_targeted_snapshot_count": 0,
   "global_targeted_snapshot_error": null,
-  "global_historical_recovery_attempted_count": 10,
+  "global_historical_recovery_attempted_count": 0,
   "global_historical_recovery_succeeded_count": 0,
   "global_checked_no_new_trade_count": 0,
   "global_awaiting_first_completed_close_count": 0,
   "global_awaiting_first_completed_close": [],
-  "global_rejected_unfinished_snapshot_count": 263,
+  "global_rejected_unfinished_snapshot_count": 6,
   "global_rejected_unfinished_snapshots": [
-    {
-      "company_name": "Caterpillar, Inc.",
-      "ticker": "CAT",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Deere & Company",
-      "ticker": "DE",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "GE Aerospace",
-      "ticker": "GE",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "RTX Corporation",
-      "ticker": "RTX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Lockheed Martin Corporation",
-      "ticker": "LMT",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Boeing Company (The)",
-      "ticker": "BA",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "General Dynamics Corporation",
-      "ticker": "GD",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Howmet Aerospace Inc.",
-      "ticker": "HWM",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Northrop Grumman Corporation",
-      "ticker": "NOC",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Transdigm Group Inc.",
-      "ticker": "TDG",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Honeywell Aerospace Inc.",
-      "ticker": "HONA",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "L3Harris Technologies, Inc.",
-      "ticker": "LHX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Heico Corporation",
-      "ticker": "HEI",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Rocket Lab Corporation",
-      "ticker": "RKLB",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Axon Enterprise, Inc.",
-      "ticker": "AXON",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Teledyne Technologies Incorporated",
-      "ticker": "TDY",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Arxis, Inc.",
-      "ticker": "ARXS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "FTAI Aviation Ltd.",
-      "ticker": "FTAI",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Curtiss-Wright Corporation",
-      "ticker": "CW",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Textron Inc.",
-      "ticker": "TXT",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Crane Company",
-      "ticker": "CR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "BWX Technologies, Inc.",
-      "ticker": "BWXT",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Huntington Ingalls Industries, Inc.",
-      "ticker": "HII",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Moog Inc.",
-      "ticker": "MOG.A",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Leonardo DRS, Inc.",
-      "ticker": "DRS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Loar Holdings Inc.",
-      "ticker": "LOAR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "AeroVironment, Inc.",
-      "ticker": "AVAV",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Kratos Defense & Security Solutions, Inc.",
-      "ticker": "KTOS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Hexcel Corporation",
-      "ticker": "HXL",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Amentum Holdings, Inc.",
-      "ticker": "AMTM",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Mercury Systems Inc",
-      "ticker": "MRCY",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Karman Holdings Inc.",
-      "ticker": "KRMN",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Mirion Technologies, Inc.",
-      "ticker": "MIR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "AAR Corp.",
-      "ticker": "AIR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Beta Technologies, Inc.",
-      "ticker": "BETA",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Joby Aviation, Inc.",
-      "ticker": "JOBY",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Firefly Aerospace Inc.",
-      "ticker": "FLY",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Astronics Corporation",
-      "ticker": "ATRO",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "OSI Systems, Inc.",
-      "ticker": "OSIS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Archer Aviation Inc.",
-      "ticker": "ACHR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "AEVEX Corp.",
-      "ticker": "AVEX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Intuitive Machines, Inc.",
-      "ticker": "LUNR",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Ducommun Incorporated",
-      "ticker": "DCO",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Autel Intelligent Technology Corp. Ltd. Class A",
-      "ticker": "688208",
-      "exchange": "SSE",
-      "price_date": "2026-12-25",
-      "market_session": "market",
-      "reason": "same_day_session_not_completed:market"
-    },
-    {
-      "company_name": "Redwire Corporation",
-      "ticker": "RDW",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Applied Aerospace & Defense, Inc.",
-      "ticker": "AADX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Cadre Holdings, Inc.",
-      "ticker": "CDRE",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "National Presto Industries, Inc.",
-      "ticker": "NPK",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Smith & Wesson Brands, Inc.",
-      "ticker": "SWBI",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "York Space Systems Inc.",
-      "ticker": "YSS",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "TAT Technologies Ltd.",
-      "ticker": "TATT",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Park Aerospace Corp.",
-      "ticker": "PKE",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Innovative Solutions and Support, Inc.",
-      "ticker": "IA",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Satellogic Inc.",
-      "ticker": "SATL",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "908 Devices Inc.",
-      "ticker": "MASS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Eve Holding, Inc.",
-      "ticker": "EVEX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Powerus Corporation",
-      "ticker": "PUSA",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Outdoor Holding Company",
-      "ticker": "POWW",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "SIFCO Industries, Inc.",
-      "ticker": "SIF",
-      "exchange": "AMEX",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Virgin Galactic Holdings, Inc.",
-      "ticker": "SPCE",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Quantum Space, Inc.",
-      "ticker": "QSPC",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "AIRO Group Holdings, Inc.",
-      "ticker": "AIRO",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Coda Octopus Group, Inc.",
-      "ticker": "CODA",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "New Horizon Aircraft Ltd.",
-      "ticker": "HOVR",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "CPI Aerostructures, Inc.",
-      "ticker": "CVU",
-      "exchange": "AMEX",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Byrna Technologies, Inc.",
-      "ticker": "BYRN",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Senstar Technologies Corporation",
-      "ticker": "SNT",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Safe Pro Group Inc.",
-      "ticker": "SPAI",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Vertical Aerospace Ltd.",
-      "ticker": "EVTL",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "VirTra, Inc.",
-      "ticker": "VTSI",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "First Breach Inc.",
-      "ticker": "FBDT",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Momentus Inc.",
-      "ticker": "MNTS",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
     {
       "company_name": "Intellistake Technologies Corp.",
       "ticker": "ISTK",
       "exchange": "CSE",
       "price_date": "2026-12-24",
-      "market_session": "out_of_session",
+      "market_session": "holiday",
       "reason": "non_session_market_date"
     },
     {
-      "company_name": "Air Industries Group",
-      "ticker": "AIRI",
-      "exchange": "AMEX",
+      "company_name": "Construcciones y Auxiliar de Ferrocarriles, S.A.",
+      "ticker": "CAF",
+      "exchange": "BME",
       "price_date": "2026-12-24",
       "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
+      "reason": "non_session_market_date"
     },
     {
-      "company_name": "AgEagle Aerial Systems, Inc.",
-      "ticker": "UAVS",
-      "exchange": "AMEX",
+      "company_name": "Talgo SA",
+      "ticker": "TLGO",
+      "exchange": "BME",
       "price_date": "2026-12-24",
       "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
+      "reason": "non_session_market_date"
     },
     {
-      "company_name": "Mobilicom Limited",
-      "ticker": "MOB",
-      "exchange": "NASDAQ",
+      "company_name": "Nicolas Correa, S.A.",
+      "ticker": "NEA",
+      "exchange": "BME",
       "price_date": "2026-12-24",
       "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
+      "reason": "non_session_market_date"
     },
     {
-      "company_name": "Rantizo",
-      "ticker": "RNTZ",
-      "exchange": "NASDAQ",
+      "company_name": "Airtificial Intelligence Structures SA",
+      "ticker": "AI",
+      "exchange": "BME",
       "price_date": "2026-12-24",
       "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
+      "reason": "non_session_market_date"
     },
     {
-      "company_name": "Astrotech Corporation",
-      "ticker": "ASTC",
-      "exchange": "NASDAQ",
+      "company_name": "Hydrograph Clean Power Inc",
+      "ticker": "HG",
+      "exchange": "CSE",
       "price_date": "2026-12-24",
       "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "DUKE Robotics Corp.",
-      "ticker": "DUKR",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Applied Materials, Inc.",
-      "ticker": "AMAT",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Lam Research Corporation",
-      "ticker": "LRCX",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Parker-Hannifin Corporation",
-      "ticker": "PH",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Trane Technologies plc",
-      "ticker": "TT",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Johnson Controls International plc",
-      "ticker": "JCI",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Honeywell International Inc.",
-      "ticker": "HON",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Cummins Inc.",
-      "ticker": "CMI",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "PACCAR Inc.",
-      "ticker": "PCAR",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Westinghouse Air Brake Technologies Corporation",
-      "ticker": "WAB",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Carrier Global Corporation",
-      "ticker": "CARR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Ingersoll Rand Inc.",
-      "ticker": "IR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Jabil Inc.",
-      "ticker": "JBL",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Veralto Corp",
-      "ticker": "VLTO",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Dover Corporation",
-      "ticker": "DOV",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Entegris, Inc.",
-      "ticker": "ENTG",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Xylem Inc.",
-      "ticker": "XYL",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Woodward, Inc.",
-      "ticker": "WWD",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Symbotic Inc.",
-      "ticker": "SYM",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Nordson Corporation",
-      "ticker": "NDSN",
-      "exchange": "NASDAQ",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "IDEX Corporation",
-      "ticker": "IEX",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
-    },
-    {
-      "company_name": "Madison Air Solutions Corporation",
-      "ticker": "MAIR",
-      "exchange": "NYSE",
-      "price_date": "2026-12-24",
-      "market_session": "holiday",
-      "reason": "session_not_completed:holiday"
+      "reason": "non_session_market_date"
     }
   ],
   "global_discarded_invalid_previous_count": 0,
   "global_discarded_invalid_previous": [],
-  "update_scope": "ALL",
-  "refreshed_completed_global_count": 400,
-  "preserved_open_or_unknown_global_count": 263,
+  "update_scope": "SAFE_REFRESH",
+  "refreshed_completed_global_count": 657,
+  "preserved_open_or_unknown_global_count": 6,
   "global_exchange_completed_reference_dates": {
-    "ADX": "2026-12-24",
+    "ADX": "2026-12-25",
     "AMEX": "2026-12-24",
     "ASX": "2026-12-24",
     "ATHEX": "2026-12-23",
     "BCBA": "2026-12-24",
     "BET": "2026-12-23",
-    "BIST": "2026-12-24",
     "BME": "2026-12-23",
     "BMFBOVESPA": "2026-12-23",
     "BSE": "2026-12-24",
     "BSESOF": "2026-12-23",
     "BSSE": "2026-12-23",
     "BVB": "2026-12-23",
-    "BVMT": "2026-12-24",
+    "BVMT": "2026-12-25",
     "CSE": "2026-12-23",
     "CSELK": "2026-12-24",
-    "CSEMA": "2026-12-24",
     "DSEBD": "2026-12-24",
     "EGX": "2026-12-24",
     "EURONEXT": "2026-12-24",
     "GPW": "2026-12-23",
     "HKEX": "2026-12-24",
-    "HOSE": "2026-12-24",
+    "HOSE": "2026-12-25",
     "IDX": "2026-12-23",
     "JSE": "2026-12-24",
     "KRX": "2026-12-24",
@@ -1272,12 +518,13 @@
     "MIL": "2026-12-23",
     "MSX": "2026-12-24",
     "MYX": "2026-12-24",
-    "NASDAQ": "2026-12-23",
+    "NAG": "2026-12-25",
+    "NASDAQ": "2026-12-24",
     "NGM": "2026-12-23",
     "NSE": "2026-12-24",
     "NSEKE": "2026-12-24",
     "NSENG": "2026-12-24",
-    "NYSE": "2026-12-23",
+    "NYSE": "2026-12-24",
     "OMXCOP": "2026-12-23",
     "OMXHEX": "2026-12-23",
     "OMXRSE": "2026-12-23",
@@ -1287,47 +534,44 @@
     "PSE": "2026-12-23",
     "PSECZ": "2026-12-23",
     "PSX": "2026-12-24",
-    "RUS": "2026-12-24",
-    "SET": "2026-12-24",
+    "SET": "2026-12-25",
     "SGX": "2026-12-24",
     "SIX": "2026-12-23",
-    "SSE": "2026-12-24",
-    "SZSE": "2026-12-24",
+    "SSE": "2026-12-25",
+    "SZSE": "2026-12-25",
     "TADAWUL": "2026-12-24",
-    "TASE": "2026-12-24",
     "TPEX": "2026-12-24",
+    "TSE": "2026-12-25",
     "TSX": "2026-12-24",
     "TSXV": "2026-12-24",
     "TWSE": "2026-12-24",
-    "UPCOM": "2026-12-24",
+    "UPCOM": "2026-12-25",
     "VIE": "2026-12-23",
     "XETR": "2026-12-23",
     "ZSE": "2026-12-23"
   },
   "global_exchange_latest_completed_dates": {
-    "ADX": "2026-12-24",
+    "ADX": "2026-12-25",
     "AMEX": "2026-12-24",
     "ASX": "2026-12-24",
     "ATHEX": "2026-12-23",
     "BCBA": "2026-12-24",
     "BET": "2026-12-23",
-    "BIST": "2026-12-24",
     "BME": "2026-12-23",
     "BMFBOVESPA": "2026-12-23",
     "BSE": "2026-12-24",
     "BSESOF": "2026-12-23",
     "BSSE": "2026-12-23",
     "BVB": "2026-12-23",
-    "BVMT": "2026-12-24",
+    "BVMT": "2026-12-25",
     "CSE": "2026-12-23",
     "CSELK": "2026-12-24",
-    "CSEMA": "2026-12-24",
     "DSEBD": "2026-12-24",
     "EGX": "2026-12-24",
     "EURONEXT": "2026-12-24",
     "GPW": "2026-12-23",
     "HKEX": "2026-12-24",
-    "HOSE": "2026-12-24",
+    "HOSE": "2026-12-25",
     "IDX": "2026-12-23",
     "JSE": "2026-12-24",
     "KRX": "2026-12-24",
@@ -1337,12 +581,13 @@
     "MIL": "2026-12-23",
     "MSX": "2026-12-24",
     "MYX": "2026-12-24",
-    "NASDAQ": "2026-12-23",
+    "NAG": "2026-12-25",
+    "NASDAQ": "2026-12-24",
     "NGM": "2026-12-23",
     "NSE": "2026-12-24",
     "NSEKE": "2026-12-24",
     "NSENG": "2026-12-24",
-    "NYSE": "2026-12-23",
+    "NYSE": "2026-12-24",
     "OMXCOP": "2026-12-23",
     "OMXHEX": "2026-12-23",
     "OMXRSE": "2026-12-23",
@@ -1352,19 +597,18 @@
     "PSE": "2026-12-23",
     "PSECZ": "2026-12-23",
     "PSX": "2026-12-24",
-    "RUS": "2026-12-24",
-    "SET": "2026-12-24",
+    "SET": "2026-12-25",
     "SGX": "2026-12-24",
     "SIX": "2026-12-23",
-    "SSE": "2026-12-24",
-    "SZSE": "2026-12-24",
+    "SSE": "2026-12-25",
+    "SZSE": "2026-12-25",
     "TADAWUL": "2026-12-24",
-    "TASE": "2026-12-24",
     "TPEX": "2026-12-24",
+    "TSE": "2026-12-25",
     "TSX": "2026-12-24",
     "TSXV": "2026-12-24",
     "TWSE": "2026-12-24",
-    "UPCOM": "2026-12-24",
+    "UPCOM": "2026-12-25",
     "VIE": "2026-12-23",
     "XETR": "2026-12-23",
     "ZSE": "2026-12-23"
@@ -1375,7 +619,8 @@
   "global_price_date_count": 663,
   "global_price_date_missing_count": 0,
   "global_price_date_distribution": {
-    "2026-12-23": 449,
-    "2026-12-24": 214
+    "2026-12-23": 194,
+    "2026-12-24": 467,
+    "2026-12-25": 2
   }
 }
