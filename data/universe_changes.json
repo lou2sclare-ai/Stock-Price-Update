@@ -1,36 +1,98 @@
 {
-  "as_of": "2026-12-25",
-  "added_count": 1,
-  "removed_count": 34,
-  "added": [
-    {
-      "key": [
-        "CANADA",
-        "TSXV",
-        "SSA"
-      ],
-      "company_name": "Spectra Products Inc.",
-      "research_sector": "MACHINERY"
-    }
-  ],
+  "as_of": "2026-12-28",
+  "added_count": 0,
+  "removed_count": 110,
+  "added": [],
   "removed": [
     {
       "key": [
-        "JAPAN",
-        "NAG",
-        "6111"
+        "UNITED STATES",
+        "HKEX",
+        "2507"
       ],
-      "company_name": "Asahi-Seiki Manufacturing Co., Ltd.",
+      "company_name": "Cirrus Aircraft Limited",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "VIETNAM",
-        "UPCOM",
-        "MIE"
+        "HONG KONG",
+        "HKEX",
+        "8115"
       ],
-      "company_name": "Machines and Industrial Equipment Corporation",
+      "company_name": "Qingda Oriental Group Co. Ltd. Class H",
       "research_sector": "DEFENSE"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TWSE",
+        "4572"
+      ],
+      "company_name": "Drewloong Precision, Inc.",
+      "research_sector": "DEFENSE"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "439"
+      ],
+      "company_name": "Genesis Scale Holdings Limited",
+      "research_sector": "DEFENSE"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "8147"
+      ],
+      "company_name": "YUNJING DIGITECH GROUP LIMITED",
+      "research_sector": "DEFENSE"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "7558"
+      ],
+      "company_name": "Bryton, Inc.",
+      "research_sector": "DEFENSE"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "3808"
+      ],
+      "company_name": "Sinotruk Hong Kong Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "3899"
+      ],
+      "company_name": "CIMC Enric Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "3393"
+      ],
+      "company_name": "Wasion Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "826"
+      ],
+      "company_name": "Tiangong International Co. Ltd.",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
@@ -43,282 +105,894 @@
     },
     {
       "key": [
+        "MALAYSIA",
+        "MYX",
+        "SAM"
+      ],
+      "company_name": "SAM Engineering & Equipment (M) Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "SSE",
+        "688015"
+      ],
+      "company_name": "Traffic Control Technology Co. Ltd. Class A",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "SZSE",
+        "300385"
+      ],
+      "company_name": "Wuxi Xuelang Environmental Technology Co., Ltd. Class A",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TWSE",
+        "5292"
+      ],
+      "company_name": "Desiccant Technology Corporation",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "COASTAL"
+      ],
+      "company_name": "Coastal Contracts Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "2429"
+      ],
+      "company_name": "Beijing UBOX Online Technology Corp. Class H",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "6953"
+      ],
+      "company_name": "Gudeng Equipment Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "HEXIND"
+      ],
+      "company_name": "Hextar Industries Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "CBIP"
+      ],
+      "company_name": "CB Industrial Product Holding Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "NE"
+      ],
+      "company_name": "Northeast Group Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "558"
+      ],
+      "company_name": "L.K. Technology Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1786"
+      ],
+      "company_name": "CRCC High-Tech Equipment Corporation Limited Class H",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "57"
+      ],
+      "company_name": "Chen Hsong Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "255"
+      ],
+      "company_name": "Lung Kee Group Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "716"
+      ],
+      "company_name": "Singamas Container Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "4527"
+      ],
+      "company_name": "Kuen Ling Machinery Refrigerating Co.,Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "ENGTEX"
+      ],
+      "company_name": "Engtex Group Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
         "JAPAN",
         "TSE",
-        "6018"
+        "6391"
       ],
-      "company_name": "Hanshin Diesel Works, Ltd.",
+      "company_name": "Kaji Technology Corporation Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "LAXMIPATI"
+        "HONG KONG",
+        "HKEX",
+        "2381"
       ],
-      "company_name": "Laxmipati Engineering Works Ltd.",
+      "company_name": "SMC Electric Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "SLP"
+      ],
+      "company_name": "SLP Resources Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1527"
+      ],
+      "company_name": "Zhejiang Tengy Environmental Technology Co., Ltd. Class H",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "365"
+      ],
+      "company_name": "Sino ICT Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "HIL"
+      ],
+      "company_name": "HIL Industries Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "UNIMECH"
+      ],
+      "company_name": "Unimech Group Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "4568"
+      ],
+      "company_name": "Koge Micro Tech Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "1536"
+      ],
+      "company_name": "Yuk Wing Group Holdings Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "UNIQUE"
+      ],
+      "company_name": "Unique Fire Holdings Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "SEALINK"
+      ],
+      "company_name": "Sealink International Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "JAPAN",
+        "FSE",
+        "5953"
+      ],
+      "company_name": "Showa Manufacturing Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "6118"
+      ],
+      "company_name": "Austar Lifesciences Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1301"
+      ],
+      "company_name": "D&G Technology Holding Company Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1596"
+      ],
+      "company_name": "Hebei Yichen Industrial Group Corporation Limited Class H",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "JAPAN",
         "TSE",
-        "5997"
+        "6396"
       ],
-      "company_name": "Kyoritsu Air Tech Inc.",
+      "company_name": "Unozawa-Gumi Iron Works, Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "JAPAN",
-        "TSE",
-        "6342"
+        "MALAYSIA",
+        "MYX",
+        "DESTINI"
       ],
-      "company_name": "Taihei Machinery Works, Ltd.",
+      "company_name": "Destini Bhd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "ALFREDHE"
+        "MALAYSIA",
+        "MYX",
+        "KEINHIN"
       ],
-      "company_name": "Alfred Herbert (India) Ltd.",
+      "company_name": "Kein Hing International Bhd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "SHTL"
+        "PHILIPPINES",
+        "PSE",
+        "BRN"
       ],
-      "company_name": "Shining Tools Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "INDIA",
-        "BSE",
-        "AZTEC"
-      ],
-      "company_name": "Aztec Fluids & Machinery Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "INDIA",
-        "NSE",
-        "EMKAYTOOLS"
-      ],
-      "company_name": "Emkay Taps & Cutting Tools Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "INDIA",
-        "BSE",
-        "SWANAGRO"
-      ],
-      "company_name": "New Swan Multitech Limited",
+      "company_name": "A Brown Co., Inc.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "JAPAN",
         "NAG",
-        "6439"
+        "6225"
       ],
-      "company_name": "Nakanippon Casting Co., Ltd.",
+      "company_name": "Ecology and Combustion Inc.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "ISRAEL",
-        "TASE",
-        "PRKM"
+        "TAIWAN",
+        "TPEX",
+        "5267"
       ],
-      "company_name": "PARKOMAT INTERNATIONAL LTD",
+      "company_name": "Lung Pien Vacuum Industry Co., Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "ACROW"
+        "SINGAPORE",
+        "SGX",
+        "5NF"
       ],
-      "company_name": "Acrow India Limited",
+      "company_name": "Mencast Holdings Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "CANADA",
-        "TSXV",
-        "DAR"
+        "MALAYSIA",
+        "MYX",
+        "PRESTAR"
       ],
-      "company_name": "Darelle Online Solutions Inc.",
+      "company_name": "Prestar Resources Bhd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "UNITED KINGDOM",
-        "LSE",
-        "ASBE"
+        "MALAYSIA",
+        "MYX",
+        "EPB"
       ],
-      "company_name": "Associated British Engineering plc",
+      "company_name": "EPB Group Berhad",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "GURUNANAK"
+        "BANGLADESH",
+        "DSEBD",
+        "SAIFPOWER"
       ],
-      "company_name": "Gurunanak Agriculture India Limited",
+      "company_name": "SAIF Powertec Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "MHEL"
+        "MALAYSIA",
+        "MYX",
+        "COSMOS"
       ],
-      "company_name": "Mewar Hi-Tech Engineering Ltd.",
+      "company_name": "Cosmos Technology International Bhd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "IRELAND",
-        "NASDAQ",
-        "ADSE"
+        "MALAYSIA",
+        "MYX",
+        "ASM"
       ],
-      "company_name": "ADS-TEC ENERGY PLC",
-      "research_sector": "POWER_EQUIPMENT"
+      "company_name": "ASM Automation Group Berhad",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "CLN"
+        "TAIWAN",
+        "TWSE",
+        "6641"
       ],
-      "company_name": "CLN Energy Limited",
-      "research_sector": "POWER_EQUIPMENT"
+      "company_name": "GSD Technologies Co., Ltd.",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "UNITED KINGDOM",
-        "AQUIS",
-        "EQIP"
+        "MALAYSIA",
+        "MYX",
+        "YBS"
       ],
-      "company_name": "Equipmake Holdings Plc",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "FRANCE",
-        "EURONEXT",
-        "MLBSP"
-      ],
-      "company_name": "Blue Shark Power System SA",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TUNISIA",
-        "BVMT",
-        "ASSAD"
-      ],
-      "company_name": "L'Accumulateur Tunisien Assad",
-      "research_sector": "POWER_EQUIPMENT"
+      "company_name": "YBS International Bhd.",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
         "VIETNAM",
-        "UPCOM",
-        "BTH"
+        "HOSE",
+        "L10"
       ],
-      "company_name": "Hanoi Transformer Manufacturing & Electric Material JSC",
+      "company_name": "LILAMA 10 JSC",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "HPMT"
+      ],
+      "company_name": "HPMT Holdings Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "MMSV"
+      ],
+      "company_name": "MMS Ventures Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "POWER"
+      ],
+      "company_name": "POWERTECHNIC GROUP BHD",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "SEB"
+      ],
+      "company_name": "Seremban Engineering Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "8153"
+      ],
+      "company_name": "Jiading International Group Holdings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "FLEXI"
+      ],
+      "company_name": "Flexidynamic Holdings Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "CNASIA"
+      ],
+      "company_name": "CN Asia Corporation Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "HOSE",
+        "BRC"
+      ],
+      "company_name": "Ben Thanh Rubber JSC",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "8490"
+      ],
+      "company_name": "Niche-Tech Semiconductor Materials Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1133"
+      ],
+      "company_name": "Harbin Electric Co. Ltd. Class H",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "SSE",
+        "688032"
+      ],
+      "company_name": "Hoymiles Power Electronics, Inc. Class A",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "SSE",
+        "605005"
+      ],
+      "company_name": "CWB Automotive Electronics Co. Ltd. Class A",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "819"
+      ],
+      "company_name": "Tianneng Power International Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "9963"
+      ],
+      "company_name": "Transtech Optelecom Science Holdings Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "PHILIPPINES",
+        "PSE",
+        "ANS"
+      ],
+      "company_name": "A. Soriano Corp.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "6960"
+      ],
+      "company_name": "Shuangdeng Group Co., Ltd. Class H",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TWSE",
+        "6115"
+      ],
+      "company_name": "I-Sheng Electric Wire & Cable Co., Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "BMGREEN"
+      ],
+      "company_name": "BM GreenTech Bhd",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "SSE",
+        "688184"
+      ],
+      "company_name": "Zhejiang Power New Energy Co. Ltd. Class A",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TWSE",
+        "8499"
+      ],
+      "company_name": "Top Bright Holding Co., Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "580"
+      ],
+      "company_name": "Sun.King Technology Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "842"
+      ],
+      "company_name": "Leoch International Technology Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "2551"
+      ],
+      "company_name": "APT Electronics Co., Ltd. Class H",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "9663"
+      ],
+      "company_name": "Sino-Synergy Hydrogen Energy Technology (Jiaxing) Co., Ltd. Class H",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "4933"
+      ],
+      "company_name": "Ubright Optronics Corporation",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "1868"
+      ],
+      "company_name": "Neo-Neon Holdings Ltd",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "THAILAND",
         "SET",
-        "L&E"
+        "CTW"
       ],
-      "company_name": "Lighting & Equipment Public Co., Ltd.",
+      "company_name": "Charoong Thai Wire & Cable Public Co. Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "VIETNAM",
-        "HNX",
-        "MBG"
+        "MALAYSIA",
+        "MYX",
+        "ULICORP"
       ],
-      "company_name": "MBG Group JSC",
+      "company_name": "United U-LI Corp. Bhd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "UNITED KINGDOM",
-        "AQUIS",
-        "TTA"
+        "TAIWAN",
+        "TPEX",
+        "6222"
       ],
-      "company_name": "Time To ACT Plc",
+      "company_name": "Li Hsuan Development & Construction Co., Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "VIETNAM",
-        "HNX",
-        "VTH"
+        "HONG KONG",
+        "HKEX",
+        "256"
       ],
-      "company_name": "Viet Thai Electric Cable Corporation",
+      "company_name": "Citychamp Watch & Jewellery Group Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CANADA",
-        "CSE",
-        "KENY"
+        "HONG KONG",
+        "HKEX",
+        "1608"
       ],
-      "company_name": "Makenita Resources, Inc.",
+      "company_name": "VPower Group International Holdings Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CANADA",
-        "CSE",
-        "ABND"
+        "JAPAN",
+        "TSE",
+        "6380"
       ],
-      "company_name": "Abound Energy Inc",
+      "company_name": "Oriental Chain Mfg. Co., Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "INDIA",
-        "NSE",
-        "MAKS"
+        "HONG KONG",
+        "HKEX",
+        "607"
       ],
-      "company_name": "Maks Energy Solutions India Limited",
+      "company_name": "Fullshare Holdings Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "INDIA",
-        "BSE",
-        "INTEGSW"
+        "TAIWAN",
+        "TPEX",
+        "3516"
       ],
-      "company_name": "Integra Switchgear Ltd",
+      "company_name": "ADO Optronic Corp.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "VIETNAM",
-        "UPCOM",
-        "TGP"
+        "MALAYSIA",
+        "MYX",
+        "SUCCESS"
       ],
-      "company_name": "Truong Phu JSC",
+      "company_name": "Success Transformer Corp. Bhd.",
       "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TWSE",
+        "2496"
+      ],
+      "company_name": "Success Prime Corporation",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "METROD"
+      ],
+      "company_name": "Metrod Holdings Bhd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "1750"
+      ],
+      "company_name": "REM Group (Holdings) Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "1870"
+      ],
+      "company_name": "Green Power Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "1720"
+      ],
+      "company_name": "Putian Communication Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "TAIWAN",
+        "TPEX",
+        "2245"
+      ],
+      "company_name": "Nww Manufacturing Co. Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "HEXCAP"
+      ],
+      "company_name": "Hextar Capital Bhd",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "2459"
+      ],
+      "company_name": "Sanergy Group Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "UMSNGB"
+      ],
+      "company_name": "UMS-Neiken Group Bhd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "8065"
+      ],
+      "company_name": "KML Technology Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "ISRAEL",
+        "TASE",
+        "TEDE"
+      ],
+      "company_name": "Tedea Technological Development & Automation Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "HWGB"
+      ],
+      "company_name": "Ho Wah Genting Bhd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "MIDTOWN"
+      ],
+      "company_name": "Midtown Group Berhad",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "6128"
+      ],
+      "company_name": "Graphex Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "HONG KONG",
+        "HKEX",
+        "3919"
+      ],
+      "company_name": "Golden Power Group Holdings Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "CHINA",
+        "HKEX",
+        "8623"
+      ],
+      "company_name": "China Saftower International Holding Group Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "TAS"
+      ],
+      "company_name": "TAS Offshore Bhd.",
+      "research_sector": "SHIPBUILDING"
     }
   ]
 }
