@@ -1,97 +1,89 @@
 {
-  "as_of": "2026-12-28",
-  "added_count": 0,
-  "removed_count": 110,
-  "added": [],
+  "as_of": "2026-12-29",
+  "added_count": 1,
+  "removed_count": 216,
+  "added": [
+    {
+      "key": [
+        "VIETNAM",
+        "HOSE",
+        "MBG"
+      ],
+      "company_name": "MBG Group JSC",
+      "research_sector": "POWER_EQUIPMENT"
+    }
+  ],
   "removed": [
     {
       "key": [
-        "UNITED STATES",
-        "HKEX",
-        "2507"
+        "INDIA",
+        "NSE",
+        "READYMIX"
       ],
-      "company_name": "Cirrus Aircraft Limited",
+      "company_name": "Readymix Construction Machinery Ltd.",
+      "research_sector": "CONSTRUCTION_EQUIPMENT"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "UNAC"
+      ],
+      "company_name": "Ob.aviastroitelnaya korp.",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "8115"
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "IRKT"
       ],
-      "company_name": "Qingda Oriental Group Co. Ltd. Class H",
+      "company_name": "Yakovlev-3",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TAIWAN",
-        "TWSE",
-        "4572"
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "RKKE"
       ],
-      "company_name": "Drewloong Precision, Inc.",
+      "company_name": "RKK Energia",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "439"
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "NAUK"
       ],
-      "company_name": "Genesis Scale Holdings Limited",
+      "company_name": "NPO Nauka",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "8147"
+        "INDIA",
+        "NSE",
+        "ROSSELLIND"
       ],
-      "company_name": "YUNJING DIGITECH GROUP LIMITED",
+      "company_name": "Rossell India Limited",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "7558"
+        "INDIA",
+        "NSE",
+        "DRONE"
       ],
-      "company_name": "Bryton, Inc.",
+      "company_name": "Drone Destination Ltd.",
       "research_sector": "DEFENSE"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "3808"
+        "INDIA",
+        "NSE",
+        "HMT"
       ],
-      "company_name": "Sinotruk Hong Kong Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "3899"
-      ],
-      "company_name": "CIMC Enric Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "3393"
-      ],
-      "company_name": "Wasion Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "826"
-      ],
-      "company_name": "Tiangong International Co. Ltd.",
+      "company_name": "HMT Ltd.",
       "research_sector": "MACHINERY"
     },
     {
@@ -105,893 +97,1865 @@
     },
     {
       "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "UWGN"
+      ],
+      "company_name": "OVK",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "KMAZ"
+      ],
+      "company_name": "KAMAZ",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "WPIL"
+      ],
+      "company_name": "WPIL Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "VSYD"
+      ],
+      "company_name": "Viborgskii sudostr. Zavod",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "TIL"
+      ],
+      "company_name": "TIL Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "IRELAND",
+        "EURONEXT",
+        "MIO"
+      ],
+      "company_name": "Mincon Group PLC",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "DISAQ"
+      ],
+      "company_name": "DISA India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ETL"
+      ],
+      "company_name": "Emkay Tools Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SHREEREF"
+      ],
+      "company_name": "Shree Refrigerations Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "AIRFLOA"
+      ],
+      "company_name": "Airfloa Rail Technology Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "TIPCO"
+      ],
+      "company_name": "Tipco Engineering India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "TANKUP"
+      ],
+      "company_name": "Tankup Engineers Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "GAZA"
+      ],
+      "company_name": "Gaz",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "VELJAN"
+      ],
+      "company_name": "Veljan Denison Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
         "MALAYSIA",
         "MYX",
-        "SAM"
+        "FAVCO"
       ],
-      "company_name": "SAM Engineering & Equipment (M) Bhd",
+      "company_name": "Favelle Favco Bhd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "CHINA",
-        "SSE",
-        "688015"
+        "INDIA",
+        "NSE",
+        "MAMATA"
       ],
-      "company_name": "Traffic Control Technology Co. Ltd. Class A",
+      "company_name": "Mamata Machinery Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "CHINA",
-        "SZSE",
-        "300385"
+        "INDIA",
+        "NSE",
+        "TAURIAN"
       ],
-      "company_name": "Wuxi Xuelang Environmental Technology Co., Ltd. Class A",
+      "company_name": "Taurian MPS Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "TAIWAN",
-        "TWSE",
-        "5292"
+        "INDIA",
+        "BSE",
+        "TECHNOCRAT"
       ],
-      "company_name": "Desiccant Technology Corporation",
+      "company_name": "Technocrats Plasma Systems Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "COASTAL"
+        "INDIA",
+        "BSE",
+        "SUNITATOOL"
       ],
-      "company_name": "Coastal Contracts Bhd.",
+      "company_name": "Sunita Tools Limted",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "GEE"
+      ],
+      "company_name": "GEE Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "MAZDA"
+      ],
+      "company_name": "Mazda Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SAPL"
+      ],
+      "company_name": "SAR Auto Products Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "INTEGRAEN"
+      ],
+      "company_name": "Integra Engineering India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "MEGATHERM"
+      ],
+      "company_name": "Megatherm Induction Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "QUINT"
+      ],
+      "company_name": "Quint Digital Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ADMACH"
+      ],
+      "company_name": "Admach Systems Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ARTSON"
+      ],
+      "company_name": "Artson Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "KMEZ"
+      ],
+      "company_name": "Kovrov Mech. Zavod",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "FORBESCO"
+      ],
+      "company_name": "Forbes & Co. Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "GUJAPOLLO"
+      ],
+      "company_name": "Gujarat Apollo Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "BATLIBOI"
+      ],
+      "company_name": "Batliboi Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ADISOFT"
+      ],
+      "company_name": "Adisoft Technologies Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "BEMHY"
+      ],
+      "company_name": "Bemco Hydraulics Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SOTEFIN"
+      ],
+      "company_name": "Sotefin Bharat Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "BALGOPAL"
+      ],
+      "company_name": "Dreamax Enterprises Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SPECTRAA"
+      ],
+      "company_name": "SpectraA Technology Solutions Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "OMG"
+      ],
+      "company_name": "Om Galaxy Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "CHINA",
         "HKEX",
-        "2429"
+        "556"
       ],
-      "company_name": "Beijing UBOX Online Technology Corp. Class H",
+      "company_name": "Pan Asia Environmental Protection Group Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "TRUECOLORS"
+      ],
+      "company_name": "True Colors Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "FRANCE",
+        "EURONEXT",
+        "ALNSC"
+      ],
+      "company_name": "NSC Groupe SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "RUSSIAN FEDERATION",
+        "RUS",
+        "ZVEZ"
+      ],
+      "company_name": "Zvezda",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "STOVACQ"
+      ],
+      "company_name": "Stovec Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "QUESTFLOW"
+      ],
+      "company_name": "Quest Flow Controls Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "JOSTS"
+      ],
+      "company_name": "Jost's Engineering Co. Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "GGAUTO"
+      ],
+      "company_name": "G.G. Automotive Gears Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "TRF"
+      ],
+      "company_name": "TRF Limited.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "CBC"
+      ],
+      "company_name": "Carbochim SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "UVDRHOR"
+      ],
+      "company_name": "United Van Der Horst Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "TAIWAN",
         "TPEX",
-        "6953"
+        "4544"
       ],
-      "company_name": "Gudeng Equipment Co., Ltd.",
+      "company_name": "Chun Zu Machinery Industry Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "LAKSHMIEW"
+      ],
+      "company_name": "Lakshmi Engineering and Warehousing Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "PATELSAI"
+      ],
+      "company_name": "Patels Airtemp India Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "LOYAL"
+      ],
+      "company_name": "Loyal Equipments Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "RAPPID"
+      ],
+      "company_name": "Rappid Valves (India) Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "KHERIAAUTO"
+      ],
+      "company_name": "Kheria Autocomp Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "GLOBALPET"
+      ],
+      "company_name": "Global Pet Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "BRADYM"
+      ],
+      "company_name": "Brady & Morris Engineering Co. Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SAMRATFORG"
+      ],
+      "company_name": "Samrat Forgings Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CRL"
+      ],
+      "company_name": "Carver Roboweld Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SCML"
+      ],
+      "company_name": "Sharp Chucks & Machines Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "GALLARD"
+      ],
+      "company_name": "Gallard Steel Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "MALAYSIA",
         "MYX",
-        "HEXIND"
+        "CEKD"
       ],
-      "company_name": "Hextar Industries Bhd",
+      "company_name": "CEKD Bhd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "CBIP"
+        "INDIA",
+        "NSE",
+        "MUNISH"
       ],
-      "company_name": "CB Industrial Product Holding Bhd.",
+      "company_name": "Munish Forge Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "NE"
+        "INDIA",
+        "NSE",
+        "WHBRADY"
       ],
-      "company_name": "Northeast Group Bhd",
+      "company_name": "W H Brady and Company Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "558"
+        "INDIA",
+        "BSE",
+        "ROOPA"
       ],
-      "company_name": "L.K. Technology Holdings Limited",
+      "company_name": "Roopa Screen Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "EMMIL"
+      ],
+      "company_name": "Energy-Mission Machineries (India) Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "INDIANCARD"
+      ],
+      "company_name": "Indian Card Clothing Co. Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CHEMTECH"
+      ],
+      "company_name": "Chemtech Industrial Valves Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ATIL"
+      ],
+      "company_name": "Apollo Techno Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "THAILAND",
+        "SET",
+        "UEC"
+      ],
+      "company_name": "Unimit Engineering Public Co., Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CRANEX"
+      ],
+      "company_name": "Cranex Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "AMEYA"
+      ],
+      "company_name": "Ameya Precision Engineers Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ENVIRO"
+      ],
+      "company_name": "Envirotech Systems Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "DUNCANENG"
+      ],
+      "company_name": "Duncan Engineering Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SHAYONAENG"
+      ],
+      "company_name": "Shayona Engineering Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "INTLCOMBQ"
+      ],
+      "company_name": "International Combustion (India) Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SBVCL"
+      ],
+      "company_name": "Shri Balaji Valve Components Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "CHINA",
-        "HKEX",
-        "1786"
-      ],
-      "company_name": "CRCC High-Tech Equipment Corporation Limited Class H",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "57"
-      ],
-      "company_name": "Chen Hsong Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "255"
-      ],
-      "company_name": "Lung Kee Group Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "716"
-      ],
-      "company_name": "Singamas Container Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TPEX",
-        "4527"
-      ],
-      "company_name": "Kuen Ling Machinery Refrigerating Co.,Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "ENGTEX"
-      ],
-      "company_name": "Engtex Group Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "6391"
-      ],
-      "company_name": "Kaji Technology Corporation Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "2381"
-      ],
-      "company_name": "SMC Electric Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "SLP"
-      ],
-      "company_name": "SLP Resources Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "1527"
-      ],
-      "company_name": "Zhejiang Tengy Environmental Technology Co., Ltd. Class H",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "365"
-      ],
-      "company_name": "Sino ICT Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "HIL"
-      ],
-      "company_name": "HIL Industries Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "UNIMECH"
-      ],
-      "company_name": "Unimech Group Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TPEX",
-        "4568"
-      ],
-      "company_name": "Koge Micro Tech Co., Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "1536"
-      ],
-      "company_name": "Yuk Wing Group Holdings Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "UNIQUE"
-      ],
-      "company_name": "Unique Fire Holdings Bhd",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "SEALINK"
-      ],
-      "company_name": "Sealink International Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "FSE",
-        "5953"
-      ],
-      "company_name": "Showa Manufacturing Co., Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "6118"
-      ],
-      "company_name": "Austar Lifesciences Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "1301"
-      ],
-      "company_name": "D&G Technology Holding Company Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "1596"
-      ],
-      "company_name": "Hebei Yichen Industrial Group Corporation Limited Class H",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "TSE",
-        "6396"
-      ],
-      "company_name": "Unozawa-Gumi Iron Works, Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "DESTINI"
-      ],
-      "company_name": "Destini Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "KEINHIN"
-      ],
-      "company_name": "Kein Hing International Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "PHILIPPINES",
-        "PSE",
-        "BRN"
-      ],
-      "company_name": "A Brown Co., Inc.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "JAPAN",
-        "NAG",
-        "6225"
-      ],
-      "company_name": "Ecology and Combustion Inc.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TPEX",
-        "5267"
-      ],
-      "company_name": "Lung Pien Vacuum Industry Co., Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "SINGAPORE",
         "SGX",
-        "5NF"
+        "BTX"
       ],
-      "company_name": "Mencast Holdings Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "PRESTAR"
-      ],
-      "company_name": "Prestar Resources Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "EPB"
-      ],
-      "company_name": "EPB Group Berhad",
+      "company_name": "Anchun International Holdings Ltd.",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "BANGLADESH",
         "DSEBD",
-        "SAIFPOWER"
+        "MONNOAGML"
       ],
-      "company_name": "SAIF Powertec Ltd.",
+      "company_name": "Monno Agro & General Machinery Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "AEGEUS"
+      ],
+      "company_name": "Aegeus Technologies Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SHILGRAVQ"
+      ],
+      "company_name": "Shilp Gravures Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "CLASSICEIL"
+      ],
+      "company_name": "Classic Electrodes India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CENLUB"
+      ],
+      "company_name": "Cenlub Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SEMAC"
+      ],
+      "company_name": "Semac Construction Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "THAILAND",
+        "SET",
+        "PK"
+      ],
+      "company_name": "PATKOL Public Co. Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "JAPAN",
+        "NAG",
+        "6846"
+      ],
+      "company_name": "Chuo Seisakusho, Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "MEERA"
+      ],
+      "company_name": "Meera Industries Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "COMRADE"
+      ],
+      "company_name": "Comrade Appliances Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ATAM"
+      ],
+      "company_name": "Atam Valves Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "PRESSTONIC"
+      ],
+      "company_name": "Presstonic Engineering Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "EMAINDIA"
+      ],
+      "company_name": "EMA India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "THAILAND",
+        "SET",
+        "BTW"
+      ],
+      "company_name": "BT Wealth Industries PCL",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "MALAYSIA",
         "MYX",
-        "COSMOS"
+        "ERDASAN"
       ],
-      "company_name": "Cosmos Technology International Bhd",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "ASM"
-      ],
-      "company_name": "ASM Automation Group Berhad",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TWSE",
-        "6641"
-      ],
-      "company_name": "GSD Technologies Co., Ltd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "YBS"
-      ],
-      "company_name": "YBS International Bhd.",
+      "company_name": "Erdasan Group Bhd",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "VIETNAM",
         "HOSE",
-        "L10"
+        "VTB"
       ],
-      "company_name": "LILAMA 10 JSC",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "HPMT"
-      ],
-      "company_name": "HPMT Holdings Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "MMSV"
-      ],
-      "company_name": "MMS Ventures Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "POWER"
-      ],
-      "company_name": "POWERTECHNIC GROUP BHD",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "SEB"
-      ],
-      "company_name": "Seremban Engineering Bhd.",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "8153"
-      ],
-      "company_name": "Jiading International Group Holdings Limited",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "FLEXI"
-      ],
-      "company_name": "Flexidynamic Holdings Bhd",
-      "research_sector": "MACHINERY"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "CNASIA"
-      ],
-      "company_name": "CN Asia Corporation Bhd.",
+      "company_name": "Viettronics Tan Binh JSC",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
         "VIETNAM",
-        "HOSE",
-        "BRC"
+        "UPCOM",
+        "GGG"
       ],
-      "company_name": "Ben Thanh Rubber JSC",
+      "company_name": "Giaiphong Motor JSC",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "8490"
+        "INDIA",
+        "BSE",
+        "SRIGEE"
       ],
-      "company_name": "Niche-Tech Semiconductor Materials Limited",
+      "company_name": "Srigee DLM Limited",
       "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "1133"
+        "INDIA",
+        "NSE",
+        "SWASTIK"
       ],
-      "company_name": "Harbin Electric Co. Ltd. Class H",
-      "research_sector": "POWER_EQUIPMENT"
+      "company_name": "Swastik Pipe Ltd.",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
-        "CHINA",
-        "SSE",
-        "688032"
+        "INDIA",
+        "NSE",
+        "AUROIMPEX"
       ],
-      "company_name": "Hoymiles Power Electronics, Inc. Class A",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "CHINA",
-        "SSE",
-        "605005"
-      ],
-      "company_name": "CWB Automotive Electronics Co. Ltd. Class A",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "819"
-      ],
-      "company_name": "Tianneng Power International Limited",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "HONG KONG",
-        "HKEX",
-        "9963"
-      ],
-      "company_name": "Transtech Optelecom Science Holdings Limited",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "PHILIPPINES",
-        "PSE",
-        "ANS"
-      ],
-      "company_name": "A. Soriano Corp.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "6960"
-      ],
-      "company_name": "Shuangdeng Group Co., Ltd. Class H",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "TAIWAN",
-        "TWSE",
-        "6115"
-      ],
-      "company_name": "I-Sheng Electric Wire & Cable Co., Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
+      "company_name": "Auro Impex and Power Ltd",
+      "research_sector": "MACHINERY"
     },
     {
       "key": [
         "MALAYSIA",
         "MYX",
-        "BMGREEN"
+        "SANICHI"
       ],
-      "company_name": "BM GreenTech Bhd",
+      "company_name": "Sanichi Technology Bhd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SONAMAC"
+      ],
+      "company_name": "Sona Machinery Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "GGDPROP"
+      ],
+      "company_name": "G. G. Dandekar Properties Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "MALAYSIA",
+        "MYX",
+        "OASIS"
+      ],
+      "company_name": "Oasis Harvest Corporation Bhd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SOLIMAC"
+      ],
+      "company_name": "Solitaire Machine Tools Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ENVAIREL"
+      ],
+      "company_name": "Envair Electrodyne Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "HAWAENG"
+      ],
+      "company_name": "Hawa Engineers Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "POLYCHMP"
+      ],
+      "company_name": "Polymechplast Machines Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "AMCOIND"
+      ],
+      "company_name": "Amco India Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SARTHAKIND"
+      ],
+      "company_name": "Sarthak Industries Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "VJLAXMIE"
+      ],
+      "company_name": "Veejay Lakshmi Engineering Works Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "MUKATPIP"
+      ],
+      "company_name": "Mukat Pipes Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "CANADA",
+        "TSXV",
+        "WATR"
+      ],
+      "company_name": "Current Water Technologies Inc",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "PREMIER"
+      ],
+      "company_name": "Premier Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "AMRAAGRI"
+      ],
+      "company_name": "Amraworld Agrico Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ADVLIFE"
+      ],
+      "company_name": "Advance Lifestyles Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "APSISAERO"
+      ],
+      "company_name": "Apsis Aerocom Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "BANGLADESH",
+        "DSEBD",
+        "BDWELDING"
+      ],
+      "company_name": "Bangladesh Welding Electrodes Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CHANDNIMACH"
+      ],
+      "company_name": "Chandni Machines Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "EPBIO"
+      ],
+      "company_name": "Ep Biocomposites Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "HARISH"
+      ],
+      "company_name": "Harish Textile Engineers Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "INCON"
+      ],
+      "company_name": "Incon Engineers Ltd",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "KABSON"
+      ],
+      "company_name": "Kabsons Industries Ltd.",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "L63"
+      ],
+      "company_name": "Lilama 69-3 Joint Stock Co",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "LIPPISYS"
+      ],
+      "company_name": "Lippi Systems Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "MAXENGS"
+      ],
+      "company_name": "Maxwell Engineering Solutions Limited",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "MEOY"
+      ],
+      "company_name": "Mecanica Codlea SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "ROMANIA",
+        "BVB",
+        "UZIN"
+      ],
+      "company_name": "Uzinexport SA",
+      "research_sector": "MACHINERY"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "LGBBROSLTD"
+      ],
+      "company_name": "L.G. Balakrishnan & Bros Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "SSE",
-        "688184"
+        "INDIA",
+        "BSE",
+        "YASHHV"
       ],
-      "company_name": "Zhejiang Power New Energy Co. Ltd. Class A",
+      "company_name": "Yash Highvoltage Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TWSE",
-        "8499"
+        "INDIA",
+        "NSE",
+        "VMARCIND"
       ],
-      "company_name": "Top Bright Holding Co., Ltd.",
+      "company_name": "V-Marc India Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "580"
+        "SRI LANKA",
+        "CSELK",
+        "ACL.N0000"
       ],
-      "company_name": "Sun.King Technology Group Limited",
+      "company_name": "ACL Cables PLC",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "842"
+        "INDIA",
+        "NSE",
+        "HONDAPOWER"
       ],
-      "company_name": "Leoch International Technology Limited",
+      "company_name": "Honda India Power Products Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "2551"
+        "SRI LANKA",
+        "CSELK",
+        "HAYC.N0000"
       ],
-      "company_name": "APT Electronics Co., Ltd. Class H",
+      "company_name": "Haycarb PLC",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "9663"
+        "INDIA",
+        "NSE",
+        "DANISH"
       ],
-      "company_name": "Sino-Synergy Hydrogen Energy Technology (Jiaxing) Co., Ltd. Class H",
+      "company_name": "Danish Power Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "4933"
+        "SLOVENIA",
+        "LJSE",
+        "RMTG"
       ],
-      "company_name": "Ubright Optronics Corporation",
+      "company_name": "TAB tovarna akumulatorskih baterij d.d.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "1868"
+        "INDIA",
+        "NSE",
+        "DPEL"
       ],
-      "company_name": "Neo-Neon Holdings Ltd",
+      "company_name": "Divine Power Energy Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ANAWIL"
+      ],
+      "company_name": "Anawil Wire & Engineering Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SALZERELEC"
+      ],
+      "company_name": "Salzer Electronics Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "VIVIDEL"
+      ],
+      "company_name": "Vivid Electromech Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SAAKSHI"
+      ],
+      "company_name": "Saakshi Medtech and Panels Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "PARTH"
+      ],
+      "company_name": "Parth Electricals & Engineering Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "INDOSMC"
+      ],
+      "company_name": "Indo SMC Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "COSPOWER"
+      ],
+      "company_name": "Cospower Engineering Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "SRI LANKA",
+        "CSELK",
+        "KCAB.N0000"
+      ],
+      "company_name": "Kelani Cables Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SUPREMEPWR"
+      ],
+      "company_name": "Supreme Power Equipment Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "THAILAND",
         "SET",
-        "CTW"
+        "QTC"
       ],
-      "company_name": "Charoong Thai Wire & Cable Public Co. Ltd.",
+      "company_name": "QTC Energy PCL",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "ULICORP"
+        "INDIA",
+        "NSE",
+        "SHERA"
       ],
-      "company_name": "United U-LI Corp. Bhd.",
+      "company_name": "Shera Energy Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "6222"
+        "INDIA",
+        "NSE",
+        "KATARIA"
       ],
-      "company_name": "Li Hsuan Development & Construction Co., Ltd.",
+      "company_name": "Kataria Industries Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "256"
+        "INDIA",
+        "NSE",
+        "FOCUS"
       ],
-      "company_name": "Citychamp Watch & Jewellery Group Limited",
+      "company_name": "Focus Lighting and Fixtures Ltd",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "1608"
+        "INDIA",
+        "NSE",
+        "MAXVOLT"
       ],
-      "company_name": "VPower Group International Holdings Limited",
+      "company_name": "Maxvolt Energy Industries Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "JAPAN",
-        "TSE",
-        "6380"
+        "INDIA",
+        "BSE",
+        "RAKSAN"
       ],
-      "company_name": "Oriental Chain Mfg. Co., Ltd.",
+      "company_name": "Raksan Transformers Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "607"
+        "INDIA",
+        "BSE",
+        "SUSAN"
       ],
-      "company_name": "Fullshare Holdings Limited",
+      "company_name": "Susan Electricals India Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TPEX",
-        "3516"
+        "INDIA",
+        "NSE",
+        "GOLDSTAR"
       ],
-      "company_name": "ADO Optronic Corp.",
+      "company_name": "Goldstar Power Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "SUCCESS"
+        "SRI LANKA",
+        "CSELK",
+        "BOGA.N0000"
       ],
-      "company_name": "Success Transformer Corp. Bhd.",
+      "company_name": "Bogala Graphite Lanka PLC",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "TAIWAN",
-        "TWSE",
-        "2496"
+        "INDIA",
+        "BSE",
+        "JDCABLES"
       ],
-      "company_name": "Success Prime Corporation",
+      "company_name": "JD Cables Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "METROD"
+        "INDIA",
+        "NSE",
+        "AVANA"
       ],
-      "company_name": "Metrod Holdings Bhd.",
+      "company_name": "Avana Electrosystems Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "1750"
+        "INDIA",
+        "BSE",
+        "JOHNSONCAB"
       ],
-      "company_name": "REM Group (Holdings) Ltd.",
+      "company_name": "Johnsoncab Electricals Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "1870"
+        "BANGLADESH",
+        "DSEBD",
+        "BBSCABLES"
       ],
-      "company_name": "Green Power Group Limited",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "CHINA",
-        "HKEX",
-        "1720"
-      ],
-      "company_name": "Putian Communication Group Limited",
+      "company_name": "BBS Cables PLC",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "TAIWAN",
         "TPEX",
-        "2245"
+        "3646"
       ],
-      "company_name": "Nww Manufacturing Co. Ltd.",
-      "research_sector": "POWER_EQUIPMENT"
-    },
-    {
-      "key": [
-        "MALAYSIA",
-        "MYX",
-        "HEXCAP"
-      ],
-      "company_name": "Hextar Capital Bhd",
+      "company_name": "Ant Precision Industry Co., Ltd",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
         "HONG KONG",
         "HKEX",
-        "2459"
+        "1617"
       ],
-      "company_name": "Sanergy Group Ltd.",
+      "company_name": "Nanfang Communication Holdings Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "UMSNGB"
+        "INDIA",
+        "NSE",
+        "AKANKSHA"
       ],
-      "company_name": "UMS-Neiken Group Bhd.",
+      "company_name": "Akanksha Power And Infrastructure Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "8065"
+        "INDIA",
+        "NSE",
+        "PRIMECAB"
       ],
-      "company_name": "KML Technology Group Limited",
+      "company_name": "Prime Cable Industries Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "ISRAEL",
-        "TASE",
-        "TEDE"
+        "BANGLADESH",
+        "DSEBD",
+        "QUASEMIND"
       ],
-      "company_name": "Tedea Technological Development & Automation Ltd.",
+      "company_name": "Quasem Industries Limited.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "HWGB"
+        "INDIA",
+        "BSE",
+        "KAYCEEI"
       ],
-      "company_name": "Ho Wah Genting Bhd.",
+      "company_name": "Kaycee Industries Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "MIDTOWN"
+        "INDIA",
+        "NSE",
+        "VETO"
       ],
-      "company_name": "Midtown Group Berhad",
+      "company_name": "Veto Switchgears & Cables Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "6128"
+        "INDIA",
+        "BSE",
+        "LAKSELEC"
       ],
-      "company_name": "Graphex Group Limited",
+      "company_name": "Lakshmi Electrical Control Systems Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "HONG KONG",
-        "HKEX",
-        "3919"
+        "INDIA",
+        "NSE",
+        "NIPPOBATRY"
       ],
-      "company_name": "Golden Power Group Holdings Ltd.",
+      "company_name": "Indo National Limited",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "CHINA",
-        "HKEX",
-        "8623"
+        "BANGLADESH",
+        "DSEBD",
+        "KAY&QUE"
       ],
-      "company_name": "China Saftower International Holding Group Limited",
+      "company_name": "Kay and Que (Bangladesh) Ltd.",
       "research_sector": "POWER_EQUIPMENT"
     },
     {
       "key": [
-        "MALAYSIA",
-        "MYX",
-        "TAS"
+        "BANGLADESH",
+        "DSEBD",
+        "ECABLES"
       ],
-      "company_name": "TAS Offshore Bhd.",
+      "company_name": "Eastern Cables Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "BHADORA"
+      ],
+      "company_name": "Bhadora Industries Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "RMC"
+      ],
+      "company_name": "RMC Switchgears Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "HOSE",
+        "TYA"
+      ],
+      "company_name": "Taya (Viet Nam) Electric Wire and Cable Joint Stock Company",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "BANGLADESH",
+        "DSEBD",
+        "BDLAMPS"
+      ],
+      "company_name": "Bangladesh Lamps PLC",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "PANAENERG"
+      ],
+      "company_name": "Panasonic Energy India Co. Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SMARTEN"
+      ],
+      "company_name": "Smarten Power Systems Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ACCORDTS"
+      ],
+      "company_name": "Accord Transformer & Switchgear Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "THAILAND",
+        "SET",
+        "SCI"
+      ],
+      "company_name": "SCI Electric Public Co. Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "EEPL"
+      ],
+      "company_name": "Eppeltone Engineers Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "STARDELTA"
+      ],
+      "company_name": "Star Delta Transformers Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "DEL"
+      ],
+      "company_name": "Dhanashree Electronics Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "CALCOM"
+      ],
+      "company_name": "Calcom Vision Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "URAVIDEF"
+      ],
+      "company_name": "Uravi Defence and Technology Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "VISDEM"
+      ],
+      "company_name": "Visdem Technosys Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "SPCL"
+      ],
+      "company_name": "Shivalic Power Control Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "RTSPOWR"
+      ],
+      "company_name": "RTS Power Corporation Ltd",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "THAILAND",
+        "SET",
+        "TMI"
+      ],
+      "company_name": "Teera-Mongkol Industry Public Co., Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "JSLINDL"
+      ],
+      "company_name": "JSL Industries Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "SRI LANKA",
+        "CSELK",
+        "LITE.N0000"
+      ],
+      "company_name": "Laxapana PLC",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "MARCO"
+      ],
+      "company_name": "Marco Cables & Conductors Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "TNTELE"
+      ],
+      "company_name": "Tamilnadu Telecommunications Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "ALFATRAN"
+      ],
+      "company_name": "ALFA Transformers Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "VDEAL"
+      ],
+      "company_name": "Vdeal System Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "ATCENERGY"
+      ],
+      "company_name": "Atc Energies System Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "EPIC"
+      ],
+      "company_name": "Epic Energy Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "AUSTRALIA",
+        "ASX",
+        "RFT"
+      ],
+      "company_name": "Rectifier Technologies Ltd",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "TARAPUR"
+      ],
+      "company_name": "Tarapur Transformers Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "STDBAT"
+      ],
+      "company_name": "Standard Batteries Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "VKC"
+      ],
+      "company_name": "VKC Holdings Join Stock Company",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "SGNTE"
+      ],
+      "company_name": "SGN Telecoms Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "AMTL"
+      ],
+      "company_name": "Advance Metering Technology Ltd.",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "SRI LANKA",
+        "CSELK",
+        "CSLK.N0000"
+      ],
+      "company_name": "Cable Solutions PLC",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "INDIA",
+        "NSE",
+        "HGSINDIALT"
+      ],
+      "company_name": "HGS (India) Limited",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "CHS"
+      ],
+      "company_name": "Ho Chi Minh City Public Lighting Joint Stock Co",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "KTL"
+      ],
+      "company_name": "Thang Long Metal Wares Joint Stock Co",
+      "research_sector": "POWER_EQUIPMENT"
+    },
+    {
+      "key": [
+        "SRI LANKA",
+        "CSELK",
+        "DOCK.N0000"
+      ],
+      "company_name": "Colombo Dockyard Plc",
+      "research_sector": "SHIPBUILDING"
+    },
+    {
+      "key": [
+        "BANGLADESH",
+        "DSEBD",
+        "WMSHIPYARD"
+      ],
+      "company_name": "Western Marine Shipyard Limited",
+      "research_sector": "SHIPBUILDING"
+    },
+    {
+      "key": [
+        "INDIA",
+        "BSE",
+        "GARWAMAR"
+      ],
+      "company_name": "Garware Marine Industries Limited",
+      "research_sector": "SHIPBUILDING"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "PVY"
+      ],
+      "company_name": "Petrovietnam Marine Shipyard Joint Stock Co",
+      "research_sector": "SHIPBUILDING"
+    },
+    {
+      "key": [
+        "VIETNAM",
+        "UPCOM",
+        "FSO"
+      ],
+      "company_name": "Viet Nam Fishery Mechanical Shipbuilding Joint Stock Co",
       "research_sector": "SHIPBUILDING"
     }
   ]
